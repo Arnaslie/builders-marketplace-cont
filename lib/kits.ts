@@ -7,6 +7,9 @@ export type KitItem = Omit<MaterialLine, "ownedDefault" | "kit">;
 export type Kit = { title: string; items: KitItem[] };
 export type KitRegistry = Readonly<Record<string, Kit>>;
 
+// The project's own lines, without the shared kit lines (api/app/kits.py own_lines).
+export const ownLines = (project: Pick<Project, "materials">): MaterialLine[] => project.materials.filter((line) => !line.kit);
+
 export function expandKits(project: Project, kits: KitRegistry): Project {
   const added = new Map<string, MaterialLine>();
   for (const kitId of project.kits) {

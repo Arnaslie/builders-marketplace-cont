@@ -5,7 +5,7 @@
 // Types come from lib/api/schema.d.ts, generated from contract/openapi.json (npm run gen:types).
 // Money fields are strings in the contract and stay strings here; format them at display time
 // (lib/money.ts).
-import { expandKits, type KitRegistry } from "../kits";
+import { expandKits, ownLines, type KitRegistry } from "../kits";
 import { toCents } from "../money";
 import type { components } from "./schema";
 
@@ -112,7 +112,7 @@ async function loadFixtures(): Promise<Project[]> {
 // Mirrors api/app/main.py list_projects: summary plus lineCount and estimatedTotal
 // (sum of qty x price over the project's own lines, owned or not; kit lines are left out).
 function summarise(project: Project): ProjectSummary {
-  const own = project.materials.filter((line) => !line.kit);
+  const own = ownLines(project);
   const cents = own.reduce((sum, line) => sum + line.qty * toCents(line.price), 0);
   const whole = Math.floor(cents / 100);
   const frac = String(cents % 100).padStart(2, "0");

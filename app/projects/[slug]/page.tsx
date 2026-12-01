@@ -6,6 +6,7 @@ import { ProjectShopping } from "../../../components/project-shopping";
 import { agGridLicenseKey } from "../../../lib/ag-grid-license";
 import { agChartsLicenseKey } from "../../../lib/ag-charts-license";
 import { getProject } from "../../../lib/api/client";
+import { ownLines } from "../../../lib/kits";
 
 // Next 15: route params arrive as a Promise.
 type Props = { params: Promise<{ slug: string }> };
@@ -20,6 +21,8 @@ export default async function ProjectPage({ params }: Props) {
   const { slug } = await params;
   const project = await getProject(slug);
   if (!project) notFound(); // renders the 404 page with HTTP status 404
+  // The header and the drawing describe the build itself; the shared kit lines only join the grid.
+  const own = ownLines(project);
 
   return (
     <main>
@@ -32,7 +35,7 @@ export default async function ProjectPage({ params }: Props) {
           <ul>
             <li>Difficulty: {project.difficulty}</li>
             <li>Time: {project.estimatedHours} hours</li>
-            <li>Items: {project.materials.length}</li>
+            <li>Items: {own.length}</li>
           </ul>
         </div>
         {/* Photoreal tier if the project has earned one, else the free deterministic SVG.
@@ -41,10 +44,10 @@ export default async function ProjectPage({ params }: Props) {
         <ProjectImage
           title={project.title}
           slug={project.slug}
-          lineCount={project.materials.length}
+          lineCount={own.length}
           imageUrl={project.imageUrl}
           steps={project.steps}
-          materials={project.materials.map((m) => ({ name: m.name, category: m.category }))}
+          materials={own.map((m) => ({ name: m.name, category: m.category }))}
         />
       </div>
       <hr />
