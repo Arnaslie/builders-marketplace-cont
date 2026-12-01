@@ -9,13 +9,17 @@ laid over the fixture lines: price, retailer, product link, image and Channel3 i
 cached price keep their fixture values, so the grid always has a number to show. A malformed
 cache fails startup like a broken fixture; a cache entry for a line that no longer exists is
 skipped with a warning (api/tests/test_fixtures.py catches that in CI).
+
+Before the price overlay, each project's shared kits (contract/kits.json, see app/kits.py) are
+expanded into extra lines. A project naming a kit that does not exist fails startup.
 """
 
 import logging
 import os
 from pathlib import Path
 
-from .models import MaterialLine, Project
+from .kits import DEFAULT_KITS_FILE, expand_kits, load_kits
+from .models import Kit, MaterialLine, Project
 from .prices import PriceCache, PriceEntry, prices_path
 
 log = logging.getLogger("uvicorn.error")
@@ -34,6 +38,18 @@ def load_projects(directory: Path) -> list[Project]:
     if not files:
         raise RuntimeError(f"no project fixtures found in {directory}")
     return [Project.model_validate_json(path.read_text(encoding="utf-8")) for path in files]
+
+
+def with_kits(projects: list[Project], kits: dict[str, Kit]) -> list[Project]:
+    """Expand every project's kits, refusing unknown kit ids and fixture lines that claim a kit."""
+    for project in projects:
+        unknown = sorted(set(project.kits) - set(kits))
+        if unknown:
+            raise ValueError(f"project {project.id} uses unknown kit(s) {unknown}; known: {sorted(kits)}")
+        claimed = [line.id for line in project.materials if line.kit is not None]
+        if claimed:
+            raise ValueError(f"project {project.id} fixture lines set 'kit' (only kit expansion may): {claimed}")
+    return [expand_kits(project, kits) for project in projects]
 
 
 def _priced_line(line: MaterialLine, entry: PriceEntry) -> MaterialLine:
@@ -90,9 +106,9 @@ class FixtureStore:
             self._by_id[project.id] = project
 
     @classmethod
-    def from_dir(cls, directory: Path) -> "FixtureStore":
-        """Fixtures plus the price cache at prices_path() (CONTRACT_PRICES_PATH="" disables it)."""
-        projects = load_projects(directory)
+    def from_dir(cls, directory: Path, kits_file: Path = DEFAULT_KITS_FILE) -> "FixtureStore":
+        """Fixtures with their kits expanded, plus the price cache at prices_path() (CONTRACT_PRICES_PATH="" disables it)."""
+        projects = with_kits(load_projects(directory), load_kits(kits_file))
         cache_file = prices_path()
         if cache_file is not None and cache_file.exists():
             projects = apply_prices(projects, PriceCache.load(cache_file))

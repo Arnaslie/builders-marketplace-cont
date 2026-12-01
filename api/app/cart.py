@@ -16,6 +16,7 @@ step can add explanations or extra swaps on top, but must not replace these guar
 from dataclasses import dataclass
 from decimal import Decimal
 
+from .kits import own_lines
 from .models import Cart, CartLine, MaterialLine, Project, ProductOption, Swap
 
 CENT = Decimal("0.01")
@@ -48,7 +49,8 @@ def line_total(line: MaterialLine) -> Decimal:
 
 
 def project_total(project: Project) -> Decimal:
-    return sum((line_total(line) for line in project.materials), Decimal("0"))
+    """The gallery estimate: the project's own lines only, since kit lines start owned."""
+    return sum((line_total(line) for line in own_lines(project)), Decimal("0"))
 
 
 def _cheapest_alternative(line: MaterialLine) -> tuple[int, ProductOption] | None:

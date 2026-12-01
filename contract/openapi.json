@@ -1071,11 +1071,6 @@
             ],
             "title": "Imageurl"
           },
-          "ownedDefault": {
-            "type": "boolean",
-            "title": "Owneddefault",
-            "description": "UI default for the 'I own this' checkbox. The server only trusts owned[]."
-          },
           "alternatives": {
             "items": {
               "$ref": "#/components/schemas/ProductOption"
@@ -1083,6 +1078,23 @@
             "type": "array",
             "title": "Alternatives",
             "description": "Cheaper products the agent may swap in to meet a budget."
+          },
+          "ownedDefault": {
+            "type": "boolean",
+            "title": "Owneddefault",
+            "description": "UI default for the 'I own this' checkbox. The server only trusts owned[]."
+          },
+          "kit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Kit",
+            "description": "Id of the shared kit this line came from; null for the project's own lines."
           }
         },
         "additionalProperties": false,
@@ -1099,8 +1111,8 @@
           "retailer",
           "productUrl",
           "imageUrl",
-          "ownedDefault",
-          "alternatives"
+          "alternatives",
+          "ownedDefault"
         ],
         "title": "MaterialLine",
         "description": "One row of a project's materials-and-tools grid."
@@ -1458,6 +1470,15 @@
             "type": "array",
             "title": "Steps"
           },
+          "kits": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Kits",
+            "description": "Ids of the shared kits (contract/kits.json) whose items are added to materials.",
+            "default": []
+          },
           "materials": {
             "items": {
               "$ref": "#/components/schemas/MaterialLine"
@@ -1527,13 +1548,14 @@
           },
           "lineCount": {
             "type": "integer",
-            "title": "Linecount"
+            "title": "Linecount",
+            "description": "Number of the project's own lines; shared kit lines are not counted."
           },
           "estimatedTotal": {
             "type": "string",
             "pattern": "^\\d{1,7}\\.\\d{2}$",
             "title": "Estimatedtotal",
-            "description": "Sum of qty x price over every line, owned or not.",
+            "description": "Sum of qty x price over the project's own lines, owned or not; shared kit lines are left out.",
             "examples": [
               "24.99"
             ]

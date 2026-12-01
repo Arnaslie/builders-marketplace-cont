@@ -170,6 +170,11 @@ export interface paths {
          *
          *     The client sends the same input as POST /cart, not prices: the server recomputes the cart
          *     (re-checking any swaps), so a tampered browser cannot set its own total.
+         *
+         *     Idempotent on the client's ``Idempotency-Key``: a retried or double-clicked submit returns the
+         *     order already opened for that key instead of opening a second one, and the same key is sent to
+         *     PayPal as PayPal-Request-Id so a lost response cannot leave a duplicate order behind either.
+         *     Without a key the request is treated as new (nothing to replay against).
          */
         post: operations["createCheckoutOrder"];
         delete?: never;
@@ -492,15 +497,20 @@ export interface components {
             /** Imageurl */
             imageUrl: string | null;
             /**
+             * Alternatives
+             * @description Cheaper products the agent may swap in to meet a budget.
+             */
+            alternatives: components["schemas"]["ProductOption"][];
+            /**
              * Owneddefault
              * @description UI default for the 'I own this' checkbox. The server only trusts owned[].
              */
             ownedDefault: boolean;
             /**
-             * Alternatives
-             * @description Cheaper products the agent may swap in to meet a budget.
+             * Kit
+             * @description Id of the shared kit this line came from; null for the project's own lines.
              */
-            alternatives: components["schemas"]["ProductOption"][];
+            kit?: string | null;
         };
         /**
          * Order
@@ -539,6 +549,10 @@ export interface components {
             currency: string;
             /** Lines */
             lines: components["schemas"]["CartLine"][];
+            /** Approveurl */
+            approveUrl?: string | null;
+            /** Paypalstatus */
+            paypalStatus?: string | null;
         };
         /** PayPalAmount */
         PayPalAmount: {
@@ -655,6 +669,12 @@ export interface components {
             currency: string;
             /** Steps */
             steps: string[];
+            /**
+             * Kits
+             * @description Ids of the shared kits (contract/kits.json) whose items are added to materials.
+             * @default []
+             */
+            kits: string[];
             /** Materials */
             materials: components["schemas"]["MaterialLine"][];
         };
@@ -680,11 +700,14 @@ export interface components {
             estimatedHours: number;
             /** Imageurl */
             imageUrl: string | null;
-            /** Linecount */
+            /**
+             * Linecount
+             * @description Number of the project's own lines; shared kit lines are not counted.
+             */
             lineCount: number;
             /**
              * Estimatedtotal
-             * @description Sum of qty x price over every line, owned or not.
+             * @description Sum of qty x price over the project's own lines, owned or not; shared kit lines are left out.
              * @example 24.99
              */
             estimatedTotal: string;
@@ -1090,7 +1113,9 @@ export interface operations {
     createCheckoutOrder: {
         parameters: {
             query?: never;
-            header?: never;
+            header?: {
+                "Idempotency-Key"?: string | null;
+            };
             path?: never;
             cookie?: never;
         };
@@ -1116,7 +1141,7 @@ export interface operations {
                 };
                 content?: never;
             };
-            /** @description Invalid body, unknown owned line id, invalid swap, or empty cart */
+            /** @description Invalid body, unknown owned line id, invalid swap, empty cart, or bad Idempotency-Key */
             422: {
                 headers: {
                     [name: string]: unknown;
