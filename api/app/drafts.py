@@ -24,7 +24,7 @@ from pydantic import ValidationError
 
 from . import agent
 from .cart import CENT
-from .channel3 import Channel3AuthError, Channel3Client, Channel3Error, Offer, Product, pick_best, retailer_name
+from .channel3 import Channel3AuthError, Channel3Client, Channel3Error, Channel3QuotaError, Offer, Product, pick_best, retailer_name
 from .models import DraftLine, DraftMaterial, Project, RecommendationRequest
 from .prices import PriceCache, PriceEntry
 
@@ -294,7 +294,7 @@ class LiveChannel3Pricer:
             # AuthError (bad key / out of credits) is the permanent-degrade case; any other
             # Channel3Error or unexpected failure degrades for this request too. Recorded like a
             # result, so a failing line is attempted once rather than once per draft line.
-            kind = ("auth",) if isinstance(exc, Channel3AuthError) else ("failure",)
+            kind = ("quota",) if isinstance(exc, Channel3QuotaError) else ("auth",) if isinstance(exc, Channel3AuthError) else ("failure",)
             self._once(kind, exc)
             self._results[query] = exc
             return None

@@ -20,6 +20,15 @@ Every call costs a credit, and the project has a fixed budget. So nothing here r
 call raises and the caller decides. The API key is held privately and never appears in errors,
 logs or repr().
 
+Monthly quota. The free tier is 1000 credits a month and anything over is billed, so every search
+first checks the account's own usage count (GET /v1/reporting/usage, docs:
+https://channel3.mintlify.dev/docs/api-reference/v1/reporting-usage.md) and refuses once
+CHANNEL3_CREDIT_LIMIT (default 900, never above 1000) would be passed. The count covers the last
+32 days, so whichever day the provider's month resets on, a whole month is always inside it; it
+counts every request of the account (every key, the script and the server alike), so nothing is
+under-counted. The 100-credit gap under 1000 absorbs the usage count's "near real-time" lag and
+two processes spending at once. If usage cannot be read, the search is refused: fail closed.
+
 Uses urllib from the standard library instead of an HTTP package so the API service gains no
 dependency; tests inject a fake ``send``.
 """
@@ -27,10 +36,14 @@ dependency; tests inject a fake ``send``.
 import json
 import logging
 import os
+import threading
+import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
 from decimal import Decimal, InvalidOperation
 from typing import Any
 
@@ -38,7 +51,13 @@ log = logging.getLogger(__name__)
 
 API_BASE = "https://api.trychannel3.com"
 SEARCH_PATH = "/v1/search"
+USAGE_PATH = "/v1/reporting/usage"
 ENV_KEY = "CHANNEL3_API_KEY"
+ENV_CREDIT_LIMIT = "CHANNEL3_CREDIT_LIMIT"
+FREE_CREDITS_PER_MONTH = 1000
+DEFAULT_CREDIT_LIMIT = 900
+USAGE_WINDOW = timedelta(days=32)
+USAGE_TTL = 600.0  # seconds a usage reading is reused; spends in between are counted locally
 DEFAULT_TIMEOUT = 20.0  # seconds; search p50 is ~800 ms per trychannel3.com/developers
 MAX_LIMIT = 30  # documented maximum for SearchRequest.limit
 MAX_PRICE = Decimal("9999999.99")  # the contract Price pattern allows 7 integer digits
@@ -56,6 +75,10 @@ class Channel3Error(RuntimeError):
 
 class Channel3AuthError(Channel3Error):
     """401 (missing or bad key) or 402 (out of credits): every further call will fail too."""
+
+
+class Channel3QuotaError(Channel3AuthError):
+    """The monthly credit limit is reached, or usage could not be read. No request was sent."""
 
 
 @dataclass(frozen=True)
@@ -164,37 +187,110 @@ def retailer_name(domain: str) -> str:
     return domain.removeprefix("www.") or "unknown retailer"
 
 
+def credit_limit_from_env() -> int:
+    raw = os.environ.get(ENV_CREDIT_LIMIT, "").strip()
+    if not raw:
+        return DEFAULT_CREDIT_LIMIT
+    try:
+        limit = int(raw)
+    except ValueError:
+        raise Channel3Error(f"{ENV_CREDIT_LIMIT} must be a whole number, got {raw!r}") from None
+    if not 0 <= limit <= FREE_CREDITS_PER_MONTH:
+        raise Channel3Error(f"{ENV_CREDIT_LIMIT} must be between 0 and {FREE_CREDITS_PER_MONTH}, got {limit}")
+    return limit
+
+
 class Channel3Client:
     def __init__(
         self,
         api_key: str,
         *,
+        credit_limit: int,
         base_url: str = API_BASE,
         timeout: float = DEFAULT_TIMEOUT,
         send: Send = _urllib_send,
+        clock: Callable[[], float] = time.monotonic,
+        now: Callable[[], datetime] = lambda: datetime.now(UTC),
     ) -> None:
         if not api_key:
             raise ValueError("api_key is empty")
+        if not 0 <= credit_limit <= FREE_CREDITS_PER_MONTH:
+            raise ValueError(f"credit_limit must be between 0 and {FREE_CREDITS_PER_MONTH}")
         self._api_key = api_key
+        self._credit_limit = credit_limit
         self._base_url = base_url.rstrip("/")
         self._timeout = timeout
         self._send = send
+        self._clock = clock
+        self._now = now
+        self._lock = threading.Lock()
+        self._used: int | None = None  # account requests in the window at the last usage reading
+        self._read_at = 0.0
+        self._spent = 0  # searches this client started since that reading
 
     @classmethod
     def from_env(cls, **kwargs: Any) -> "Channel3Client":
         key = os.environ.get(ENV_KEY, "").strip()
         if not key:
             raise Channel3Error(f"{ENV_KEY} is not set")
-        return cls(key, **kwargs)
+        return cls(key, credit_limit=credit_limit_from_env(), **kwargs)
 
     def __repr__(self) -> str:
-        return f"Channel3Client(base_url={self._base_url!r}, timeout={self._timeout})"
+        return f"Channel3Client(base_url={self._base_url!r}, timeout={self._timeout}, credit_limit={self._credit_limit})"
+
+    def remaining_credits(self) -> int:
+        """Searches still allowed under the limit. Raises Channel3QuotaError if usage can't be read."""
+        with self._lock:
+            return self._remaining()
+
+    def _remaining(self) -> int:
+        if self._used is None or self._clock() - self._read_at >= USAGE_TTL:
+            reported = self._read_usage()
+            # The reading may lag our own latest searches, so never count fewer than we know of.
+            known = (self._used or 0) + self._spent
+            self._used, self._spent, self._read_at = max(reported, known), 0, self._clock()
+        return max(0, self._credit_limit - self._used - self._spent)
+
+    def _read_usage(self) -> int:
+        end = self._now().astimezone(UTC).replace(microsecond=0)
+        params = urllib.parse.urlencode({
+            "start_date": (end - USAGE_WINDOW).isoformat(),
+            "end_date": end.isoformat(),
+            "timezone": "UTC",
+        })
+        request = urllib.request.Request(
+            f"{self._base_url}{USAGE_PATH}?{params}",
+            method="GET",
+            headers={"x-api-key": self._api_key, "Accept": "application/json", "User-Agent": USER_AGENT},
+        )
+        try:
+            status, raw = self._send(request, self._timeout)
+        except Channel3Error as exc:
+            raise Channel3QuotaError(f"Channel3 usage unavailable, refusing to search: {exc}") from None
+        if status != 200:
+            raise Channel3QuotaError(f"Channel3 usage {status}, refusing to search: {_detail(raw)}", status)
+        try:
+            total = json.loads(raw)["total_requests"]
+        except (ValueError, KeyError, TypeError):
+            raise Channel3QuotaError("Channel3 usage response unreadable, refusing to search") from None
+        if not isinstance(total, int) or total < 0:
+            raise Channel3QuotaError("Channel3 usage response unreadable, refusing to search")
+        log.info("channel3 usage: %s request(s) in the last %s days, limit %s", total, USAGE_WINDOW.days, self._credit_limit)
+        return total
 
     def search(self, query: str, *, limit: int = 5, country: str = "US", currency: str = "USD") -> list[Product]:
         """One /v1/search call (1 credit). Returns products in Channel3's ranking order.
 
+        Refuses with Channel3QuotaError, before sending anything, once the monthly credit limit is
+        reached. The credit is counted when the call starts, so a failed call still counts.
         Default filters are left on: new condition and in-stock offers only.
         """
+        with self._lock:
+            if self._remaining() < 1:
+                raise Channel3QuotaError(
+                    f"Channel3 monthly credit limit reached ({self._credit_limit}); search not sent"
+                )
+            self._spent += 1
         body = {
             "query": query,
             "limit": max(1, min(limit, MAX_LIMIT)),

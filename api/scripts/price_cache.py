@@ -8,6 +8,8 @@ to be re-run safely:
 - The cache is saved after every call, so a crash or Ctrl-C keeps what was paid for.
 - A 401/402 (bad key, no credits) stops the run at once.
 - --max-calls caps the spend of a single run.
+- The run is refused before any call if it needs more credits than the monthly limit has left
+  (CHANNEL3_CREDIT_LIMIT, checked against Channel3's own usage count; see app/channel3.py).
 
 Run from api/ (the key comes from the environment; never pass it on the command line):
 
@@ -60,6 +62,8 @@ class Searcher(Protocol):
     """What the script needs from Channel3Client; tests pass a fake."""
 
     def search(self, query: str) -> list[Product]: ...
+
+    def remaining_credits(self) -> int: ...
 
 
 @dataclass
@@ -122,6 +126,14 @@ def run(args: argparse.Namespace, make_client: Callable[[], Searcher]) -> int:
         return 2
 
     client = make_client()
+    try:
+        left = client.remaining_credits()
+    except Channel3AuthError as exc:
+        print(f"stopping: {exc}", file=sys.stderr)
+        return 3
+    if len(unique) > left:
+        print(f"refusing: {len(unique)} calls exceeds the {left} credit(s) left this month", file=sys.stderr)
+        return 2
     results: dict[str, list[Product] | Exception] = {}
     priced = missed = failed = suspect = 0
     for job in jobs:

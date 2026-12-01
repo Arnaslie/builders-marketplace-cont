@@ -5,7 +5,13 @@ from decimal import Decimal
 
 import pytest
 
-from app.channel3 import Channel3AuthError, Channel3Error, Offer, Product
+from app.channel3 import (
+    Channel3AuthError,
+    Channel3Error,
+    Channel3QuotaError,
+    Offer,
+    Product,
+)
 from app.prices import PriceCache
 from scripts import price_cache
 from scripts.price_cache import pick_best
@@ -22,9 +28,13 @@ def product(pid: str, *offers: Offer) -> Product:
 
 
 class FakeClient:
-    def __init__(self, fail: dict[str, Exception] | None = None) -> None:
+    def __init__(self, fail: dict[str, Exception] | None = None, left: int = 1000) -> None:
         self.queries: list[str] = []
         self.fail = fail or {}
+        self.left = left
+
+    def remaining_credits(self) -> int:
+        return self.left
 
     def search(self, query: str) -> list[Product]:
         self.queries.append(query)
@@ -189,6 +199,21 @@ def test_reject_file_refuses_unknown_lines(out, tmp_path) -> None:
 def test_max_calls_refuses_before_spending(out) -> None:
     client = FakeClient()
     assert run(out, client, "--max-calls", "3") == 2
+    assert client.queries == [] and not out.exists()
+
+
+def test_run_needing_more_than_the_credits_left_this_month_is_refused(out) -> None:
+    client = FakeClient(left=2)
+    assert run(out, client, "--project", "proj-chair") == 2
+    assert client.queries == [] and not out.exists()
+
+
+def test_unreadable_usage_stops_before_any_search(out) -> None:
+    class NoUsage(FakeClient):
+        def remaining_credits(self) -> int:
+            raise Channel3QuotaError("Channel3 usage 500, refusing to search")
+    client = NoUsage()
+    assert run(out, client, "--project", "proj-chair") == 3
     assert client.queries == [] and not out.exists()
 
 
