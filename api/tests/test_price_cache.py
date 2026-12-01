@@ -1,6 +1,7 @@
 """scripts/price_cache.py with a fake Channel3 client: no network, no credits."""
 
 import json
+from pathlib import Path
 from decimal import Decimal
 
 import pytest
@@ -67,21 +68,24 @@ def out(tmp_path):
     return tmp_path / "prices.json"
 
 
+# The frozen copies conftest serves, so a rewrite of the real chair or knife never moves these counts.
+FROZEN = ["--fixtures", str(Path(__file__).parent / "data" / "fixtures")]
+
+
 def run(out, client: FakeClient, *args: str) -> int:
-    return price_cache.main([*args, "--out", str(out)], make_client=lambda: client)
+    return price_cache.main([*FROZEN, *args, "--out", str(out)], make_client=lambda: client)
 
 
 # The script now defaults to every fixture; these tests pin their numbers to the three flagships.
 FLAGSHIPS = ("proj-chair", "proj-knife", "proj-squat-rack")
 FLAGSHIP_ARGS = [arg for pid in FLAGSHIPS for arg in ("--project", pid)]
-FLAGSHIP_LINE_PREFIXES = ("chair-", "knife-", "rack-")
 
 
 def test_dry_run_calls_nothing_and_writes_nothing(out, capsys) -> None:
     def no_client():
         raise AssertionError("dry run must not build a client (no key needed)")
 
-    assert price_cache.main(["--dry-run", *FLAGSHIP_ARGS, "--out", str(out)], make_client=no_client) == 0
+    assert price_cache.main(["--dry-run", *FROZEN, *FLAGSHIP_ARGS, "--out", str(out)], make_client=no_client) == 0
     assert not out.exists()
     printed = capsys.readouterr().out
     # 39 lines, 37 distinct phrases (drill x3); tape measure, safety glasses and the chair's
@@ -93,7 +97,8 @@ def test_dry_run_calls_nothing_and_writes_nothing(out, capsys) -> None:
 def test_prices_every_flagship_line_once_per_unique_query(out) -> None:
     queries = json.loads((price_cache.DEFAULT_QUERIES).read_text())
     queries.pop("_about")
-    queries = {k: v for k, v in queries.items() if k.startswith(FLAGSHIP_LINE_PREFIXES)}
+    frozen = {line["id"] for path in Path(FROZEN[1]).glob("*.json") for line in json.loads(path.read_text())["materials"]}
+    queries = {k: v for k, v in queries.items() if k in frozen}
     client = FakeClient()
     # Guard off: the fake prices every line at 9.99, which is >4x below the $99 drills.
     assert run(out, client, *FLAGSHIP_ARGS, "--max-ratio", "0") == 0
