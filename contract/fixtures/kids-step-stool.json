@@ -5,15 +5,19 @@
   "title": "Kids' Step Stool",
   "summary": "A two-step stool with hand-hold cutouts. Small enough to finish before the glue in your last project dries.",
   "difficulty": "beginner",
-  "estimatedHours": 2,
+  "estimatedHours": 4,
   "imageUrl": "/projects/kids-step-stool.jpg",
   "currency": "USD",
   "steps": [
-    "Cut the 1x12 into two 14 in sides, a 16 in top tread, a 16 in lower tread and a 16 in back stretcher, then rip both treads to 7 in wide.",
-    "Draw the stepped profile on one side (lower step 6 in high and 7 in deep, top 12 in high), cut it with the jigsaw, then trace it onto the second side and cut that.",
-    "Below the top step on each side, drill two 1 in holes 4 in apart with the spade bit and jigsaw out the waste between them to make a hand-hold slot.",
-    "Glue and screw the treads and back stretcher between the sides with countersunk 1 1/4 in screws. Check the stool for square and for rocking on a flat floor before the glue sets.",
-    "Fill the screw holes, sand to 180 grit and round every edge, then brush on three coats of water-based polyurethane. Let it cure for a week, then add the non-slip tape to the treads and rubber feet underneath."
+    "Clamp the 1x12 to the bench and crosscut it with the jigsaw, guiding the saw base along the speed square held tight to the board: two 12 in sides, two 16 in tread blanks and two 13 in stretcher blanks, which leaves about 14 in spare.",
+    "Clamp each tread blank to the bench, clamp the straight edge saw guide on it, and rip it to 6 1/2 in wide with the jigsaw base riding against the guide on the wide part, your free hand on the saw's knob and never in front of the blade. Rip one stretcher blank into two 4 in strips for the back and middle stretchers and the other into a 3 in strip for the front stretcher, the same way.",
+    "Lay a side blank with its 12 in length running front to back and mark a 6 in wide by 6 in tall notch out of the front top corner, leaving a lower landing 5 1/4 in high and an upper landing 11 1/4 in high. Clamp it to the bench, cut the notch with the jigsaw, trace it onto the second side and cut that, then clamp the two together and sand the notches until they match.",
+    "On the upper part of each side mark two hole centres 2 in below the top edge, 7 1/2 in and 10 1/2 in from the front edge. Drill them with the 1 in spade bit over a clamped scrap, cut along the lines joining the tops and bottoms of the holes with the jigsaw to make a 4 x 1 in hand hold, and sand it smooth.",
+    "Mark the stretchers on the inside faces of the sides: the back one flush with the top and back edges, the middle one flush with the top with its front face on the notch's 6 in line, and the front one flush with the lower landing and the front edge. Drill and countersink two holes through the side at each stretcher end, glue, and drive #8 x 1 1/2 in screws, so the sides stand 13 in apart.",
+    "Stand the frame on a flat floor and check it does not rock and that each side is square to the floor with the speed square, adjusting before the glue sets.",
+    "Glue the landings and set the lower tread on the lower landings with 1/2 in overhanging the front and 3/4 in past each side, and the top tread on the upper landings flush with the back, 1/2 in over the notch line and 3/4 in past each side. Drill and countersink, and fix each tread with two #8 x 1 1/2 in screws into each side and two into every stretcher under it.",
+    "Fill the screw holes, let the filler dry, then sand to 180 grit and round every edge and corner a child could bump.",
+    "Brush on three coats of Polycrylic 2 hours apart, scuffing with 220 grit between coats, and let it cure a week. Stick grip tape across both treads and a rubber foot under each corner, then have an adult stand on the top tread and rock: nothing should creak, shift or tip."
   ],
   "kits": [
     "shop-basics",
@@ -53,7 +57,7 @@
     },
     {
       "id": "kids-step-stool-screws",
-      "name": "#8 x 1 1/4 in flat-head wood screws, 100 pack",
+      "name": "#8 x 1 1/2 in flat-head wood screws, 100 pack",
       "qty": 1,
       "unit": "pack",
       "category": "material",
@@ -61,7 +65,7 @@
       "price": "7.98",
       "currency": "USD",
       "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/%238%201-1%2F4%20in%20wood%20screws",
+      "productUrl": "https://www.homedepot.com/s/%238%20x%201-1%2F2%20in%20wood%20screws",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
@@ -199,6 +203,21 @@
       "productUrl": "https://www.homedepot.com/s/20v%20drill%20driver%20kit",
       "imageUrl": null,
       "ownedDefault": true,
+      "alternatives": []
+    },
+    {
+      "id": "kids-step-stool-saw-guide",
+      "name": "24 in straight edge clamp saw guide",
+      "qty": 1,
+      "unit": "each",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "17.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/24%20in%20straight%20edge%20clamp",
+      "imageUrl": null,
+      "ownedDefault": false,
       "alternatives": []
     }
   ]

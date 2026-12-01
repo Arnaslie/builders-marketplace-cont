@@ -9,12 +9,15 @@
   "imageUrl": "/projects/simple-wooden-chair.jpg",
   "currency": "USD",
   "steps": [
-    "Cut the 2x2 boards into two front legs at 17 1/2 in and two rear legs at 36 in, and the 1x4 boards into seat rails, a back rest and seat slats. The rear legs run past the seat to carry the back.",
-    "Drill pocket holes on both ends of every rail with the pocket hole jig.",
-    "Glue and screw the side rails to the legs to make two side frames; clamp until the glue grabs.",
-    "Join the side frames with the front and back rails, checking the frame is square.",
-    "Screw the seat slats on from below, then fit the back rest between the rear legs about 14 in above the seat, which puts the top of the back about 32 in off the floor.",
-    "Sand from 80 to 220 grit, wipe off the dust, and apply two coats of polyurethane."
+    "With the miter saw cut two 34 in rear legs and two 17 1/2 in front legs from the 2x2s, two per board, and check the first cut of each length with the speed square. The third 2x2 is spare for a crooked board.",
+    "From one 1x4 cut four 16 in seat slats and two 13 in back rails; from the other cut two 13 in seat rails (front and back), two 12 in side seat rails and two 12 in side stretchers. Clamp a stop block to the miter saw fence for each length so matching parts come out identical.",
+    "Set the pocket-hole jig and bit collar for 3/4 in stock and drill two pocket holes in each end of every rail, on the face that will be hidden. On the 12 in rails put them 3/4 in and 2 3/4 in from the top edge, and on the 13 in rails 1 1/4 in and 2 1/4 in, so screws entering a leg from two sides miss each other.",
+    "Build each side frame flat on the floor: glue a side seat rail and clamp it between a front and a rear leg, its top flush with the front leg's top and its outer face flush with the legs' outer faces, and drive 1 1/4 in pocket screws. Add a side stretcher the same way with its bottom edge 4 in above the legs' bottom ends, check both rails meet the legs square with the speed square, and build the second frame as a mirror image.",
+    "Stand the side frames up and glue and pocket-screw the front and back seat rails between them, tops flush with the side rails and faces flush with the legs' outer faces. Measure both diagonals across the top of the seat frame; they should match within 1/16 in.",
+    "Glue and pocket-screw the two back rails between the rear legs with their pocket holes facing the back, the upper one flush with the leg tops and the lower one with its top edge 28 in above the floor.",
+    "Lay the seat slats across the side rails, flush with the outside of the frame: the first 1 1/4 in proud of the front legs, then 1/4 in gaps, so the fourth slat stops against the rear legs. Drill and countersink, glue, and fix each slat with two #8 x 1 1/2 in screws at each end, into the leg tops for the front slat and into the side rails for the rest.",
+    "Set the chair on a flat floor and press each corner; if it rocks, sand the long foot down with 80 grit until it sits still. Sand everything from 80 to 220 grit and soften every edge.",
+    "Wipe off the dust, brush on a coat of polyurethane, let it dry 4 hours, scuff it with 220 grit and brush on the second coat. Let it cure 72 hours, then sit down and lean back hard against the back rails: nothing should creak or shift."
   ],
   "kits": [
     "shop-basics",
@@ -205,6 +208,36 @@
           "imageUrl": null
         }
       ]
+    },
+    {
+      "id": "chair-wood-screws",
+      "name": "#8 x 1 1/2 in flat-head wood screws, 100 pack",
+      "qty": 1,
+      "unit": "pack",
+      "category": "material",
+      "channel3ProductId": null,
+      "price": "7.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/%238%20x%201-1%2F2%20in%20wood%20screws",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
+    },
+    {
+      "id": "chair-countersink",
+      "name": "Countersink drill bit set",
+      "qty": 1,
+      "unit": "set",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "9.97",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/countersink%20drill%20bit%20set",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
     }
   ]
 }

@@ -4,6 +4,7 @@ from pathlib import Path
 from fastapi.testclient import TestClient
 
 from app.main import create_app
+from app.store import fixtures_dir
 from tests.chair import CHAIR_ID, CHAIR_OWNED_DEFAULT
 from tests.fake_paypal import FakePayPal
 
@@ -23,7 +24,7 @@ def test_list_projects(client: TestClient) -> None:
     assert r.status_code == 200
     body = r.json()
     # Listed in fixture file-name order (store.load_projects sorts the files).
-    fixtures = sorted((CONTRACT.parent / "fixtures").glob("*.json"))
+    fixtures = sorted(fixtures_dir().glob("*.json"))
     assert [p["slug"] for p in body] == [json.loads(path.read_text())["slug"] for path in fixtures]
     chair = next(p for p in body if p["id"] == CHAIR_ID)
     assert chair["lineCount"] == 9  # own lines only; kit lines start owned
