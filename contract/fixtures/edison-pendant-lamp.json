@@ -9,13 +9,16 @@
   "imageUrl": "/projects/edison-pendant-lamp.jpg",
   "currency": "USD",
   "steps": [
-    "Work with nothing plugged in. Cut the cord to length, then strip 3/8 in of insulation off each conductor at the socket end with the wire stripper.",
-    "Feed the cord through the socket cap and cord grip, tie an underwriter's knot so a tug on the cord pulls on the knot and not the screws.",
-    "Find the neutral conductor (ribbed or marked) and wrap it clockwise round the silver screw; wrap the smooth hot conductor round the brass screw. Tighten both and check no strands stick out.",
-    "Snap the socket shell over the interior and into the cap, and tighten the cord grip.",
-    "Fit the polarized plug and the inline switch at the other end following their printed instructions, keeping the neutral on the wide blade.",
-    "With the multimeter on continuity, confirm the wide plug blade connects to the socket's threaded shell and the narrow blade to the centre contact only with the switch on, and that the two never connect to each other.",
-    "Drill a pilot hole into a ceiling joist, screw in the swag hook, drape the cord, fit the bulb and plug it in."
+    "This lamp plugs into an outlet; do not wire it into a ceiling box, and have an electrician install any hardwired fixture. Plan the route from the outlet up the wall to a first hook near the ceiling, along the ceiling to a second hook above the hang point, and down to the bulb (about 30 in above a table, or at least 7 ft above a walkway), measure it with the tape measure, add 12 in, and cut the cord to that length with the wire stripper's cutter; if the route is over 14 ft, buy a longer cord.",
+    "Wrap electrical tape tightly round the cloth 2 in from each end so it cannot fray, pull the two conductors apart back to the tape, and strip 1/2 in of insulation from each with the wire stripper's 18 AWG notch. Twist each conductor's strands clockwise into a tight bundle.",
+    "At the plug end, pick the conductor with ribs or a printed stripe if you can see or feel one (otherwise either one) as neutral and mark it with a turn of tape. Open the polarized plug, feed the cord through its body, wrap the neutral clockwise round the silver screw (wide blade) and the other conductor round the brass screw (narrow blade), tighten both, check no strands stick out, and close the plug so its strain-relief jaws grip the cloth jacket; tug the cord, and the jacket, not the screws, should take the pull.",
+    "Set the multimeter to continuity, touch one probe to the wide plug blade and the other to each bare conductor at the socket end in turn; the one that beeps is neutral, so mark it with a turn of tape.",
+    "Loosen the socket cap's cord grip, thread the cord up through the cap, and tie an underwriter's knot in the two conductors so a pull on the cord loads the knot, not the screws. Wrap the neutral clockwise round the silver screw (it connects to the threaded shell) and the other conductor round the brass screw (centre contact), tighten both with the screwdriver, and check no bare wire shows past the screw heads.",
+    "Slide the insulating sleeve and brass shell over the socket interior and press them into the cap until both sides click, then tighten the cord grip onto the cloth. Tug the cord hard; the shell must stay locked and the cord must not slip.",
+    "Fit the inline switch about 4 ft from the plug, where you can reach it from the floor, following its printed diagram so it breaks only the hot conductor (the unmarked one, on the narrow blade) while the neutral runs straight through; tape the cloth at both sides of the switch first. Close the switch body and tighten its screws so it grips the jacket.",
+    "With the lamp unplugged and no bulb in, check with the multimeter on continuity: wide blade to the socket's threaded shell beeps; narrow blade to the centre contact beeps with the switch on and is silent with it off; wide blade to narrow blade is silent in both switch positions, and so is narrow blade to shell. If any check fails, open the part and fix it before the lamp is ever plugged in.",
+    "Find the ceiling joists with the stud finder and mark a hook spot on a joist at each turn of the route. Standing on the step ladder, drill a 1/8 in pilot hole 1 1/4 in deep with the drill at each mark and screw in a swag hook by hand until its shoulder seats; where a hook has to go between joists, use the toggle anchor from the swag hook kit as its package directs.",
+    "Drape the cord over the hooks so it hangs freely, keeping it out of doorways, off the floor and never through a wall or ceiling, fit the LED bulb hand-tight, plug in and switch on. Check that the bulb hangs at least 6 in from the ceiling and walls and that the cord is not pinched or stretched at any hook."
   ],
   "kits": [
     "shop-basics",
@@ -24,7 +27,7 @@
   "materials": [
     {
       "id": "edison-pendant-lamp-cloth-cord",
-      "name": "18/2 SPT-2 cloth-covered lamp cord, 15 ft",
+      "name": "UL-listed 18/2 SPT-2 cloth-covered lamp cord, 15 ft",
       "qty": 1,
       "unit": "each",
       "category": "material",
@@ -69,7 +72,7 @@
     },
     {
       "id": "edison-pendant-lamp-inline-switch",
-      "name": "Inline rotary cord switch for 18/2 lamp cord",
+      "name": "UL-listed inline rotary cord switch for 18/2 lamp cord",
       "qty": 1,
       "unit": "each",
       "category": "material",
@@ -168,6 +171,36 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/20V%20cordless%20drill%20driver%20kit",
+      "imageUrl": null,
+      "ownedDefault": true,
+      "alternatives": []
+    },
+    {
+      "id": "edison-pendant-lamp-electrical-tape",
+      "name": "3/4 in x 60 ft vinyl electrical tape",
+      "qty": 1,
+      "unit": "roll",
+      "category": "material",
+      "channel3ProductId": null,
+      "price": "3.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/3%2F4%20in%20vinyl%20electrical%20tape",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
+    },
+    {
+      "id": "edison-pendant-lamp-ladder",
+      "name": "6 ft fiberglass step ladder",
+      "qty": 1,
+      "unit": "each",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "79.00",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/6%20ft%20fiberglass%20step%20ladder",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []
