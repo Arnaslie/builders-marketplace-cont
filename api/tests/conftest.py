@@ -1,14 +1,20 @@
 import os
+from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
 
-# Tests assert hand-checked totals from contract/fixtures (e.g. chair 340.70). Turn the Channel3
+# Tests assert hand-checked totals (e.g. chair 340.70). Turn the Channel3
 # price overlay off so a committed contract/prices.json cannot change them; the overlay has its
 # own tests (test_prices.py) that point CONTRACT_PRICES_PATH at tests/data/prices.sample.json.
 os.environ["CONTRACT_PRICES_PATH"] = ""
+# Behaviour tests read a frozen copy of the projects they pin (chair, knife, squat rack), so
+# rewriting a project in contract/fixtures never moves a cart total here. test_fixtures.py and
+# test_catalog.py still check every real fixture.
+os.environ["CONTRACT_FIXTURES_DIR"] = str(Path(__file__).parent / "data" / "fixtures")
 
 from app.main import create_app  # noqa: E402
+from app.store import DEFAULT_FIXTURES_DIR  # noqa: E402
 from tests.fake_paypal import FakePayPal  # noqa: E402
 
 FRONTEND = "http://localhost:3000"
@@ -24,6 +30,14 @@ def client(fake_paypal: FakePayPal) -> TestClient:
     # A fresh app per test: the in-memory order book never leaks between tests.
     # PayPal is the in-memory fake (tests/fake_paypal.py): no network, whatever the environment holds.
     app = create_app(cors_origins=[FRONTEND])
+    app.state.paypal = fake_paypal.client()
+    return TestClient(app)
+
+
+@pytest.fixture
+def catalog_client(fake_paypal: FakePayPal) -> TestClient:
+    """Like ``client``, but serving the real contract/fixtures instead of the frozen copy."""
+    app = create_app(cors_origins=[FRONTEND], fixtures=DEFAULT_FIXTURES_DIR)
     app.state.paypal = fake_paypal.client()
     return TestClient(app)
 

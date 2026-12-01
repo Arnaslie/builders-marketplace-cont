@@ -9,10 +9,13 @@
   "imageUrl": "/projects/tomato-cages.jpg",
   "currency": "USD",
   "steps": [
-    "Unroll the wire mesh and cut six lengths, each 6 ft long and 3 ft tall.",
-    "Bend each length into a cylinder, overlapping the cut ends and wiring them together.",
-    "Crimp the top ring of each cage to a 5 ft circle so the plant grows up the centre.",
-    "Drive a 6 ft stake beside each cage and tie the stake to the cage at two heights."
+    "Put on leather work gloves and safety glasses before you open the roll; cut wire ends spring back and are sharp. Unroll about 7 ft of the 36 in mesh on a driveway with the curl facing down, and have a helper stand on the loose end or weigh it down with bricks.",
+    "The mesh has vertical wires every 2 in. Count 37 vertical wires from the factory end (72 in), then with the bolt cutters snip every horizontal wire just before the 38th vertical wire, so the piece ends in bare 2 in tails and the roll keeps a clean vertical wire. Cut six pieces this way; they use 37 ft of the 50 ft roll.",
+    "Stand a piece on its long edge and bend it into a cylinder about 23 in across, bringing the tailed end round until the tails reach the first vertical wire. With the lineman's pliers wrap each 2 in tail tightly around that wire and curl the tip inward so no point sticks out.",
+    "Cut three 8 in lengths of tie wire with the pliers' cutters and twist one around the seam at the top, middle and bottom, pressing the cut ends flat. Squeeze the cage: the seam must not slip or spring open.",
+    "Set each cage over a tomato seedling soon after planting, at least 3 ft from the next cage, and twist it back and forth until the bottom edge sinks about 1 in into the soil.",
+    "Push two 6 ft bamboo stakes into the soil just inside each cage on opposite sides, then tap them down with the rubber mallet until 12 in is buried. Wiggle each stake; it must not lean when you push it.",
+    "Tie each stake to a horizontal wire of the cage at 12 in and 30 in above the soil with twist ties. As the plant grows, tuck side branches back inside the cage instead of letting them hang over the top."
   ],
   "kits": [
     "shop-basics"
@@ -20,15 +23,15 @@
   "materials": [
     {
       "id": "tc-mesh",
-      "name": "2 in x 4 in welded wire mesh, 5 ft x 10 ft",
-      "qty": 2,
+      "name": "2 in x 4 in 14-gauge welded wire fence, 36 in x 50 ft",
+      "qty": 1,
       "unit": "roll",
       "category": "material",
       "channel3ProductId": null,
-      "price": "34.98",
+      "price": "59.98",
       "currency": "USD",
       "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/2%20in%20x%204%20in%20welded%20wire%20mesh%205%20ft%20x%2010%20ft",
+      "productUrl": "https://www.homedepot.com/s/36%20in%20x%2050%20ft%202%20x%204%20welded%20wire%20fence",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
@@ -89,6 +92,51 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/bolt%20cutters%2014%20in",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
+    },
+    {
+      "id": "tomato-cages-pliers",
+      "name": "8 in lineman's pliers",
+      "qty": 1,
+      "unit": "each",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "14.97",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/8%20in%20lineman%20pliers",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
+    },
+    {
+      "id": "tomato-cages-gloves",
+      "name": "Leather work gloves",
+      "qty": 1,
+      "unit": "pair",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "12.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/leather%20work%20gloves",
+      "imageUrl": null,
+      "ownedDefault": false,
+      "alternatives": []
+    },
+    {
+      "id": "tomato-cages-mallet",
+      "name": "Rubber mallet",
+      "qty": 1,
+      "unit": "each",
+      "category": "tool",
+      "channel3ProductId": null,
+      "price": "9.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/Rubber%20mallet",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
