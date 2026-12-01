@@ -20,6 +20,12 @@
     "Hang the doors on T-hinges. Fit barrel bolts and clip a carabiner through each bolt, because raccoons can open a latch that needs only one motion.",
     "Stain every outside surface and let it cure fully before the birds move in. Then add 3 in of pine shavings to the coop floor."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "chicken-coop-for-four-2x4",
@@ -259,21 +265,6 @@
       "productUrl": "https://www.lowes.com/search?searchTerm=Aviation%20tin%20snips",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "chicken-coop-for-four-square",
-      "name": "Speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/Speed%20square",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     },
     {

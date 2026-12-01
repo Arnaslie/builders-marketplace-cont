@@ -42,7 +42,7 @@ def test_uncached_and_wrong_currency_lines_keep_fixture_values(with_sample) -> N
 def test_stale_entries_are_ignored(with_sample) -> None:
     store = FixtureStore.from_dir(fixtures_dir())  # sample has chair-hammer, which no fixture has
     assert "chair-hammer" not in {line.id for line in store.by_id("proj-chair").materials}
-    assert len(store.by_id("proj-chair").materials) == 12
+    assert len(store.by_id("proj-chair").materials) == 18  # 9 own lines + 9 kit lines
 
 
 def test_overlay_off_by_env(monkeypatch) -> None:
@@ -71,7 +71,7 @@ def test_api_serves_overlaid_prices(with_sample) -> None:
     assert pine["price"] == "3.47"
     assert pine["channel3ProductId"] == "c3pine22"
     summary = next(p for p in client.get("/projects").json() if p["id"] == "proj-chair")
-    assert summary["estimatedTotal"] == "365.19"  # 364.62 + 3 x (3.47 - 3.28)
+    assert summary["estimatedTotal"] == "341.27"  # own lines 340.70 + 3 x (3.47 - 3.28)
     cart = client.post("/agent/build-cart", json={"projectId": "proj-chair"}).json()
     assert next(line for line in cart["lines"] if line["lineId"] == "chair-pine-2x2")["unitPrice"] == "3.47"
 

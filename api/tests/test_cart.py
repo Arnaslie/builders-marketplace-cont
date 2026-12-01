@@ -1,7 +1,8 @@
 """Unit tests for the deterministic cart rules in app/cart.py, using the chair fixture.
 
-Chair numbers (all USD): full project 364.62; owned-default tools (drill 99.00, tape 9.97,
-glasses 4.98) bring it to 250.67. Cheapest alternatives and line savings:
+Chair numbers (all USD): own lines 340.70 plus kit lines 89.26 (shop-basics 30.39,
+power-tool-safety 34.94, finishing 23.93) is 429.96. The owned defaults (the drill 99.00 and every
+kit line) bring it to 241.70. Cheapest alternatives and line savings:
 miter saw 104.02, pocket jig 20.00, clamps 12.00, polyurethane 7.00.
 """
 
@@ -9,8 +10,7 @@ import pytest
 
 from app.cart import UnknownLineError, build_cart
 from app.store import FixtureStore, fixtures_dir
-
-OWNED = ["chair-drill", "chair-tape-measure", "chair-safety-glasses"]
+from tests.chair import CHAIR_OWNED_DEFAULT as OWNED
 
 
 @pytest.fixture(scope="module")
@@ -20,15 +20,15 @@ def chair():
 
 def test_no_owned_no_budget_buys_everything(chair) -> None:
     cart = build_cart(chair, [], None)
-    assert len(cart.lines) == 12
-    assert cart.subtotal == "364.62"
+    assert len(cart.lines) == 18  # 9 own lines + 9 kit lines
+    assert cart.subtotal == "429.96"
     assert cart.swaps == []
     assert cart.within_budget is True
 
 
 def test_owned_lines_are_skipped(chair) -> None:
     cart = build_cart(chair, OWNED, None)
-    assert cart.subtotal == "250.67"
+    assert cart.subtotal == "241.70"
     assert cart.skipped_line_ids == OWNED
     assert not {line.line_id for line in cart.lines} & set(OWNED)
 
@@ -36,14 +36,14 @@ def test_owned_lines_are_skipped(chair) -> None:
 def test_budget_already_met_means_no_swaps(chair) -> None:
     cart = build_cart(chair, OWNED, "300.00")
     assert cart.swaps == []
-    assert cart.subtotal == "250.67"
+    assert cart.subtotal == "241.70"
     assert cart.within_budget is True
 
 
 def test_largest_saving_first_and_stop_when_within_budget(chair) -> None:
-    cart = build_cart(chair, OWNED, "120.00")
+    cart = build_cart(chair, OWNED, "110.00")
     assert [s.line_id for s in cart.swaps] == ["chair-miter-saw", "chair-pocket-jig", "chair-clamps"]
-    assert cart.subtotal == "114.65"
+    assert cart.subtotal == "105.68"
     assert cart.within_budget is True
     swapped = {line.line_id for line in cart.lines if line.swapped}
     assert swapped == {"chair-miter-saw", "chair-pocket-jig", "chair-clamps"}
@@ -61,9 +61,9 @@ def test_cheapest_alternative_is_chosen(chair) -> None:
 def test_unreachable_budget_applies_all_swaps_and_reports(chair) -> None:
     cart = build_cart(chair, OWNED, "50.00")
     assert len(cart.swaps) == 4
-    assert cart.subtotal == "107.65"
+    assert cart.subtotal == "98.68"
     assert cart.within_budget is False
-    assert len(cart.lines) == 9  # nothing the project needs is dropped
+    assert len(cart.lines) == 8  # nothing the project needs is dropped
 
 
 def test_unknown_owned_id_raises(chair) -> None:

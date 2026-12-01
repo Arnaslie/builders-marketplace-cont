@@ -17,6 +17,13 @@
     "Mix the thermal layer from fire clay and sand (about 1 to 2.5, adjusted until a rolled sausage bends without cracking), stamping it with water on the tarp. Pack a 3 in layer over the form with no straw in it, because straw burns out next to the fire.",
     "After one to three days cut the door, scoop out the sand and run small drying fires for a week, checking hearth temperature with the infrared thermometer. Add a 3 in outer insulating layer of clay slip mixed with chopped straw, then a thin plaster coat. Keep the oven under a roof or a fitted tarp; rain dissolves cob."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "cob-pizza-oven-gravel",

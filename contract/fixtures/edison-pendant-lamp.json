@@ -17,6 +17,10 @@
     "With the multimeter on continuity, confirm the wide plug blade connects to the socket's threaded shell and the narrow blade to the centre contact only with the switch on, and that the two never connect to each other.",
     "Drill a pilot hole into a ceiling joist, screw in the swag hook, drape the cord, fit the bulb and plug it in."
   ],
+  "kits": [
+    "shop-basics",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "edison-pendant-lamp-cloth-cord",

@@ -18,6 +18,11 @@
     "Screed the exposed rim flat, cover the form with plastic sheet, and leave it for two days. Unscrew the walls, pull out the foam, and keep the table covered for five more days. Expect about 120 lb.",
     "Wet-sand the faces with the diamond pads, rub a slurry of leftover mix into any pinholes, and let it dry for two days. Apply two coats of concrete sealer and stick felt pads on the bottom rim."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "concrete-side-table-concrete",
@@ -290,21 +295,6 @@
       "alternatives": []
     },
     {
-      "id": "concrete-side-table-respirator",
-      "name": "N95 disposable respirator, 10 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/n95%20respirator%2010%20pack",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "concrete-side-table-gloves",
       "name": "Nitrile-coated work gloves",
       "qty": 1,
@@ -315,21 +305,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/nitrile%20coated%20work%20gloves",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "concrete-side-table-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

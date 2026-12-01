@@ -15,6 +15,11 @@
     "Screw the back slats in place and cap the top arms.",
     "Fit the stays so the seat props open, then sand and seal the whole bench twice."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "gs-cedar",

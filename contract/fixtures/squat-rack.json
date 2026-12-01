@@ -17,6 +17,11 @@
     "Bolt the J-hooks through the holes at your squat height with carriage bolts, washers and nuts; tighten with the socket set.",
     "Load an empty bar first and check both stands are level and steady before adding weight."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "rack-2x6",
@@ -254,21 +259,6 @@
       ]
     },
     {
-      "id": "rack-speed-square",
-      "name": "7 in speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=7%20in%20speed%20square",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "rack-clamps",
       "name": "12 in bar clamps, 2 pack",
       "qty": 1,
@@ -281,36 +271,6 @@
       "productUrl": "https://www.homedepot.com/s/12%20in%20bar%20clamp%202%20pack",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "rack-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "rack-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

@@ -28,7 +28,7 @@ Preconditions: `$V doctor "$RUN"` exits 0.
 
 - **Server HTML.** `$V get "$RUN" /projects/simple-wooden-chair project-chair` -> `200`; body
   contains `Cost Breakdown`, `id="cost-charts"`, `id="cost-by-category"`, and a summary
-  `Tools: $193.97, Materials: $56.70. Total to buy: $250.67.`
+  `Tools: $193.97, Materials: $47.73. Total to buy: $241.70.`
 - **Screenshot.** `$V shot "$RUN" /projects/simple-wooden-chair project-chair` (pre-hydration, so
   the canvases are empty there; use the driver for the rendered charts).
 - **Interactive.** `$V drive "$RUN" cost-charts` -> exit 0, every line `ok`; writes

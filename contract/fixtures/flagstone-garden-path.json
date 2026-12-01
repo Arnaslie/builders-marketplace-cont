@@ -19,6 +19,12 @@
     "Wait for a dry day with dry stones. Sweep polymeric sand into the joints, tamp it down, and top it up to 1/4 in below the stone surface. Sweep then blow every grain off the stone faces, or it will leave a haze.",
     "Mist the joints with a hose as the bag directs, without flooding them, and keep foot traffic off for 24 hours. Check that the product is rated for flagstone joints this wide before you buy."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "flagstone-garden-path-flagstone",
@@ -241,21 +247,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/3%20lb%20drilling%20hammer",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "flagstone-garden-path-glasses",
-      "name": "Safety glasses",
-      "qty": 1,
-      "unit": "pair",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "6.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/Safety%20glasses",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

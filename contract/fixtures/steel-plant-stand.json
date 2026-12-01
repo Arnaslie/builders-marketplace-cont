@@ -17,6 +17,12 @@
     "Knock off the flux slag with the wire brush and dress any sharp spots with the flap disc. Wipe the frame down again, prime it, and give it two coats of satin black. Press the plastic caps into the leg ends.",
     "Cut the cedar into six 24 in slats, two per tier. Drill 3/16 in holes up through both walls of the long rails and screw the slats on from underneath. Weld and grind only in a ventilated space with the helmet, gloves and long sleeves on."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "steel-plant-stand-tube",
@@ -239,21 +245,6 @@
       "currency": "USD",
       "retailer": "Amazon",
       "productUrl": "https://www.amazon.com/s?k=90-degree%20magnetic%20welding%20square%2C%202%20pk",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "steel-plant-stand-wire-brush",
-      "name": "Steel wire brush",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "6.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/Steel%20wire%20brush",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

@@ -1,7 +1,7 @@
 """The Claude agent behind /agent/build-cart, tested against a scripted fake client (no network).
 
-Chair, owned defaults (drill, tape, glasses): subtotal 250.67. With a 200.00 budget the
-deterministic cart swaps only the miter saw to the 24.98 miter box (146.65). Alternatives by
+Chair, owned defaults (the drill and every kit line): subtotal 241.70. With a 200.00 budget the
+deterministic cart swaps only the miter saw to the 24.98 miter box (137.68). Alternatives by
 index: miter saw 0 = miter box 24.98, 1 = circular saw 59.00; pocket jig 0 = mini jig 19.99
 (saves 20.00); polyurethane 0 = half pint 8.98 (saves 7.00).
 """
@@ -15,8 +15,8 @@ from app import agent
 from app.agent import build_agent_cart
 from app.main import create_app
 from app.store import FixtureStore, fixtures_dir
+from tests.chair import CHAIR_OWNED_DEFAULT as OWNED
 
-OWNED = ["chair-drill", "chair-tape-measure", "chair-safety-glasses"]
 SAW_TO_CIRCULAR = {"line_id": "chair-miter-saw", "alternative_index": 1, "reason": "A circular saw still makes straight cuts."}
 
 
@@ -66,7 +66,7 @@ def test_valid_swap_is_applied_and_priced_by_cart_rules(chair, monkeypatch) -> N
     assert cart.swaps[0].to.price == "59.00"  # the agent's pick, not the cheapest
     assert cart.swaps[0].savings == "70.00"
     assert cart.swaps[0].reason == SAW_TO_CIRCULAR["reason"]
-    assert cart.subtotal == "180.67"
+    assert cart.subtotal == "171.70"
     assert cart.within_budget is True
     saw = next(line for line in cart.lines if line.line_id == "chair-miter-saw")
     assert (saw.swapped, saw.unit_price, saw.reason) == (True, "59.00", SAW_TO_CIRCULAR["reason"])
@@ -119,16 +119,16 @@ def test_invented_line_is_dropped_but_valid_swap_kept(chair, monkeypatch) -> Non
 def test_only_invalid_proposals_fall_back_to_deterministic(chair, monkeypatch, bad) -> None:
     cart = run(chair, FakeClient(submit(bad)), monkeypatch=monkeypatch)
     assert cart.agent_used is False
-    assert cart.subtotal == "146.65"
+    assert cart.subtotal == "137.68"
     assert [s.line_id for s in cart.swaps] == ["chair-miter-saw"]
 
 
 def test_cart_that_would_be_over_budget_is_rejected(chair, monkeypatch) -> None:
     only_poly = {"line_id": "chair-polyurethane", "alternative_index": 0, "reason": "Half pint is plenty."}
-    cart = run(chair, FakeClient(submit(only_poly)), monkeypatch=monkeypatch)  # 243.67 > 200.00
+    cart = run(chair, FakeClient(submit(only_poly)), monkeypatch=monkeypatch)  # 234.70 > 200.00
     assert cart.agent_used is False
     assert cart.within_budget is True
-    assert cart.subtotal == "146.65"
+    assert cart.subtotal == "137.68"
 
 
 def test_second_swap_of_same_line_is_ignored(chair, monkeypatch) -> None:
@@ -140,13 +140,13 @@ def test_second_swap_of_same_line_is_ignored(chair, monkeypatch) -> None:
 def test_no_api_key_uses_deterministic_cart(chair) -> None:
     cart = build_agent_cart(chair, OWNED, "200.00")  # conftest removes LLM_API_KEY
     assert cart.agent_used is False
-    assert cart.subtotal == "146.65"
+    assert cart.subtotal == "137.68"
 
 
 def test_client_error_falls_back(chair, monkeypatch) -> None:
     cart = run(chair, FakeClient(TimeoutError("slow")), monkeypatch=monkeypatch)
     assert cart.agent_used is False
-    assert cart.subtotal == "146.65"
+    assert cart.subtotal == "137.68"
 
 
 def test_model_that_never_submits_falls_back(chair, monkeypatch) -> None:
@@ -171,7 +171,7 @@ def test_route_returns_agent_cart(monkeypatch) -> None:
     assert r.status_code == 200
     body = r.json()
     assert body["agentUsed"] is True
-    assert body["subtotal"] == "180.67"
+    assert body["subtotal"] == "171.70"
     assert body["swaps"][0]["reason"] == SAW_TO_CIRCULAR["reason"]
 
 

@@ -16,6 +16,11 @@
     "Build a gable roof of 2x4 rafters at 24 in centres on a 2x6 ridge, with 2x4 purlins across the rafters. Fix the corrugated polycarbonate on closure strips with washered roofing screws in oversize pilot holes so the panels can expand.",
     "Frame a door from 2x4s skinned with a polycarbonate offcut and hang it on exterior hinges with a gate latch. Fit automatic vent openers to the hinged vents, then prime and paint all exposed wood, including the window frames."
   ],
+  "kits": [
+    "shop-basics",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "greenhouse-from-old-windows-windows",
@@ -348,21 +353,6 @@
       "alternatives": []
     },
     {
-      "id": "greenhouse-from-old-windows-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
       "id": "greenhouse-from-old-windows-work-gloves",
       "name": "Cut-resistant work gloves",
       "qty": 1,
@@ -375,21 +365,6 @@
       "productUrl": "https://www.homedepot.com/s/cut%20resistant%20work%20gloves",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "greenhouse-from-old-windows-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

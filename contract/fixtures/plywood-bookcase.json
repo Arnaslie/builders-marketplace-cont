@@ -19,6 +19,12 @@
     "Glue and brad the 1/4 in back on every 6 in. A square-cut back pulls the case square and keeps it from racking.",
     "Fill the brad holes, sand, and brush on three coats of Polycrylic, scuffing with 220 grit between coats. Fix the top to a wall stud with the anti-tip kit: a 6 ft case can tip over."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "plywood-bookcase-plywood-3-4",
@@ -303,36 +309,6 @@
       "productUrl": "https://www.homedepot.com/s/24%20inch%20framing%20square",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "plywood-bookcase-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "plywood-bookcase-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

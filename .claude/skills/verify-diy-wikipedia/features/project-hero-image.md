@@ -48,9 +48,9 @@ Preconditions:
   matches (that phrase is step 1 of `chair.json` since the rear-leg fix; update this string if the
   fixture step is reworded).
 - **Grid unaffected.** `$V drive "$RUN" materials-grid` must print
-  `drive materials-grid: PASS` and exit 0. It asserts `allRows = 17` (12 lines + 2 group headers +
-  2 subtotals + 1 pinned total), `rows = 12` line rows, `ownedTicked = 3`, `totalInitial = "$250.67"`,
-  `totalAfterUntick = "$349.67"`, `qtyAfter = "5"`, `totalAfterQty = "$356.23"`.
+  `drive materials-grid: PASS` and exit 0. It asserts `allRows = 25` (18 lines + 3 group headers +
+  3 subtotals + 1 pinned total), `rows = 18` line rows, `ownedTicked = 10`, `totalInitial = "$241.70"`,
+  `totalAfterUntick = "$251.67"`, `qtyAfter = "5"`, `totalAfterQty = "$258.23"`.
 - **Screenshot.** `$V shot "$RUN" /projects/simple-wooden-chair hero-page` for the layout.
 
 ## Gotchas

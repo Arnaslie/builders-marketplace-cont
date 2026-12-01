@@ -3,7 +3,7 @@ import os
 import pytest
 from fastapi.testclient import TestClient
 
-# Tests assert hand-checked totals from contract/fixtures (e.g. chair 364.62). Turn the Channel3
+# Tests assert hand-checked totals from contract/fixtures (e.g. chair 340.70). Turn the Channel3
 # price overlay off so a committed contract/prices.json cannot change them; the overlay has its
 # own tests (test_prices.py) that point CONTRACT_PRICES_PATH at tests/data/prices.sample.json.
 os.environ["CONTRACT_PRICES_PATH"] = ""

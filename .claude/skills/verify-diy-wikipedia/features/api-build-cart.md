@@ -22,19 +22,20 @@ LLM yet (`api/app/cart.py`).
 Preconditions:
 
 - `$V doctor "$RUN"` exits 0.
-- `OWNED='["chair-drill","chair-tape-measure","chair-safety-glasses"]'` (the chair's `ownedDefault` tools).
+- `OWNED='["chair-drill","kit-tape-measure","kit-carpenter-pencils","kit-speed-square","kit-safety-glasses","kit-hearing-protection","kit-dust-masks","kit-sandpaper-assortment","kit-paint-brush","kit-lint-free-rags"]'`
+  (the chair's `ownedDefault` lines: its drill and every line from its kits).
 
 - **Owned skip, no budget.** `$V api "$RUN" POST /agent/build-cart api-cart-owned "{\"projectId\":\"proj-chair\",\"owned\":$OWNED}"`.
-  Status `200`; body has `"subtotal":"250.67"`, `"swaps":[]`, `"withinBudget":true`, and
-  `"skippedLineIds":["chair-drill","chair-tape-measure","chair-safety-glasses"]`.
+  Status `200`; body has `"subtotal":"241.70"`, `"swaps":[]`, `"withinBudget":true`, and
+  `"skippedLineIds"` equal to `$OWNED`, in that order.
 - **Budget 200.** `$V api "$RUN" POST /agent/build-cart api-cart-200 "{\"projectId\":\"proj-chair\",\"owned\":$OWNED,\"budget\":\"200.00\"}"`.
-  Status `200`; `"subtotal":"146.65"`, `"withinBudget":true`, one swap with `"lineId":"chair-miter-saw"`,
+  Status `200`; `"subtotal":"137.68"`, `"withinBudget":true`, one swap with `"lineId":"chair-miter-saw"`,
   `"savings":"104.02"`, and a `"reason"` containing `over the 200.00 budget`.
-- **Budget 120.** Same with `"budget":"120.00"` (name `api-cart-120`). `"subtotal":"114.65"`; swaps
+- **Budget 110.** Same with `"budget":"110.00"` (name `api-cart-110`). `"subtotal":"105.68"`; swaps
   in order `chair-miter-saw`, `chair-pocket-jig`, `chair-clamps`. Check order with
-  `grep -o '"lineId":"[a-z0-9-]*","from"' .verify/$RUN/evidence/api-cart-120.body`.
-- **Budget 50.** Same with `"budget":"50.00"` (name `api-cart-50`). `"subtotal":"107.65"`,
-  `"withinBudget":false`, four swaps, nine lines.
+  `grep -o '"lineId":"[a-z0-9-]*","from"' .verify/$RUN/evidence/api-cart-110.body`.
+- **Budget 50.** Same with `"budget":"50.00"` (name `api-cart-50`). `"subtotal":"98.68"`,
+  `"withinBudget":false`, four swaps, eight lines.
 - **Errors.** `$V api "$RUN" POST /agent/build-cart api-cart-404 '{"projectId":"nope"}'` -> `404`;
   `$V api "$RUN" POST /agent/build-cart api-cart-unknown-owned '{"projectId":"proj-chair","owned":["chair-hammer"]}'` -> `422`
   with `chair-hammer` in `detail`; `$V api "$RUN" POST /agent/build-cart api-cart-float '{"projectId":"proj-chair","budget":200}'` -> `422`.

@@ -9,14 +9,14 @@ import { writeFileSync } from "node:fs";
 
 const [base, out] = process.argv.slice(2);
 const EXPECT = {
-  rows: 12,
-  allRows: 17,
-  ownedTicked: 3,
-  totalInitial: "$250.67",
-  untickRow: "chair-drill", // first ticked row in fixture order
-  totalAfterUntick: "$349.67", // + 1 x 99.00 drill
+  rows: 18, // 9 chair lines + 9 lines from its kits (contract/kits.json)
+  allRows: 25,
+  ownedTicked: 10, // the drill + every kit line
+  totalInitial: "$241.70",
+  untickRow: "kit-tape-measure", // first ticked row: the "Your kit" group renders first
+  totalAfterUntick: "$251.67", // + 1 x 9.97 kit tape measure
   qtyAfter: "5",
-  totalAfterQty: "$356.23", // pine 2x2 qty 3 -> 5: + 2 x 3.28
+  totalAfterQty: "$258.23", // pine 2x2 qty 3 -> 5: + 2 x 3.28
 };
 
 const browser = await chromium.launch();
@@ -27,7 +27,7 @@ page.on("pageerror", (e) => consoleErrors.push(`pageerror: ${e.message}`));
 
 const grid = "#materials-grid";
 const total = () => page.locator("#materials-total").innerText();
-// The grid also renders synthetic rows: a group header and a subtotal per category, plus a pinned
+// The grid also renders synthetic rows: a group header and a subtotal per group, plus a pinned
 // total row. Only the line rows are fixture materials/tools, so count and target those by row id.
 const LINE_ROW = `${grid} .ag-row[row-id]:not([row-id^="header:"]):not([row-id^="subtotal:"]):not([row-id="total"])`;
 const got = {};
@@ -49,7 +49,7 @@ try {
   got.totalAfterUntick = await total();
 
   // Edit the pine 2x2 line's quantity to 5 through the number editor. Target it by row id, not by
-  // row-index 0, because row 0 is the "Tools (6)" group header.
+  // row-index 0, because row 0 is the "Your kit (9)" group header.
   const qty = page.locator(`${grid} .ag-row[row-id="chair-pine-2x2"] [col-id="qty"]`);
   await qty.scrollIntoViewIfNeeded();
   await qty.dblclick();

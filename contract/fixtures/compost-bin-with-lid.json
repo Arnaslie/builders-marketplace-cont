@@ -18,6 +18,11 @@
     "Hinge the lid to the top back slat with the two strap hinges and screw the pull handle to the front edge.",
     "Set the bin on its spot and start filling: about three parts browns (dry leaves, cardboard) to one part greens (kitchen scraps, grass) by volume, kept as damp as a wrung-out sponge. Turn it through the open front every two weeks."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "compost-bin-with-lid-cedar-pickets",
@@ -185,21 +190,6 @@
       "alternatives": []
     },
     {
-      "id": "compost-bin-with-lid-speed-square",
-      "name": "7 in speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/7%20inch%20speed%20square",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "compost-bin-with-lid-aviation-snips",
       "name": "Straight-cut aviation snips",
       "qty": 1,
@@ -242,36 +232,6 @@
       "productUrl": "https://www.homedepot.com/s/leather%20work%20gloves",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "compost-bin-with-lid-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "compost-bin-with-lid-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

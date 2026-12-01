@@ -16,6 +16,12 @@
     "Thread the 4 in nipples into the bottom shelf's underside flanges with a foot flange on each, then thread the 12 in nipples between the shelves, turning each column a little at a time to keep the shelves level.",
     "Stand the unit against the wall, check it is level, and screw the anti-tip strap into a wall stud."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "steel-pipe-bookshelf-pine-2x10",
@@ -153,21 +159,6 @@
       "alternatives": []
     },
     {
-      "id": "steel-pipe-bookshelf-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "steel-pipe-bookshelf-anti-tip",
       "name": "Furniture anti-tip strap kit",
       "qty": 1,
@@ -210,21 +201,6 @@
       "productUrl": "https://www.homedepot.com/s/20v%20drill%20driver%20kit",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "steel-pipe-bookshelf-level",
-      "name": "24 in aluminum box level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

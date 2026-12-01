@@ -17,6 +17,11 @@
     "Apply two thin coats of hardwax oil, buffing off the excess after each coat.",
     "Turn the top over on a blanket, mark the leg positions 3 in in from each edge, pre-drill, and screw the hairpin legs on with pan-head screws."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "live-edge-coffee-table-walnut-slab",

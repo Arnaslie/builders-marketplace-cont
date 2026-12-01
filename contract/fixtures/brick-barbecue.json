@@ -17,6 +17,12 @@
     "Line the floor and back of the fire chamber with firebrick set in refractory mortar so ordinary brick never takes direct flame.",
     "Finish with a cap course of bricks on edge, brush off mortar smears, and cover the work for a week. Start with small fires and build to full heat over several cooks."
   ],
+  "kits": [
+    "shop-basics",
+    "finishing",
+    "wall-mounting",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "brick-barbecue-gravel",
@@ -359,21 +365,6 @@
       "currency": "USD",
       "retailer": "Lowe's",
       "productUrl": "https://www.lowes.com/search?searchTerm=nitrile%20coated%20work%20gloves",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "brick-barbecue-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

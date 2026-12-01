@@ -15,6 +15,11 @@
     "Add the short back panel behind each shelf so shoes cannot scuff the wall.",
     "Sand everything to 120 grit and brush on a coat of furniture oil."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "ss-pine",

@@ -14,6 +14,10 @@
     "Crimp the top ring of each cage to a 5 ft circle so the plant grows up the centre.",
     "Drive a 6 ft stake beside each cage and tie the stake to the cage at two heights."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety"
+  ],
   "materials": [
     {
       "id": "tc-mesh",

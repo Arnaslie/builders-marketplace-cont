@@ -16,6 +16,11 @@
     "Sand the top rim smooth and round over the corners by hand.",
     "Brush on two coats of exterior stain on the outside faces and let dry."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "pb-cedar",

@@ -84,8 +84,9 @@ def test_dry_run_calls_nothing_and_writes_nothing(out, capsys) -> None:
     assert price_cache.main(["--dry-run", *FLAGSHIP_ARGS, "--out", str(out)], make_client=no_client) == 0
     assert not out.exists()
     printed = capsys.readouterr().out
-    # 46 lines, 40 distinct phrases (drill x3, safety glasses x3, tape measure x2, sandpaper x2).
-    assert printed.startswith("46 line(s) to price, 0 already cached, 40 Channel3 call(s) (40 credit(s))")
+    # 39 lines, 37 distinct phrases (drill x3); tape measure, safety glasses and the chair's
+    # sandpaper are kit lines now, which the price cache never searches.
+    assert printed.startswith("39 line(s) to price, 0 already cached, 37 Channel3 call(s) (37 credit(s))")
     assert "would search  proj-chair/chair-pine-2x2: '2x2x8 pine lumber board'" in printed
 
 
@@ -134,7 +135,7 @@ def test_project_filter(out) -> None:
     client = FakeClient()
     run(out, client, "--project", "proj-chair")
     assert set(PriceCache.load(out).projects) == {"proj-chair"}
-    assert len(client.queries) == 12
+    assert len(client.queries) == 9  # the chair's own lines, each a distinct phrase
 
 
 def test_default_plans_every_fixture_project(out, capsys) -> None:

@@ -19,6 +19,12 @@
     "Drill the bottom frame for the caster plates and bolt them on with nylon lock nuts: the two braked swivel casters at the rear posts (the handle end), the rigid casters at the front.",
     "Smooth the welds with the flap disc, degrease, then prime and paint. Leave one bare patch on the top frame for the ground clamp."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "rolling-welding-cart-square-tube",
@@ -291,21 +297,6 @@
       "alternatives": []
     },
     {
-      "id": "rolling-welding-cart-face-shield",
-      "name": "Clear full face shield",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/clear%20full%20face%20shield%20grinding",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "rolling-welding-cart-welding-magnets",
       "name": "Magnetic welding squares, 4 pack",
       "qty": 1,
@@ -378,36 +369,6 @@
       "productUrl": "https://www.homedepot.com/s/12%20inch%20combination%20square",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "rolling-welding-cart-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "rolling-welding-cart-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

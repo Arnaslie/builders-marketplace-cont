@@ -4,13 +4,12 @@ from pathlib import Path
 from fastapi.testclient import TestClient
 
 from app.main import create_app
+from tests.chair import CHAIR_ID, CHAIR_OWNED_DEFAULT
 from tests.fake_paypal import FakePayPal
 
 FRONTEND = "http://localhost:3000"  # same origin conftest.client allows
 
 CONTRACT = Path(__file__).resolve().parents[2] / "contract" / "openapi.json"
-CHAIR_ID = "proj-chair"
-CHAIR_OWNED_DEFAULT = ["chair-drill", "chair-tape-measure", "chair-safety-glasses"]
 
 
 def test_healthz(client: TestClient) -> None:
@@ -27,8 +26,8 @@ def test_list_projects(client: TestClient) -> None:
     fixtures = sorted((CONTRACT.parent / "fixtures").glob("*.json"))
     assert [p["slug"] for p in body] == [json.loads(path.read_text())["slug"] for path in fixtures]
     chair = next(p for p in body if p["id"] == CHAIR_ID)
-    assert chair["lineCount"] == 12
-    assert chair["estimatedTotal"] == "364.62"
+    assert chair["lineCount"] == 9  # own lines only; kit lines start owned
+    assert chair["estimatedTotal"] == "340.70"
     assert "materials" not in chair
 
 
@@ -37,7 +36,7 @@ def test_get_project_camel_case(client: TestClient) -> None:
     assert r.status_code == 200
     project = r.json()
     assert project["id"] == CHAIR_ID
-    assert len(project["materials"]) == 12
+    assert len(project["materials"]) == 18  # 9 own lines + 9 kit lines
     line = project["materials"][0]
     assert set(line) >= {
         "id", "name", "qty", "unit", "category", "channel3ProductId", "price",
@@ -58,7 +57,7 @@ def test_build_cart_route(client: TestClient) -> None:
     )
     assert r.status_code == 200
     cart = r.json()
-    assert cart["subtotal"] == "146.65"
+    assert cart["subtotal"] == "137.68"
     assert cart["withinBudget"] is True
     assert cart["skippedLineIds"] == CHAIR_OWNED_DEFAULT
     assert [s["lineId"] for s in cart["swaps"]] == ["chair-miter-saw"]
@@ -91,7 +90,7 @@ def test_checkout_create_and_capture(client: TestClient) -> None:
     assert order["status"] == "CREATED"
     assert order["intent"] == "CAPTURE"
     assert len(order["id"]) == 17
-    assert order["purchase_units"][0]["amount"] == {"currency_code": "USD", "value": "250.67"}
+    assert order["purchase_units"][0]["amount"] == {"currency_code": "USD", "value": "241.70"}
     assert {link["rel"] for link in order["links"]} == {"approve", "capture"}
 
     r = client.post(f"/checkout/orders/{order['id']}/capture")
@@ -101,7 +100,7 @@ def test_checkout_create_and_capture(client: TestClient) -> None:
     assert paid["fulfilment"] == "simulated"
     assert paid["paypalOrderId"] == order["id"]
     assert paid["paypalCaptureId"]
-    assert paid["total"] == "250.67"
+    assert paid["total"] == "241.70"
 
     # Capture is idempotent now (PayPal allows one capture per order): a repeat returns the record.
     again = client.post(f"/checkout/orders/{order['id']}/capture")

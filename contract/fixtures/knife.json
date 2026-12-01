@@ -18,6 +18,12 @@
     "Hand-sand the blade from 120 to 400 grit, then glue the walnut scales on with epoxy and peen the brass pins.",
     "Shape and sand the handle, finish it with oil, and hone the edge on the whetstone."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "knife-1084-steel",
@@ -307,21 +313,6 @@
       "productUrl": "https://www.homedepot.com/s/leather%20welding%20gloves",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "knife-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

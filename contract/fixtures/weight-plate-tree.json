@@ -16,6 +16,13 @@
     "Mark three horns on each of two opposite faces at 10, 22 and 34 in, staggered side to side. Set each at 15 degrees upward with the angle finder so plates cannot slide off, tack it, re-check, then weld everything out in short runs, alternating sides to limit distortion.",
     "Grind sharp edges, wipe the steel clean, prime and paint it, push end caps into the open tube ends and stick rubber pads under the feet. Load the heaviest plates on the lowest horns."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "weight-plate-tree-square-tube",
@@ -255,21 +262,6 @@
       "productUrl": "https://www.homedepot.com/s/protractor%20angle%20finder",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "weight-plate-tree-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

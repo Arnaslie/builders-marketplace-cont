@@ -16,6 +16,13 @@
     "Heat the middle of the bar and bend it over the anvil horn so the curl stands about 2 in out from the plate. Check that all four hooks match before they cool.",
     "Wire-brush off the scale while the steel is still hot, let it cool until wax melts on it without smoking, and rub on paste wax for a black, rust-resistant finish. Mount with black pan-head screws into studs."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "hand-forged-wall-hooks-square-bar",
@@ -168,21 +175,6 @@
       "alternatives": []
     },
     {
-      "id": "hand-forged-wall-hooks-wire-brush",
-      "name": "Stiff steel wire brush",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/steel%20wire%20brush",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "hand-forged-wall-hooks-quench-bucket",
       "name": "Galvanized steel bucket, 5 gal",
       "qty": 1,
@@ -225,21 +217,6 @@
       "productUrl": "https://www.homedepot.com/s/foam%20earplugs%2050%20pair",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "hand-forged-wall-hooks-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

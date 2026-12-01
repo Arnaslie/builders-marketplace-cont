@@ -17,6 +17,11 @@
     "Glue and nail the roof on so it overhangs the front, sand any splinters, and leave the cedar unfinished.",
     "Screw each box through the back to a post or tree 5 to 10 ft up. Wrens defend territory, so put the two boxes at least 100 ft apart."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "birdhouse-kit-for-two-cedar-1x6",
@@ -79,21 +84,6 @@
       "alternatives": []
     },
     {
-      "id": "birdhouse-kit-for-two-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "birdhouse-kit-for-two-hand-saw",
       "name": "15 in fine-cut hand saw",
       "qty": 1,
@@ -104,21 +94,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/15%20in%20hand%20saw",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "birdhouse-kit-for-two-speed-square",
-      "name": "7 in aluminum speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/7%20in%20speed%20square",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
@@ -199,21 +174,6 @@
       "alternatives": []
     },
     {
-      "id": "birdhouse-kit-for-two-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
       "id": "birdhouse-kit-for-two-kids-safety-glasses",
       "name": "Youth safety glasses, ANSI Z87.1",
       "qty": 1,
@@ -224,21 +184,6 @@
       "currency": "USD",
       "retailer": "Amazon",
       "productUrl": "https://www.amazon.com/s?k=youth+safety+glasses+z87",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "birdhouse-kit-for-two-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

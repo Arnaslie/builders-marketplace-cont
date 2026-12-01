@@ -17,6 +17,11 @@
     "Flip the frame, cover the bottom with two overlapping strips of hardware cloth, staple it every 3 in, and trim the edges with tin snips while wearing gloves.",
     "Set the bed in place, check it is level, and fill it with a mix of topsoil and compost."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "cedar-raised-garden-bed-pickets",

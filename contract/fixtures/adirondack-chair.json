@@ -18,6 +18,12 @@
     "Glue and screw the arm braces to the front legs, set the arms level on top, and screw them down into the legs and the upper back support.",
     "Sand to 180 grit, round over every edge a hand or arm will touch, and brush on two coats of timber oil a day apart."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "adirondack-chair-cedar-2x6",
@@ -230,21 +236,6 @@
       "alternatives": []
     },
     {
-      "id": "adirondack-chair-speed-square",
-      "name": "7 in speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/7%20inch%20speed%20square",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "adirondack-chair-clamps",
       "name": "12 in bar clamps, 2 pack",
       "qty": 1,
@@ -257,36 +248,6 @@
       "productUrl": "https://www.homedepot.com/s/12%20inch%20bar%20clamps%202%20pack",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "adirondack-chair-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "adirondack-chair-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

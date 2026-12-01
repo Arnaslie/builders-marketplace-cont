@@ -22,11 +22,6 @@
         "query": "5 inch random orbit sander",
         "reason": "rejected by review: sanding accessory kit, not a random orbit sander"
       },
-      "adirondack-chair-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "adirondack-chair-template": {
         "fetched_at": "2026-11-12T04:18:36Z",
         "query": "Adirondack chair plans paper template full size",
@@ -86,11 +81,6 @@
         "query": "youth kids safety glasses",
         "reason": "rejected by review: youth motocross goggles, not ANSI Z87.1 youth safety glasses"
       },
-      "birdhouse-kit-for-two-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "birdhouse-kit-for-two-wood-glue": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "Titebond III wood glue 8 oz",
@@ -142,11 +132,6 @@
         "fetched_at": "2026-11-12T04:18:47Z",
         "query": "Rutland refractory mortar tub",
         "reason": "suspect match 'Mortar Tub - Forklift 6.5 Cubic ft, Model# 11-675' at 599.99 USD is 24.02x the fixture price 24.98"
-      },
-      "brick-barbecue-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-cedar-raised-garden-bed": {
@@ -181,11 +166,6 @@
         "fetched_at": "2026-11-05T19:52:29Z",
         "query": "Minwax fast drying polyurethane satin quart",
         "reason": "rejected by review: best Channel3 hit was a different product ('Minwax Polyurethane 2 in. Flat Varnish Brush'); fixture price kept"
-      },
-      "chair-safety-glasses": {
-        "fetched_at": "2026-11-05T19:52:29Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: best Channel3 hit was a different product ('Clear Rectangle Glasses'); fixture price kept"
       },
       "chair-wood-glue": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -272,11 +252,6 @@
         "fetched_at": "2026-11-12T04:19:06Z",
         "query": "western red cedar dog ear fence picket 6 ft single",
         "reason": "suspect match 'New Brighton Corbel w/Backplate' at 35.99 USD is 8.41x the fixture price 4.28"
-      },
-      "compost-bin-with-lid-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-concrete-kitchen-countertop": {
@@ -309,11 +284,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "2 in 4x8 rigid foam insulation board",
         "reason": "rejected by review: craft foam board, not 2 in rigid foam insulation"
-      },
-      "concrete-kitchen-countertop-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "concrete-kitchen-countertop-sealer": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -379,11 +349,6 @@
         "query": "Minwax paste finishing wax",
         "reason": "rejected by review: cosmetic product, not paste finishing wax"
       },
-      "concrete-side-table-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "concrete-side-table-sealer": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "water based penetrating concrete sealer quart",
@@ -425,11 +390,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "1 in x 12 in black steel pipe nipple",
         "reason": "rejected by review: BSPT thread, will not seal with NPT malleable fittings"
-      },
-      "doorway-pull-up-bar-rig-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-edison-pendant-lamp": {
@@ -460,11 +420,6 @@
         "query": "5 inch random orbit sander",
         "reason": "rejected by review: sanding accessory kit, not a random orbit sander"
       },
-      "end-grain-cutting-board-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "end-grain-cutting-board-walnut-squares": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "black walnut turning blank 1-3/4 x 1-3/4 x 24",
@@ -481,11 +436,6 @@
         "fetched_at": "2026-11-12T04:19:42Z",
         "query": "18 in stiff push broom",
         "reason": "suspect match '18\" Push Broom w/ Handle - Polypropylene Bristles' at 248.62 USD is 9.95x the fixture price 24.98"
-      },
-      "flagstone-garden-path-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "flagstone-garden-path-level": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -528,11 +478,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "pocket hole screws 1-1/4 coarse 100 pack",
         "reason": "rejected by review: drywall screws, not pocket hole screws"
-      },
-      "floating-nightstand-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "floating-nightstand-small-screws": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -578,11 +523,6 @@
         "query": "blacksmith hot punch and drift",
         "reason": "rejected by review: single machinist drift punch, not a hot punch and drift set"
       },
-      "forged-bottle-opener-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "forged-bottle-opener-steel-bar": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "1/2 in x 36 in hot rolled steel square bar",
@@ -599,11 +539,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "3/4 in x 2 ft x 4 ft sanded plywood panel",
         "reason": "rejected by review: sanding sheets, not a plywood panel"
-      },
-      "garage-pegboard-wall-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-greenhouse-from-old-windows": {
@@ -636,11 +571,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "2x6x10 #2 prime lumber",
         "reason": "rejected by review: 1x2 survey stake, not a 2x6x10 board"
-      },
-      "greenhouse-from-old-windows-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "greenhouse-from-old-windows-silicone": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -684,20 +614,10 @@
         "query": "20 lb propane cylinder full",
         "reason": "rejected by review: Bluetooth propane tank scale, not a propane tank"
       },
-      "hand-forged-wall-hooks-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "hand-forged-wall-hooks-square-bar": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "1/4 in hot rolled steel square bar 36 in",
         "reason": "rejected by review: round rod, not a square bar"
-      },
-      "hand-forged-wall-hooks-wire-brush": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "stiff steel wire brush",
-        "reason": "rejected by review: drill wire cup brush, not a hand wire brush"
       }
     },
     "proj-hand-stitched-leather-wallet": {
@@ -748,11 +668,6 @@
         "query": "pocket hole screws 1-1/4 coarse 100 pack",
         "reason": "rejected by review: drywall screws, not pocket hole screws"
       },
-      "headboard-with-reading-lights-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "headboard-with-reading-lights-wipe-on-poly": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "Minwax wipe on poly satin pint",
@@ -784,11 +699,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "Minwax Polycrylic clear satin quart",
         "reason": "rejected by review: automotive paint catalyst, not Polycrylic"
-      },
-      "kids-step-stool-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "kids-step-stool-wood-filler": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -826,11 +736,6 @@
         "fetched_at": "2026-11-05T19:52:29Z",
         "query": "canola oil 1 gallon",
         "reason": "rejected by review: best Channel3 hit was a different product ('Marvel® Mystery Oil - 1 Gallon'); fixture price kept"
-      },
-      "knife-safety-glasses": {
-        "fetched_at": "2026-11-05T19:52:29Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: best Channel3 hit was a different product ('Clear Rectangle Glasses'); fixture price kept"
       }
     },
     "proj-leather-tool-roll": {
@@ -907,11 +812,6 @@
         "fetched_at": "2026-11-12T04:20:18Z",
         "query": "heat treated wood pallet 48x40",
         "reason": "suspect match 'Scotts Nature Scapes Color Enhanced Mulch Sierra Red Pallet' at 899.98 USD is 45.02x the fixture price 19.99"
-      },
-      "pallet-wall-planter-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-parallettes-pair": {
@@ -919,11 +819,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "PVC primer and cement kit",
         "reason": "rejected by review: PVC misting kit, not PVC primer and cement"
-      },
-      "parallettes-pair-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "parallettes-pair-tee": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -1048,11 +943,6 @@
         "query": "Minwax Polycrylic clear satin quart",
         "reason": "rejected by review: automotive paint catalyst, not Polycrylic"
       },
-      "plywood-bookcase-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "plywood-bookcase-wood-filler": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "stainable wood filler 8 oz",
@@ -1114,16 +1004,6 @@
         "query": "3/16 in proof coil chain per foot",
         "reason": "suspect match 'GIVIMO Welded Galvanized Steel Proof Coil Chain' at 195.99 USD is 79.03x the fixture price 2.48"
       },
-      "rolling-welding-cart-face-shield": {
-        "fetched_at": "2026-11-12T04:20:43Z",
-        "query": "clear polycarbonate face shield with headgear",
-        "reason": "suspect match 'Protective Sports Face Guard' at 59.99 USD is 4.00x the fixture price 14.98"
-      },
-      "rolling-welding-cart-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "rolling-welding-cart-square-tube": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "1 in square steel tube 16 gauge 72 in",
@@ -1177,11 +1057,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "Minwax fast drying polyurethane satin quart",
         "reason": "rejected by review: varnish brush, not polyurethane"
-      },
-      "shoe-rack-bench-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       }
     },
     "proj-soil-moisture-monitor": {
@@ -1227,11 +1102,6 @@
         "query": "inline ATC blade fuse holder 14 AWG",
         "reason": "rejected by review: fuse-box tap, not inline fuse holders"
       },
-      "solar-shed-lighting-kit-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "solar-shed-lighting-kit-solar-panel": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "30W 12V monocrystalline solar panel",
@@ -1248,11 +1118,6 @@
         "fetched_at": "2026-11-05T19:52:29Z",
         "query": "3/4 in x 2 ft x 4 ft sanded plywood panel",
         "reason": "rejected by review: best Channel3 hit was a different product ('Prosand Aluminum Oxide Sanding Sheets'); fixture price kept"
-      },
-      "rack-safety-glasses": {
-        "fetched_at": "2026-11-05T19:52:29Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: best Channel3 hit was a different product ('Clear Rectangle Glasses'); fixture price kept"
       }
     },
     "proj-steel-coat-rack": {
@@ -1280,11 +1145,6 @@
         "fetched_at": "2026-11-12T04:20:59Z",
         "query": "Rust-Oleum clean metal primer spray 12 oz",
         "reason": "suspect match 'Rust-Oleum Stops Rust Automotive Spray Primer' at 69.99 USD is 8.77x the fixture price 7.98"
-      },
-      "steel-coat-rack-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "steel-coat-rack-square-tube": {
         "fetched_at": "2026-11-12T04:31:46Z",
@@ -1362,11 +1222,6 @@
         "query": "Rust-Oleum clean metal primer spray 12 oz",
         "reason": "suspect match 'Rust-Oleum Stops Rust Automotive Spray Primer' at 69.99 USD is 10.03x the fixture price 6.98"
       },
-      "weight-plate-tree-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "weight-plate-tree-square-tube": {
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "2 x 2 inch steel square tube 1/8 wall 6 ft",
@@ -1399,11 +1254,6 @@
         "query": "Rust-Oleum high heat spray paint black 12 oz",
         "reason": "suspect match 'Automotive High Heat Spray Paint' at 64.99 USD is 6.51x the fixture price 9.98"
       },
-      "welded-fire-pit-ring-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
-      },
       "welded-fire-pit-ring-step-bit": {
         "fetched_at": "2026-11-12T04:21:06Z",
         "query": "step drill bit 1/4 to 1-3/8 single",
@@ -1425,11 +1275,6 @@
         "fetched_at": "2026-11-12T04:31:46Z",
         "query": "1x2x8 select pine board lumber",
         "reason": "rejected by review: small craft pine panel, not an 8 ft 1x2"
-      },
-      "wine-rack-wall-unit-safety-glasses": {
-        "fetched_at": "2026-11-12T04:31:46Z",
-        "query": "ANSI Z87 clear safety glasses eyewear",
-        "reason": "rejected by review: hard case for safety glasses, not the glasses"
       },
       "wine-rack-wall-unit-stud-screws": {
         "fetched_at": "2026-11-12T04:21:11Z",
@@ -1538,17 +1383,6 @@
         "title": "Hook and Loop Ceramic Sanding Discs",
         "url": "https://buy.trychannel3.com/feSEK0i-d8bL-V33p7R?o=01M1HSAPS0CEMPCEZ9GQPP1TPW&aid=01M76Y7T10XJCBFXNAK1G3JPC9"
       },
-      "adirondack-chair-speed-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:53:56Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M76Y82496MGWCCY2KVFJ18PY&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M76Y82496MGWCCY2KVFJ18PY"
-      },
       "adirondack-chair-ss-screws-1-25": {
         "channel3_product_id": "GP7epgd",
         "currency": "USD",
@@ -1570,31 +1404,9 @@
         "retailer": "northerntool.com",
         "title": "Midwest Fastener Stainless Steel Square Drive Bugle Head Deck Screws - #8 x 2in., 100 Pcs",
         "url": "https://buy.trychannel3.com/BNouMrd-Sp6I-V33p7R?o=01M59YXGZT7S93N1QD47JG365Y&aid=01M76Y7PBTBYCK874RVP9F4HN3"
-      },
-      "adirondack-chair-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:53:58Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       }
     },
     "proj-bat-house": {
-      "bat-house-brush": {
-        "channel3_product_id": "P7U13Nx",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:54:17Z",
-        "image_url": "https://cdn.trychannel3.com/463ecf8f-0338-4da9-841e-1ee52e29b1ac?aid=01M76Y8PHSAWQVSS9J70YT0AVB&mid=gzeV",
-        "price": "4.49",
-        "query": "2 inch angled paint brush",
-        "retailer": "hobbylobby.com",
-        "title": "Crafter's Collection Angled Paint Brush",
-        "url": "https://buy.trychannel3.com/P7U13Nx-gzeV-V33p7R?o=01M4Z507GKGAF4ESVTD18MWNFX&aid=01M76Y8PHSAWQVSS9J70YT0AVB"
-      },
       "bat-house-caulk-gun": {
         "channel3_product_id": "hICfyMp",
         "currency": "USD",
@@ -1751,17 +1563,6 @@
         "title": "Grip Fast® 1-1/2\" 4D Hot-Dipped Galvanized Smooth Shank Box Nail - 1 lb. Box",
         "url": "https://buy.trychannel3.com/NLelvFN-KojF-V33p7R?o=01M65WBP682QRE5CY8N9CW3VMV&aid=01M76Y8QF9NBWM1ZQKY7TQJ065"
       },
-      "birdhouse-kit-for-two-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:54:20Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
       "birdhouse-kit-for-two-spade-bit": {
         "channel3_product_id": "IcGpDaj",
         "currency": "USD",
@@ -1772,28 +1573,6 @@
         "retailer": "menards.com",
         "title": "Speedbor® Spade Drill Bit",
         "url": "https://buy.trychannel3.com/IcGpDaj-KojF-V33p7R?o=01M64SMC5452WGRHFD404HPF7E&aid=01M76Y8X583K7TN2YZ4CKKFPVM"
-      },
-      "birdhouse-kit-for-two-speed-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:54:22Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M76Y82496MGWCCY2KVFJ18PY&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M76Y82496MGWCCY2KVFJ18PY"
-      },
-      "birdhouse-kit-for-two-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:54:26Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       }
     },
     "proj-brick-barbecue": {
@@ -2231,28 +2010,6 @@
         "retailer": "lowes.com",
         "title": "Pocket-Hole Jig XL",
         "url": "https://buy.trychannel3.com/yd9ZeuR-Qqxu-V33p7R?o=01M4RMW8D44N7JV6WDZA3DZ1YE&aid=01M6PM66QW05ZCDDSSXRHZ2CBR"
-      },
-      "chair-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-05T19:50:14Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M6PM62SPJN9AJH4GCXKJ9BAZ&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M6PM62SPJN9AJH4GCXKJ9BAZ"
-      },
-      "chair-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-05T19:50:22Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M6PM6AHQ7DE8R7B9SDYFFPC3&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M6PM6AHQ7DE8R7B9SDYFFPC3"
       }
     },
     "proj-chicken-coop-for-four": {
@@ -2365,17 +2122,6 @@
         "retailer": "menards.com",
         "title": "10\" Straight Cut Aviation Tin Snips",
         "url": "https://buy.trychannel3.com/5OMAeO0-KojF-V33p7R?o=01M4CYA8SF2R6RGSQCQH27V5N4&aid=01M76YB9EQ7JEBA3W6T97HWC63"
-      },
-      "chicken-coop-for-four-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:55:42Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M76Y82496MGWCCY2KVFJ18PY&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M76Y82496MGWCCY2KVFJ18PY"
       },
       "chicken-coop-for-four-stain": {
         "channel3_product_id": "UbPzIic",
@@ -2623,17 +2369,6 @@
         "title": "Cd-Utility Pull",
         "url": "https://buy.trychannel3.com/VAAXfSt-7Nxp-V33p7R?o=01M1QPN9AAX5KB95C4QXS0HWZ1&aid=01M76YBZFKX0AG22BKQDPCZ0AJ"
       },
-      "compost-bin-with-lid-speed-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:56:04Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M76Y82496MGWCCY2KVFJ18PY&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M76Y82496MGWCCY2KVFJ18PY"
-      },
       "compost-bin-with-lid-staple-gun": {
         "channel3_product_id": "Ja1mgXU",
         "currency": "USD",
@@ -2666,17 +2401,6 @@
         "retailer": "acehardware.com",
         "title": "National Hardware 4 in. L Zinc-Plated Light Strap Hinge 2 pk",
         "url": "https://buy.trychannel3.com/lx53nJw-wAe3-V33p7R?o=01M765MY9YP0TA5FE78KQ1DWSX&aid=01M76YBVJ84EA5GKJ4X7KBQWFC"
-      },
-      "compost-bin-with-lid-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:56:06Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "compost-bin-with-lid-work-gloves": {
         "channel3_product_id": "5GJFN19",
@@ -2801,17 +2525,6 @@
         "title": "Plastic Super Tub",
         "url": "https://buy.trychannel3.com/PQhWYJ4-wAe3-V33p7R?o=01M755NJG261S0H5M3ZRPB67PH&aid=01M76ZNNE2DEBP8VNVQ91V9HFD"
       },
-      "concrete-kitchen-countertop-n95": {
-        "channel3_product_id": "NI8lK7N",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:56:27Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a5b5ffcc-65f2-4176-8f43-43475e357114?aid=01M76YCN9AG8CF3C3WVNBMHGYZ&mid=Qqxu",
-        "price": "24.98",
-        "query": "N95 respirator mask 10 pack",
-        "retailer": "lowes.com",
-        "title": "Xam-Med 10-Pack White Disposable Kn95 Painting Sanding and Fiberglass Disposable Respirator PR-95-U001",
-        "url": "https://buy.trychannel3.com/NI8lK7N-Qqxu-V33p7R?o=01M6SFMYGNBFC7964D0S7B7TBJ&aid=01M76YCN9AG8CF3C3WVNBMHGYZ"
-      },
       "concrete-kitchen-countertop-nitrile-gloves": {
         "channel3_product_id": "2eVX1Ri",
         "currency": "USD",
@@ -2867,17 +2580,6 @@
         "title": "Bon Tool Aluminum Alloy Straightedge Concrete Screed",
         "url": "https://buy.trychannel3.com/JZOMqtC-Qqxu-V33p7R?o=01M6V712B017PPZE9JDPMX5M53&aid=01M76YCVBGJJE2HV5DZKN3BX7V"
       },
-      "concrete-kitchen-countertop-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:56:38Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
-      },
       "concrete-kitchen-countertop-wet-polisher": {
         "channel3_product_id": "sEZVgyt",
         "currency": "USD",
@@ -2891,17 +2593,6 @@
       }
     },
     "proj-concrete-planter-trio": {
-      "concrete-planter-trio-dust-mask": {
-        "channel3_product_id": "NI8lK7N",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:56:50Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a5b5ffcc-65f2-4176-8f43-43475e357114?aid=01M76YDBQDQP9050YV3PTP7E6J&mid=Qqxu",
-        "price": "24.98",
-        "query": "N95 respirator 10 pack",
-        "retailer": "lowes.com",
-        "title": "Xam-Med 10-Pack White Disposable Kn95 Painting Sanding and Fiberglass Disposable Respirator PR-95-U001",
-        "url": "https://buy.trychannel3.com/NI8lK7N-Qqxu-V33p7R?o=01M6SFMYGNBFC7964D0S7B7TBJ&aid=01M76YDBQDQP9050YV3PTP7E6J"
-      },
       "concrete-planter-trio-gloves": {
         "channel3_product_id": "r4ykVS9",
         "currency": "USD",
@@ -3091,17 +2782,6 @@
         "title": "Plastic Drop Cloth",
         "url": "https://buy.trychannel3.com/cssVQQV-BQlp-V33p7R?o=01M5NN1KW3R4C2037EW0VY043Q&aid=01M76YDPVHQC4KZGW607M4T6BB"
       },
-      "concrete-side-table-respirator": {
-        "channel3_product_id": "NI8lK7N",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:57:09Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a5b5ffcc-65f2-4176-8f43-43475e357114?aid=01M76YCN9AG8CF3C3WVNBMHGYZ&mid=Qqxu",
-        "price": "24.98",
-        "query": "N95 respirator mask 10 pack",
-        "retailer": "lowes.com",
-        "title": "Xam-Med 10-Pack White Disposable Kn95 Painting Sanding and Fiberglass Disposable Respirator PR-95-U001",
-        "url": "https://buy.trychannel3.com/NI8lK7N-Qqxu-V33p7R?o=01M6SFMYGNBFC7964D0S7B7TBJ&aid=01M76YCN9AG8CF3C3WVNBMHGYZ"
-      },
       "concrete-side-table-rubber-mallet": {
         "channel3_product_id": "mdTzWob",
         "currency": "USD",
@@ -3136,17 +2816,6 @@
         "retailer": "bestbuy.com",
         "title": "20V PWRCORE 20 Brushless Compact Lithium-Ion 1/2 in. Cordless Drill Driver Kit",
         "url": "https://buy.trychannel3.com/TqKDFjG-p1PB-V33p7R?o=01KZW207F96YRWWXE1CFDAHNR8&aid=01M76Y7YPNW5JWHTT3MS3KQX7E"
-      },
-      "doorway-pull-up-bar-rig-drill-bits": {
-        "channel3_product_id": "cHXgqhT",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:19:27Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/319ff035-1f32-41d2-ab61-d5246dd770ea?aid=01M76ZPSA2TCPZQKDZ35VGB5SQ&mid=Qqxu",
-        "price": "15.98",
-        "query": "21 piece twist drill bit set 1/16 to 3/8",
-        "retailer": "lowes.com",
-        "title": "SKIL 21-Piece Assorted High-speed Steel Screw Machine Length Twist Drill Bit Set",
-        "url": "https://buy.trychannel3.com/cHXgqhT-Qqxu-V33p7R?o=01M6BGRPM643AYBFF5PBEW1S67&aid=01M76ZPSA2TCPZQKDZ35VGB5SQ"
       },
       "doorway-pull-up-bar-rig-floor-flanges": {
         "channel3_product_id": "3Hw4zbh",
@@ -3192,17 +2861,6 @@
         "title": "Cloth Hockey Tape",
         "url": "https://buy.trychannel3.com/zz5b8oM-D3mP-V33p7R?o=01M24F54H6V0TW486P0C9YQ7M7&aid=01M76YEEHV95NCR8Z58ZXWW3R5"
       },
-      "doorway-pull-up-bar-rig-level": {
-        "channel3_product_id": "OPVATur",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:57:32Z",
-        "image_url": "https://cdn.trychannel3.com/3e85168b-ddb3-45db-968d-e82dbc457a0e?aid=01M76YENRNHEPPSD43MRYDT7CF&mid=5mOa",
-        "price": "19.99",
-        "query": "24 inch level",
-        "retailer": "harborfreight.com",
-        "title": "24 in. Solid Aluminum Level",
-        "url": "https://buy.trychannel3.com/OPVATur-5mOa-V33p7R?o=01KYSGZH3X00QQBFSGMEBX056C&aid=01M76YENRNHEPPSD43MRYDT7CF"
-      },
       "doorway-pull-up-bar-rig-pipe-bar": {
         "channel3_product_id": "Jy00LK6",
         "currency": "USD",
@@ -3235,28 +2893,6 @@
         "retailer": "harborfreight.com",
         "title": "3/8 In. Drive SAE Socket Set",
         "url": "https://buy.trychannel3.com/5l8BilP-5mOa-V33p7R?o=01KZ6CTZV4WRTQ49HTBZH1SMA5&aid=01M76ZPV5JSR6FHF469TNXT1FJ"
-      },
-      "doorway-pull-up-bar-rig-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:57:27Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
-      },
-      "doorway-pull-up-bar-rig-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:57:32Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "doorway-pull-up-bar-rig-washers": {
         "channel3_product_id": "4iOt4Ye",
@@ -3371,17 +3007,6 @@
         "retailer": "harborfreight.com",
         "title": "Combination Square",
         "url": "https://buy.trychannel3.com/bs2NLKu-5mOa-V33p7R?o=01KYSGWKGKKH1D7TF7H59Z362E&aid=01M76YFG99QAW3Y2R7KD1Y4NJZ"
-      },
-      "end-grain-cutting-board-ear-muffs": {
-        "channel3_product_id": "VRVld3q",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:01Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/580900b7-de81-4e3e-8dea-9a1623433893?aid=01M76YFHF3KR67B75GNEW6KVDP&mid=6Uzl",
-        "price": "11.49",
-        "query": "earmuff hearing protection",
-        "retailer": "officedepot.com",
-        "title": "3M Reusable Folding Earmuff Reusable Hearing Protection Earmuffs Noise Reduction Rating (Nrr) Of 25 dB Noise Reduction Rating 90563H1-DC",
-        "url": "https://buy.trychannel3.com/VRVld3q-6Uzl-V33p7R?o=01M3C964EXMH7NHV78527ZBJTD&aid=01M76YFHF3KR67B75GNEW6KVDP"
       },
       "end-grain-cutting-board-mineral-oil": {
         "channel3_product_id": "a46vBY4",
@@ -3706,17 +3331,6 @@
         "title": "Flat Cabinet Drawer Bar Pull",
         "url": "https://buy.trychannel3.com/Ao2H3hc-FgTK-V33p7R?o=01M1B4W6BADPJYAG2NNT09637T&aid=01M76YGG8MZZSPAZ9XGCJ8GP4D"
       },
-      "floating-nightstand-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:34Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
       "floating-nightstand-saw-guide": {
         "channel3_product_id": "koAkBv2",
         "currency": "USD",
@@ -3727,28 +3341,6 @@
         "retailer": "acehardware.com",
         "title": "Bora WTX Ruled Clamp Edge",
         "url": "https://buy.trychannel3.com/koAkBv2-wAe3-V33p7R?o=01M740JGH5YEV1A8C9ZQGYP41K&aid=01M76YGM08PVBWERVS5EAKCWRD"
-      },
-      "floating-nightstand-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:40Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
-      },
-      "floating-nightstand-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:40Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "floating-nightstand-wood-glue": {
         "channel3_product_id": "d6dMe0C",
@@ -3796,28 +3388,6 @@
         "title": "20V PWRCORE 20 Brushless Compact Lithium-Ion 1/2 in. Cordless Drill Driver Kit",
         "url": "https://buy.trychannel3.com/TqKDFjG-p1PB-V33p7R?o=01KZW207F96YRWWXE1CFDAHNR8&aid=01M76Y7YPNW5JWHTT3MS3KQX7E"
       },
-      "floating-wall-shelf-level": {
-        "channel3_product_id": "CtzBj7I",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:45Z",
-        "image_url": "https://cdn.trychannel3.com/76260a80-4dd7-4eb9-a769-5fd22c8f2497?aid=01M76YGW1X2C4FTDP4DQ99MGHE&mid=7Nxp",
-        "price": "31.49",
-        "query": "24 inch aluminum box level",
-        "retailer": "tractorsupply.com",
-        "title": "Aluminum Box Level",
-        "url": "https://buy.trychannel3.com/CtzBj7I-7Nxp-V33p7R?o=01M1GG2CXB83T3DAAAVSDC37P5&aid=01M76YGW1X2C4FTDP4DQ99MGHE"
-      },
-      "floating-wall-shelf-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:42Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
       "floating-wall-shelf-structural-screws": {
         "channel3_product_id": "ByjGzIa",
         "currency": "USD",
@@ -3828,17 +3398,6 @@
         "retailer": "tractorsupply.com",
         "title": "Power Pro Premium Interior Construction Screws",
         "url": "https://buy.trychannel3.com/ByjGzIa-7Nxp-V33p7R?o=01M1D0TWJE4QNFJ7J75GPKP9WY&aid=01M76YGSS4VD35J9YQ9J7HFHA3"
-      },
-      "floating-wall-shelf-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:58:44Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
       },
       "floating-wall-shelf-wood-glue": {
         "channel3_product_id": "d6dMe0C",
@@ -3952,17 +3511,6 @@
         "title": "Portable Propane Forge, Single Burner Blacksmith and Knife Making Furnace Kit",
         "url": "https://buy.trychannel3.com/DBpCTIb-K6RA-V33p7R?o=01M4158AAJ1YBY0GE5041GG230&aid=01M76YH19V2RGTK2YM288BMDFJ"
       },
-      "forged-bottle-opener-wire-brush": {
-        "channel3_product_id": "jVyLp1B",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:59:00Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/9d0938b6-af0e-41ad-a494-c447e86833d5?aid=01M76YHB2N8K6Z65GEGXJQ9E1N&mid=9Hkm",
-        "price": "6.65",
-        "query": "steel wire scratch brush",
-        "retailer": "jbtools.com",
-        "title": "SG Tool Aid 17150 Scratch Brush, Standard",
-        "url": "https://buy.trychannel3.com/jVyLp1B-9Hkm-V33p7R?o=01M32QNTW52DE2JC5WZ3JN95KG&aid=01M76YHB2N8K6Z65GEGXJQ9E1N"
-      },
       "forged-bottle-opener-work-gloves": {
         "channel3_product_id": "5GJFN19",
         "currency": "USD",
@@ -4063,39 +3611,6 @@
         "retailer": "truevalue.com",
         "title": "Tempered Hardboard Pegboard",
         "url": "https://buy.trychannel3.com/4XZcXhD-BQlp-V33p7R?o=01M5QTW8GGSKPJ9E3TAXAWQWZQ&aid=01M76YHC561DZPXPBGXCCC021Q"
-      },
-      "garage-pegboard-wall-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:59:09Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
-      "garage-pegboard-wall-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:59:09Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
-      },
-      "garage-pegboard-wall-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:59:10Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "garage-pegboard-wall-wood-glue": {
         "channel3_product_id": "d6dMe0C",
@@ -4241,17 +3756,6 @@
         "retailer": "lowes.com",
         "title": "Multi-Material Exterior Construction screws",
         "url": "https://buy.trychannel3.com/kfyhHD0-Qqxu-V33p7R?o=01M1P8WNWV7R0YTQ4H3JPF43HE&aid=01M76YHW55KYKAMCMZD53Y9FRX"
-      },
-      "greenhouse-from-old-windows-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T03:59:33Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "greenhouse-from-old-windows-vent-openers": {
         "channel3_product_id": "6PqMuqQ",
@@ -4556,39 +4060,6 @@
         "title": "Kreg 320 Pocket-Hole Kit",
         "url": "https://buy.trychannel3.com/c8s9hAK-wAe3-V33p7R?o=01M736F878R0W2NP2CBB2FDKFY&aid=01M76YGN8FNF15BVEXE3XH890Q"
       },
-      "headboard-with-reading-lights-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:12Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
-      "headboard-with-reading-lights-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:14Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
-      },
-      "headboard-with-reading-lights-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:14Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
-      },
       "headboard-with-reading-lights-wire-stripper": {
         "channel3_product_id": "Xm7ybwE",
         "currency": "USD",
@@ -4624,17 +4095,6 @@
       }
     },
     "proj-kids-step-stool": {
-      "kids-step-stool-brush": {
-        "channel3_product_id": "K0B3rcf",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:21Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/f648fcbb-5e4c-4c1f-b9aa-f4744599940b?aid=01M76YKTC348M0FWV5W002N2V8&mid=wAe3",
-        "price": "5.99",
-        "query": "2 inch synthetic paint brush",
-        "retailer": "acehardware.com",
-        "title": "Factory Sale Soft Flat Paint Brush",
-        "url": "https://buy.trychannel3.com/K0B3rcf-wAe3-V33p7R?o=01KBP7S2XAC5V915GVEJM7TEXZ&aid=01M76YKTC348M0FWV5W002N2V8"
-      },
       "kids-step-stool-clamps": {
         "channel3_product_id": "ZZ1FIeY",
         "currency": "USD",
@@ -4690,17 +4150,6 @@
         "title": "Rubber Self Adhesive Bumper Pads",
         "url": "https://buy.trychannel3.com/yYKC6uf-wAe3-V33p7R?o=01KBPBAT4GHW7CSMWH6BZ7QW2V&aid=01M76YKWNSMT4FHAX8S0VV5DD1"
       },
-      "kids-step-stool-sandpaper": {
-        "channel3_product_id": "6Kys0DR",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:19Z",
-        "image_url": "https://cdn.trychannel3.com/8e7bc067-71e0-40f1-b085-a436078f17a4?aid=01M76YKQZ6CSFJV7DD82CV7BNH&mid=Qqxu",
-        "price": "19.28",
-        "query": "assorted sandpaper sheets 80 120 180",
-        "retailer": "lowes.com",
-        "title": "Aluminum Oxide Sandpaper Sheets",
-        "url": "https://buy.trychannel3.com/6Kys0DR-Qqxu-V33p7R?o=01M0TKT5EH8AM85FCHTRJ4NHV6&aid=01M76YKQZ6CSFJV7DD82CV7BNH"
-      },
       "kids-step-stool-screws": {
         "channel3_product_id": "dklxi0D",
         "currency": "USD",
@@ -4722,17 +4171,6 @@
         "retailer": "menards.com",
         "title": "Speedbor® Spade Drill Bit",
         "url": "https://buy.trychannel3.com/IcGpDaj-KojF-V33p7R?o=01M64SMC5452WGRHFD404HPF7E&aid=01M76Y8X583K7TN2YZ4CKKFPVM"
-      },
-      "kids-step-stool-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:00:26Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "kids-step-stool-wood-glue": {
         "channel3_product_id": "d6dMe0C",
@@ -5149,17 +4587,6 @@
         "title": "Potting Mix",
         "url": "https://buy.trychannel3.com/8xcOXY0-cZlC-V33p7R?o=01M3X5MQ4SWAXAZV57SVKTN2GN&aid=01M76YN9JZJTNTZS69FJZARXRC"
       },
-      "pallet-wall-planter-sandpaper": {
-        "channel3_product_id": "xL3DuWj",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:01:13Z",
-        "image_url": "https://cdn.trychannel3.com/b2ffcf70-2237-4b32-a0b9-7e3dae07be4e?aid=01M76YNCY3EPQH9JTY0E5H4CYM&mid=wAe3",
-        "price": "9.59",
-        "query": "sandpaper sheets 80 120 grit assortment",
-        "retailer": "acehardware.com",
-        "title": "DEWALT 3.75 in. L 80G, 120G, 220G Assortment Triangular Sandpaper Set 12 pc",
-        "url": "https://buy.trychannel3.com/xL3DuWj-wAe3-V33p7R?o=01M73ZSRVBJBR0K2C903JHWYHG&aid=01M76YNCY3EPQH9JTY0E5H4CYM"
-      },
       "pallet-wall-planter-staple-gun": {
         "channel3_product_id": "Ja1mgXU",
         "currency": "USD",
@@ -5271,17 +4698,6 @@
         "retailer": "goaliemonkey.com",
         "title": "Howies 1.5in Cloth Hockey Tape",
         "url": "https://buy.trychannel3.com/stzCCAu-Kz9L-V33p7R?o=01KJ8GBDEGHDQTS09R16CVXJYR&aid=01M76YNN4G74VH8RZARJW2D9Q0"
-      },
-      "parallettes-pair-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:01:24Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       }
     },
     "proj-pipe-desk-lamp": {
@@ -5528,17 +4944,6 @@
         "retailer": "tractorsupply.com",
         "title": "Power Pro Premium Interior Wood Screws",
         "url": "https://buy.trychannel3.com/dklxi0D-7Nxp-V33p7R?o=01M194DXBMPD44FGGMB11XN6AX&aid=01M76YPMPKHT2FG4CSWGBSTJY9"
-      },
-      "platform-bed-frame-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:02:00Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M76Y82496MGWCCY2KVFJ18PY&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M76Y82496MGWCCY2KVFJ18PY"
       }
     },
     "proj-plyometric-jump-box": {
@@ -5575,17 +4980,6 @@
         "title": "Variable Speed Corded Jig Saw",
         "url": "https://buy.trychannel3.com/N9sd9P6-9Hkm-V33p7R?o=01KCCDT2008PR6EMSEGYZHS9BN&aid=01M76Y7XF2677W5NBSR8HTYD9J"
       },
-      "plyometric-jump-box-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:02:05Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
       "plyometric-jump-box-screws": {
         "channel3_product_id": "lXp6Uqk",
         "currency": "USD",
@@ -5607,17 +5001,6 @@
         "retailer": "northerntool.com",
         "title": "Ironton 48in. Clamp Edge and Saw Guide",
         "url": "https://buy.trychannel3.com/Wl1Y9By-Sp6I-V33p7R?o=01M5RZVTDHMXGM21AE2CXAAXPJ&aid=01M76YQ3VE8V6TKKHGXP2CQGPX"
-      },
-      "plyometric-jump-box-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:02:09Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "plyometric-jump-box-wood-glue": {
         "channel3_product_id": "3h748Nq",
@@ -5752,17 +5135,6 @@
         "retailer": "acehardware.com",
         "title": "Bora WTX Ruled Clamp Edge",
         "url": "https://buy.trychannel3.com/koAkBv2-wAe3-V33p7R?o=01M740JGH5YEV1A8C9ZQGYP41K&aid=01M76YQDSGV4JC8G96Y60W2B3H"
-      },
-      "plywood-bookcase-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:02:28Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "plywood-bookcase-wood-glue": {
         "channel3_product_id": "3h748Nq",
@@ -5954,17 +5326,6 @@
         "retailer": "tractorsupply.com",
         "title": "Flux-Core Welding Wire",
         "url": "https://buy.trychannel3.com/qzFPBrX-7Nxp-V33p7R?o=01M1HTGQ5AZQ5YMWG0J5Y4GSXN&aid=01M76YR8NK4NP12REPJ3W3KHNP"
-      },
-      "rocket-stove-wire-brush": {
-        "channel3_product_id": "yRRfyav",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:02:59Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/c17edec2-62c7-40b3-9685-e362ecb85b69?aid=01M76YRMNXMGX7AW6HM8KEFF9Q&mid=KojF",
-        "price": "1.89",
-        "query": "steel wire brush",
-        "retailer": "menards.com",
-        "title": "Steel Wire Brush",
-        "url": "https://buy.trychannel3.com/yRRfyav-KojF-V33p7R?o=01M4CSVNS6W5BZ96T1YE22R02M&aid=01M76YRMNXMGX7AW6HM8KEFF9Q"
       }
     },
     "proj-rolling-welding-cart": {
@@ -6155,17 +5516,6 @@
         "title": "1-1/2\" x 10' Galvanized Steel Corner Angle",
         "url": "https://buy.trychannel3.com/2MMtcya-KojF-V33p7R?o=01M62CQ9CRRYB7SFKDB2XBNFC9&aid=01M76YRQB2QNZAVZG90QVV56VE"
       },
-      "rolling-welding-cart-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:03:29Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
-      },
       "rolling-welding-cart-welding-magnets": {
         "channel3_product_id": "i9xSy01",
         "currency": "USD",
@@ -6345,28 +5695,6 @@
         "retailer": "lowes.com",
         "title": "Fas-n-Tite #8 x 2-1/2-in Bronze Interior Pocket hole screws",
         "url": "https://buy.trychannel3.com/DjkRZdB-Qqxu-V33p7R?o=01M4ZTF9TTW59K01P526DWGVCW&aid=01M76YSWQ9V89PYG7XE01DF5KH"
-      },
-      "shoe-rack-bench-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:03:42Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
-      },
-      "shoe-rack-bench-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:03:42Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "shoe-rack-bench-wood-glue": {
         "channel3_product_id": "d6dMe0C",
@@ -6770,28 +6098,6 @@
         "title": "Woodboring Spade bit Drill Bit",
         "url": "https://buy.trychannel3.com/X7GysLc-Qqxu-V33p7R?o=01M0VA0JMY4J5KAEWR4GMQVWX4&aid=01M6PM7CMPR8N95BQA8C6Q6YSE"
       },
-      "rack-speed-square": {
-        "channel3_product_id": "Xbnu7Q4",
-        "currency": "USD",
-        "fetched_at": "2026-11-05T19:51:00Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/7abf302b-6845-426d-8f9d-90510edbb1ee?aid=01M6PM7FAGJTG4CS3B0M2DSZK6&mid=cZlC",
-        "price": "11.99",
-        "query": "7 inch speed square",
-        "retailer": "farmandfleet.com",
-        "title": "7-inch Speed Square PRO",
-        "url": "https://buy.trychannel3.com/Xbnu7Q4-cZlC-V33p7R?o=01M45495H7X3M2719QGS0XQG2E&aid=01M6PM7FAGJTG4CS3B0M2DSZK6"
-      },
-      "rack-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-05T19:51:02Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M6PM6AHQ7DE8R7B9SDYFFPC3&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M6PM6AHQ7DE8R7B9SDYFFPC3"
-      },
       "rack-wood-glue": {
         "channel3_product_id": "3h748Nq",
         "currency": "USD",
@@ -6882,17 +6188,6 @@
         "title": "PATIKIL Plastic Tubing End Caps, 20pcs",
         "url": "https://buy.trychannel3.com/ZFoHVIb-Qqxu-V33p7R?o=01M6904EX2BZQMHZPPFXX07R0Y&aid=01M76YV9DPD6YRQ9682AP3QN0R"
       },
-      "steel-coat-rack-fire-extinguisher": {
-        "channel3_product_id": "dRHzTKo",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:21:01Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/1d2b4c48-2333-4244-bb8b-f2a5448341da?aid=01M76ZSME3GXF22SC5VCQGEW5R&mid=Qqxu",
-        "price": "90.32",
-        "query": "2.5 lb ABC dry chemical fire extinguisher",
-        "retailer": "lowes.com",
-        "title": "Adrinfly 2.5 lb ABC Dry Chemical Fire Extinguisher Quick Release Handle Class A B C for Kitchen Car Garage Home Vehicle Use 1 Piece",
-        "url": "https://buy.trychannel3.com/dRHzTKo-Qqxu-V33p7R?o=01M5V7RQ4DRJ3GCT2MEWRT9FES&aid=01M76ZSME3GXF22SC5VCQGEW5R"
-      },
       "steel-coat-rack-flap-discs": {
         "channel3_product_id": "EXfzC4b",
         "currency": "USD",
@@ -6970,17 +6265,6 @@
         "title": "Rubber Self Adhesive Bumper Pads",
         "url": "https://buy.trychannel3.com/yYKC6uf-wAe3-V33p7R?o=01KBPBAT4GHW7CSMWH6BZ7QW2V&aid=01M76YVJ1A5MDER8N5Y3AZH8Q1"
       },
-      "steel-coat-rack-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:04:43Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
-      },
       "steel-coat-rack-welder": {
         "channel3_product_id": "k17BUU4",
         "currency": "USD",
@@ -7049,17 +6333,6 @@
         "title": "Automotive Gloss Clear Custom Lacquer Spray Paint",
         "url": "https://buy.trychannel3.com/6zrT4JM-KojF-V33p7R?o=01M5ZMZDSBDWMVX750C6E5ZAC6&aid=01M76YW2EVMGBJF6EJCJGK189D"
       },
-      "steel-pipe-bookshelf-level": {
-        "channel3_product_id": "CtzBj7I",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:04:54Z",
-        "image_url": "https://cdn.trychannel3.com/76260a80-4dd7-4eb9-a769-5fd22c8f2497?aid=01M76YGW1X2C4FTDP4DQ99MGHE&mid=7Nxp",
-        "price": "31.49",
-        "query": "24 inch aluminum box level",
-        "retailer": "tractorsupply.com",
-        "title": "Aluminum Box Level",
-        "url": "https://buy.trychannel3.com/CtzBj7I-7Nxp-V33p7R?o=01M1GG2CXB83T3DAAAVSDC37P5&aid=01M76YGW1X2C4FTDP4DQ99MGHE"
-      },
       "steel-pipe-bookshelf-nipples-12": {
         "channel3_product_id": "wEu8I56",
         "currency": "USD",
@@ -7081,17 +6354,6 @@
         "retailer": "tractorsupply.com",
         "title": "Black Pipe Nipple",
         "url": "https://buy.trychannel3.com/FSFfaT8-7Nxp-V33p7R?o=01M1J62KK6DAW37T8VQM0JNQS7&aid=01M76YVY8KA4A18VC8AS2EMKEC"
-      },
-      "steel-pipe-bookshelf-sandpaper": {
-        "channel3_product_id": "WLEXfed",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:04:53Z",
-        "image_url": "https://cdn.trychannel3.com/0677bf6d-6332-4f7d-8d6f-973d71ce873b?aid=01M76Y8SY8RKZZRJBDAN0P2VEG&mid=Sp6I",
-        "price": "7.99",
-        "query": "assorted sandpaper sheets 80 120 220",
-        "retailer": "northerntool.com",
-        "title": "Spyder Sandpaper Sheets — 220 Grit, Aluminum Oxide, Stearate Coating, 8 Pack",
-        "url": "https://buy.trychannel3.com/WLEXfed-Sp6I-V33p7R?o=01M3ZCRRQAKENGQAEE68C5AC6A&aid=01M76Y8SY8RKZZRJBDAN0P2VEG"
       }
     },
     "proj-steel-plant-stand": {
@@ -7215,17 +6477,6 @@
         "retailer": "tractorsupply.com",
         "title": "Flux-Core Welding Wire",
         "url": "https://buy.trychannel3.com/qzFPBrX-7Nxp-V33p7R?o=01M1HTGQ5AZQ5YMWG0J5Y4GSXN&aid=01M76YR8NK4NP12REPJ3W3KHNP"
-      },
-      "steel-plant-stand-wire-brush": {
-        "channel3_product_id": "yRRfyav",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:02Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/c17edec2-62c7-40b3-9685-e362ecb85b69?aid=01M76YRMNXMGX7AW6HM8KEFF9Q&mid=KojF",
-        "price": "1.89",
-        "query": "steel wire brush",
-        "retailer": "menards.com",
-        "title": "Steel Wire Brush",
-        "url": "https://buy.trychannel3.com/yRRfyav-KojF-V33p7R?o=01M4CSVNS6W5BZ96T1YE22R02M&aid=01M76YRMNXMGX7AW6HM8KEFF9Q"
       }
     },
     "proj-weight-plate-tree": {
@@ -7508,50 +6759,6 @@
         "title": "Hillman Aluminum French Cleat Picture Hanging System",
         "url": "https://buy.trychannel3.com/NA2N6lD-Qqxu-V33p7R?o=01M6GC9RB68EN28RXXRR2T8GKN&aid=01M76YX8TN7ZGVXJKQNRY4ZQPT"
       },
-      "wine-rack-wall-unit-hearing-protection": {
-        "channel3_product_id": "VRVld3q",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:34Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/580900b7-de81-4e3e-8dea-9a1623433893?aid=01M76YFHF3KR67B75GNEW6KVDP&mid=6Uzl",
-        "price": "11.49",
-        "query": "earmuff hearing protection",
-        "retailer": "officedepot.com",
-        "title": "3M Reusable Folding Earmuff Reusable Hearing Protection Earmuffs Noise Reduction Rating (Nrr) Of 25 dB Noise Reduction Rating 90563H1-DC",
-        "url": "https://buy.trychannel3.com/VRVld3q-6Uzl-V33p7R?o=01M3C964EXMH7NHV78527ZBJTD&aid=01M76YFHF3KR67B75GNEW6KVDP"
-      },
-      "wine-rack-wall-unit-level": {
-        "channel3_product_id": "OPVATur",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:34Z",
-        "image_url": "https://cdn.trychannel3.com/3e85168b-ddb3-45db-968d-e82dbc457a0e?aid=01M76YENRNHEPPSD43MRYDT7CF&mid=5mOa",
-        "price": "19.99",
-        "query": "24 inch level",
-        "retailer": "harborfreight.com",
-        "title": "24 in. Solid Aluminum Level",
-        "url": "https://buy.trychannel3.com/OPVATur-5mOa-V33p7R?o=01KYSGZH3X00QQBFSGMEBX056C&aid=01M76YENRNHEPPSD43MRYDT7CF"
-      },
-      "wine-rack-wall-unit-sandpaper": {
-        "channel3_product_id": "6Kys0DR",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:31Z",
-        "image_url": "https://cdn.trychannel3.com/8e7bc067-71e0-40f1-b085-a436078f17a4?aid=01M76YKQZ6CSFJV7DD82CV7BNH&mid=Qqxu",
-        "price": "19.28",
-        "query": "assorted sandpaper sheets 80 120 180",
-        "retailer": "lowes.com",
-        "title": "Aluminum Oxide Sandpaper Sheets",
-        "url": "https://buy.trychannel3.com/6Kys0DR-Qqxu-V33p7R?o=01M0TKT5EH8AM85FCHTRJ4NHV6&aid=01M76YKQZ6CSFJV7DD82CV7BNH"
-      },
-      "wine-rack-wall-unit-stud-finder": {
-        "channel3_product_id": "peK2cog",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:34Z",
-        "image_url": "https://cdn.trychannel3.com/cleaned/v1/a13ca2b8-d886-4a50-9ea5-e243f0da7edc?aid=01M76YEFR4ZV6HGKM61M6FY5JV&mid=Qqxu",
-        "price": "39.98",
-        "query": "electronic stud finder",
-        "retailer": "lowes.com",
-        "title": "ESF100 Electronic Stud Finder",
-        "url": "https://buy.trychannel3.com/peK2cog-Qqxu-V33p7R?o=01M6KT22JKRAN6DFHAPF9GGJXM&aid=01M76YEFR4ZV6HGKM61M6FY5JV"
-      },
       "wine-rack-wall-unit-table-saw": {
         "channel3_product_id": "PVmPbuV",
         "currency": "USD",
@@ -7562,17 +6769,6 @@
         "retailer": "truevalue.com",
         "title": "Table Saw With Gravity Rise Wheeled Stand",
         "url": "https://buy.trychannel3.com/PVmPbuV-BQlp-V33p7R?o=01KDEK55K6MQK8NCVBHJNQ79F0&aid=01M76YFA3MM0EEP2J524K6NXRJ"
-      },
-      "wine-rack-wall-unit-tape-measure": {
-        "channel3_product_id": "x398azm",
-        "currency": "USD",
-        "fetched_at": "2026-11-12T04:05:34Z",
-        "image_url": "https://cdn.trychannel3.com/743e9168-dd55-4069-b798-1c2abdc64db8?aid=01M76Y849MX43P1XYFC9AEJS7T&mid=9Hkm",
-        "price": "9.99",
-        "query": "25 ft tape measure",
-        "retailer": "jbtools.com",
-        "title": "Tape Measure",
-        "url": "https://buy.trychannel3.com/x398azm-9Hkm-V33p7R?o=01KCCRDVCEEQZ455FNYT2NM89F&aid=01M76Y849MX43P1XYFC9AEJS7T"
       },
       "wine-rack-wall-unit-wood-glue": {
         "channel3_product_id": "d6dMe0C",

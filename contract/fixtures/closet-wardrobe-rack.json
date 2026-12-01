@@ -14,6 +14,11 @@
     "Fit the lower shoe shelf on two cleats screwed to the standards at 16 in off the floor.",
     "Check both standards are plumb before loading the rail, then hang the rod."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "wr-2x4",
@@ -103,21 +108,6 @@
       "productUrl": "https://www.homedepot.com/s/20v%20cordless%20drill%20driver%20kit",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "wr-level",
-      "name": "24 in level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

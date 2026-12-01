@@ -19,6 +19,11 @@
     "Sand 80 to 220 grit, wipe with a damp cloth to raise the grain, let it dry, and sand again at 220.",
     "Flood the board with mineral oil, wait, and repeat until it stops soaking in (several coats over a day). Finish with board wax and screw on the rubber feet."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "end-grain-cutting-board-maple-squares",
@@ -228,36 +233,6 @@
       "productUrl": "https://www.homedepot.com/s/12%20inch%20combination%20square",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "end-grain-cutting-board-ear-muffs",
-      "name": "Earmuff hearing protection",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/earmuff%20hearing%20protection",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "end-grain-cutting-board-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

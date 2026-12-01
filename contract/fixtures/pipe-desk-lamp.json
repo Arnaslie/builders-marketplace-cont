@@ -18,6 +18,11 @@
     "Screw the cap back on. Tighten the joints with the pipe wrench until the lamp holds its pose. Spray two light coats of clear lacquer to stop rust.",
     "Fit the bulb and test the inline switch. If the lamp tips when the arm is extended, screw the flange to a hardwood base."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "pipe-desk-lamp-nipple-8",

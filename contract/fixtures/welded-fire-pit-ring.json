@@ -18,6 +18,12 @@
     "Grind the welds flush with a flap disc, wipe the whole ring with acetone, and spray two thin coats of high-heat paint.",
     "Cure the paint with a small first fire before any full-size burns."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "welded-fire-pit-ring-steel-sheet",
@@ -210,21 +216,6 @@
       "currency": "USD",
       "retailer": "Amazon",
       "productUrl": "https://www.amazon.com/s?k=welding+angle+magnets+4+pack",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "welded-fire-pit-ring-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "pair",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/z87%20safety%20glasses",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

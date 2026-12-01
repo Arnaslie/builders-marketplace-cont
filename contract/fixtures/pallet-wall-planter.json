@@ -16,6 +16,12 @@
     "Lay the pallet flat, fill each trough with potting mix to 1 in below the slat, plant or sow the herbs and water until it drains from the lowest row.",
     "Leave it flat for one to two weeks so the roots bind the soil, then stand it up and fasten the top stringer to a wall stud or fence post with two 3/8 in lag screws."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "pallet-wall-planter-pallet",
@@ -138,21 +144,6 @@
       "alternatives": []
     },
     {
-      "id": "pallet-wall-planter-sandpaper",
-      "name": "Sanding sheets, 80 and 120 grit assortment",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=sandpaper%20sheets%2080%20120%20grit",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "pallet-wall-planter-staple-gun",
       "name": "Arrow T50 heavy-duty staple gun",
       "qty": 1,
@@ -223,21 +214,6 @@
       "currency": "USD",
       "retailer": "Lowe's",
       "productUrl": "https://www.lowes.com/search?searchTerm=leather%20work%20gloves",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "pallet-wall-planter-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

@@ -3,7 +3,7 @@
 // Usage (direct): node cost-charts.mjs <base-url> <evidence-dir>
 // Writes <evidence-dir>/cost-charts.json and cost-charts-{loaded,after-untick}.png; exits 1 on any
 // failed expectation. Totals are read from the page and cross-checked against the grid's own
-// total, so only the "+ $99.00 drill" delta depends on contract/fixtures/chair.json.
+// total, so only the "+ $9.97 kit tape measure" delta depends on contract/kits.json.
 import { chromium } from "playwright";
 import { writeFileSync } from "node:fs";
 
@@ -49,7 +49,7 @@ try {
   got.gridTotalAfter = await page.locator("#materials-total").innerText();
   await page.screenshot({ path: `${out}/cost-charts-after-untick.png`, fullPage: true });
 
-  expect("untick adds the line to the charts (+$99.00 tools)", got.after.tools - got.before.tools === 9900 && got.after.materials === got.before.materials, JSON.stringify(got.after));
+  expect("untick adds the line to the charts (+$9.97 tools)", got.after.tools - got.before.tools === 997 && got.after.materials === got.before.materials, JSON.stringify(got.after));
   expect("chart total still equals grid total after toggle", got.after.total === cents(got.gridTotalAfter), `${got.after.total} vs ${got.gridTotalAfter}`);
   expect("no console errors", consoleErrors.length === 0, consoleErrors.join(" | "));
 } catch (e) {
