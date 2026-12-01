@@ -9,11 +9,13 @@
   "imageUrl": "/projects/sandbag-training-set.jpg",
   "currency": "USD",
   "steps": [
-    "Use dry play sand only; damp sand goes mouldy and splits the bags. If a bag is clumped, spread it on a tarp in the sun first. Wear the dust mask whenever you pour.",
-    "Put one poly sandbag inside another to make a double-wall bag, stand it in a bucket on the bathroom scale, and scoop in sand to 10 lb.",
-    "Squeeze the air out, twist the two necks together, close them with two cable ties, fold the tail down and wrap the whole bag tightly in duct tape.",
-    "Repeat until you have eight 10 lb fill bags (80 lb in total).",
-    "Load two to eight fill bags into the duffel for 20 to 80 lb, packed tight so they do not shift, and close it.",
+    "Work outdoors or in an open garage, and wear an N95 respirator and the safety glasses whenever you pour or scoop sand. Open each bag of play sand and squeeze a handful: if it holds its shape it is damp, so spread it about 1 in thick on the tarp in full sun and turn it by hand until it pours freely, because damp sand goes mouldy and rots the bags.",
+    "Push one poly sandbag fully inside another so the corners meet; the pair is one double-wall fill bag. Make eight.",
+    "Stand on the bathroom scale holding the bucket with an empty fill bag in it and note the reading. Open the bag inside the bucket, scoop in sand, and weigh yourself holding the bucket again; add or remove sand until the reading is 10 lb more than the first, which leaves the bucket's own weight out of the count.",
+    "Lift the bag out, squeeze the air out, twist both necks together tightly, and pull two cable ties tight round the twist about 1 in apart. Trim the tie tails flush with the utility knife, cutting away from your hand, so they cannot wear through the duffel.",
+    "Fold the twisted neck flat against the bag and wrap the whole bag tightly in duct tape, two turns round its length and two round its middle, covering the neck.",
+    "Repeat until you have eight 10 lb fill bags, 80 lb in all; the two 50 lb bags of sand leave about 20 lb spare for topping up.",
+    "Load two to eight fill bags into the duffel for 20 to 80 lb, laid flat and packed tight so they do not shift, and close it. Lift it by the handles and shake it hard: nothing should slide about or leak.",
     "Check the tape and ties each month and replace any fill bag at the first sign of a leak."
   ],
   "kits": [
@@ -168,6 +170,21 @@
       "productUrl": "https://www.homedepot.com/s/retractable%20utility%20knife",
       "imageUrl": null,
       "ownedDefault": true,
+      "alternatives": []
+    },
+    {
+      "id": "sandbag-training-set-tarp",
+      "name": "Heavy-duty tarp, 10 x 12 ft",
+      "qty": 1,
+      "unit": "each",
+      "category": "material",
+      "channel3ProductId": null,
+      "price": "19.98",
+      "currency": "USD",
+      "retailer": "The Home Depot",
+      "productUrl": "https://www.homedepot.com/s/heavy%20duty%20tarp%2010%20x%2012",
+      "imageUrl": null,
+      "ownedDefault": false,
       "alternatives": []
     }
   ]

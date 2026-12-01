@@ -5,20 +5,20 @@
   "title": "Leather Tool Roll",
   "summary": "A roll-up pouch for chisels or wrenches. Big panels, straight stitches, very forgiving.",
   "difficulty": "beginner",
-  "estimatedHours": 3,
+  "estimatedHours": 4,
   "imageUrl": "/projects/leather-tool-roll.jpg",
   "currency": "USD",
   "steps": [
-    "Mark out the panels on the flesh side with the ruler and the awl point of the divider: a 16 in x 12 in body and a 16 in x 6 in pocket strip.",
-    "Cut them on the cutting mat with several light passes of the knife against the ruler, rather than one hard pass. Round the corners by tracing a coin.",
-    "Bevel every edge that will show, on both sides.",
-    "Scuff the grain side of the body where the pocket will sit, then glue the pocket strip along its bottom and side edges with a thin line of contact cement.",
-    "Run the divider 3/16 in in from the edge to mark the stitch line. Lay your tools on the pocket and mark a line between each pair for the pocket dividers, leaving room for each tool's thickness.",
-    "On the punching board, punch the stitch holes through both layers with the stitching chisels, using the single prong around the corners.",
-    "Saddle stitch: cut thread about four times the seam length, put a needle on each end, and pass both needles through every hole from opposite sides. Backstitch two holes at each end.",
-    "Stitch each pocket divider from the bottom up and backstitch at the top of the pocket, where the strain is.",
-    "Dampen the edges, rub in the edge gum, and burnish them hard with the slicker until they shine.",
-    "Punch two holes near the end of the body, thread the lace through, then roll it up and tie it."
+    "Lay the leather grain side down on the cutting mat. With the steel ruler and the speed square, scratch out a 16 x 12 in body and a 16 x 6 in pocket strip on the flesh side with one point of the wing divider, letting them share a 16 in edge to save a cut.",
+    "Snap a fresh blade segment on the utility knife, hold the ruler down hard with your fingers spread well back from its edge, and cut each line in three or four light passes rather than one hard one. Trace a coin about 1 in across at each corner of both pieces and cut the curves with short, slow strokes.",
+    "Run the size 2 edge beveler along every edge of both pieces, on the grain side and on the flesh side.",
+    "Mark a 1/4 in band on the grain side of the body along its bottom edge and up both short edges for 6 in, and the matching band on the flesh side of the pocket strip, then scuff both bands with 80 grit sandpaper. Brush a thin coat of contact cement on both bands, wait 10 to 15 minutes until it is tacky but no longer wet, then press the strip on with its bottom and side edges flush and rub it down firmly.",
+    "Set the wing divider to 3/16 in and scribe the stitch line along the pocket's bottom and both sides. With the speed square against the bottom edge, scribe a divider line up the pocket at 2, 4, 6, 8, 10 and 12 in from the left end, which gives six 2 in pockets for tools up to about 1 1/2 in wide and 1/4 in thick and a 4 in pocket at the right; for bulkier tools space the lines at the tool's width plus its thickness plus 1/2 in.",
+    "Lay the work on the punching board, stand the 6 prong stitching chisel upright on the stitch line and strike it with the poly mallet until the prongs pass through both layers, setting the first prong in the last hole for each next strike. Use the 2 prong chisel around the corners, and punch each divider line from the bottom stitch line up to 3/16 in below the pocket's top edge.",
+    "Saddle stitch the U-shaped seam: cut about 9 ft of thread (four times the 28 in seam), put a needle on each end, start at the top of one side and pass both needles through every hole from opposite sides, pulling each stitch snug. Backstitch the last two holes at each end and trim the thread close.",
+    "Stitch each divider line the same way with about 24 in of thread, working from the bottom up, and backstitch the top two holes, where the tools pull hardest.",
+    "Sand all the edges smooth with 120 then 220 grit, dampen them with a damp rag, rub in a little edge gum with a fingertip, and burnish hard with the wood slicker until they shine. This works because the leather is vegetable-tanned; oil-tanned leather will not burnish.",
+    "Punch two holes with the 3.5 mm tube of the rotary punch in the right-hand end of the body, 1 in in from the edge and 7 in and 9 in up from the bottom. Pass the lace through both so its middle lies on the pocket side and equal tails hang out the back, load the tools, roll up from the left end, and wrap the tails twice round the roll and tie a bow."
   ],
   "kits": [
     "shop-basics",
@@ -27,7 +27,7 @@
   "materials": [
     {
       "id": "leather-tool-roll-leather",
-      "name": "4-5 oz oil-tanned leather panel, 24 in x 24 in",
+      "name": "4-5 oz vegetable-tanned leather panel, 24 in x 24 in",
       "qty": 1,
       "unit": "each",
       "category": "material",
@@ -35,7 +35,7 @@
       "price": "39.99",
       "currency": "USD",
       "retailer": "Amazon",
-      "productUrl": "https://www.amazon.com/s?k=oil%20tanned%20leather%204-5%20oz%2024%20x%2024%20in",
+      "productUrl": "https://www.amazon.com/s?k=veg+tan+leather+4-5+oz+24x24",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
