@@ -9,14 +9,14 @@ import { writeFileSync } from "node:fs";
 
 const [base, out] = process.argv.slice(2);
 const EXPECT = {
-  rows: 18, // 9 chair lines + 9 lines from its kits (contract/kits.json)
-  allRows: 25,
+  rows: 20, // 11 chair lines + 9 lines from its kits (contract/kits.json)
+  allRows: 27,
   ownedTicked: 10, // the drill + every kit line
-  totalInitial: "$241.70",
+  totalInitial: "$259.65",
   untickRow: "kit-tape-measure", // first ticked row: the "Your kit" group renders first
-  totalAfterUntick: "$251.67", // + 1 x 9.97 kit tape measure
+  totalAfterUntick: "$269.62", // + 1 x 9.97 kit tape measure
   qtyAfter: "5",
-  totalAfterQty: "$258.23", // pine 2x2 qty 3 -> 5: + 2 x 3.28
+  totalAfterQty: "$276.18", // pine 2x2 qty 3 -> 5: + 2 x 3.28
 };
 
 const browser = await chromium.launch();
