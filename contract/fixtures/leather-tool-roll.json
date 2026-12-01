@@ -20,6 +20,10 @@
     "Dampen the edges, rub in the edge gum, and burnish them hard with the slicker until they shine.",
     "Punch two holes near the end of the body, thread the lace through, then roll it up and tie it."
   ],
+  "kits": [
+    "shop-basics",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "leather-tool-roll-leather",

@@ -18,6 +18,12 @@
     "Grind off the spatter and wire-brush the slag. Paint the outside with high-heat paint, then cure it with a small fire as the can directs.",
     "Before the first meal, do a full burn outdoors to cook off any remaining oil or paint. Only ever use it outdoors, because it produces carbon monoxide. Keep a bucket of water nearby."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "rocket-stove-tube",
@@ -212,21 +218,6 @@
       "productUrl": "https://www.homedepot.com/s/12%20in%20combination%20square",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "rocket-stove-wire-brush",
-      "name": "Steel wire brush",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "6.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/Steel%20wire%20brush",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

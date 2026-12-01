@@ -33,12 +33,12 @@ Preconditions:
   `grep -o '<h1>Simple Wooden Chair</h1>'`, `grep -o 'Materials and tools'`,
   `grep -o 'id="materials-grid"'`, `grep -o 'Sand from 80 to 220 grit'`.
 - **Grid proof (required for any PR touching the grid).** Run `$V drive "$RUN" materials-grid`.
-  It must print `drive materials-grid: PASS` and exit 0. In real Chromium it asserts: 17 rows in
-  total of which 12 are fixture lines (the other 5 are 2 group headers, 2 subtotals and the pinned
-  total); 3 boxes ticked (drill, tape measure, safety glasses); total `$250.67`
-  (3x3.28 + 2x4.98 + 4.97 + 6.98 + 8.97 + 15.98 + 39.99 + 129.00 + 24.98); unticking the drill
-  gives `$349.67`; editing the pine 2x2 line (`chair-pine-2x2`) qty 3 -> 5 gives `$356.23`; zero
-  console errors. Evidence:
+  It must print `drive materials-grid: PASS` and exit 0. In real Chromium it asserts: 25 rows in
+  total of which 18 are lines (9 from `chair.json`, 9 from its kits; the other 7 are 3 group headers,
+  3 subtotals and the pinned total); 10 boxes ticked (the drill and every "Your kit" line); total
+  `$241.70` (3x3.28 + 2x4.98 + 4.97 + 6.98 + 15.98 + 39.99 + 129.00 + 24.98); unticking the first
+  ticked box, the kit tape measure (`kit-tape-measure`), gives `$251.67`; editing the pine 2x2 line
+  (`chair-pine-2x2`) qty 3 -> 5 gives `$258.23`; zero console errors. Evidence:
   `evidence/materials-grid.json`, `materials-grid-loaded.png`, `materials-grid-edited.png`.
   `$V shot "$RUN" /projects/simple-wooden-chair project` is still taken for the page layout, but
   it shows the grid **empty** (see Gotchas); it is not grid proof.
@@ -61,15 +61,16 @@ Preconditions:
   inside the `self.__next_f.push(...)` RSC script, but not the rendered rows: a grep for an item
   name proves the data reached the page, not that a row is visible. Use the screenshot for that.
 - `shot` (Firefox `--screenshot`) captures before React hydrates, so the grid appears as an empty
-  bordered box and the total (server-rendered) still reads `$250.67`. Found 2026-11-01 on AG Grid
+  bordered box and the total (server-rendered) still reads `$241.70`. Found 2026-11-01 on AG Grid
   36.2.0. Rows, editing and the recomputed total are proven only by `$V drive "$RUN" materials-grid`.
 - AG Grid 36 has no `.ag-center-cols-container`; select rows with `#materials-grid .ag-row[row-id]`.
 - The grid also renders synthetic rows — a `header:<group>` row and a `subtotal:<group>` row per
-  category, plus a pinned `total` row — so a naive row count is 17 for the 12-line chair fixture.
+  group (`kit`, `tool`, `material`), plus a pinned `total` row — so a naive row count is 25 for the
+  chair's 18 lines.
   Count lines with `:not([row-id^="header:"]):not([row-id^="subtotal:"]):not([row-id="total"])`,
-  and never target a cell by `row-index="0"` (that is the `Tools (6)` header). This broke the
+  and never target a cell by `row-index="0"` (that is the `Your kit (9)` header). This broke the
   `materials-grid` driver silently until 2026-11-25; it now counts both and targets by row id.
-- The expected `$250.67` is for the unedited fixture; recompute it if `chair.json` changes.
+- The expected `$241.70` is for the unedited fixture; recompute it if `chair.json` or `contract/kits.json` changes.
 - `/projects/[slug]` returns 404 through `notFound()`. Adding a `loading.tsx` can flush a 200
   status before `notFound()` runs; if the status ever changes, check for one.
 - A new fixture file must be added to the import list in `lib/api/client.ts`, or it will not show up

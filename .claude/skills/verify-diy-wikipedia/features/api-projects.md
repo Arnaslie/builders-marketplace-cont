@@ -7,7 +7,7 @@ recommendation and returns it as a draft. JSON keys are camelCase; money is a tw
 ## Sub-features
 
 - `projects-list` `GET /projects` returns 63 summaries in fixture file-name order (see `api-catalog.md`).
-- `project-detail` `GET /projects/simple-wooden-chair` returns 12 lines mixing tools and materials.
+- `project-detail` `GET /projects/simple-wooden-chair` returns 18 lines mixing tools and materials: 9 of its own and 9 from its kits (`"kit"` set, `"ownedDefault":true`).
 - `project-404` an unknown slug returns `404`.
 - `recommendation-draft` `POST /recommendations` returns `201` with `"status":"draft"`.
 - `recommendation-strict` unknown request fields are rejected with `422`.
@@ -25,7 +25,7 @@ Preconditions:
 
 - **List.** `$V api "$RUN" GET /projects api-projects`. Status `200`. Then
   `python3 -c 'import json,sys; b=json.load(open(sys.argv[1])); c=next(p for p in b if p["id"]=="proj-chair"); print(len(b), c["slug"], c["lineCount"])' .verify/$RUN/evidence/api-projects.body`
-  prints `63 simple-wooden-chair 12`.
+  prints `63 simple-wooden-chair 9` (`lineCount` counts only the project's own lines).
 - **Detail.** `$V api "$RUN" GET /projects/simple-wooden-chair api-project-chair`. Status `200`. Then
   `python3 -c 'import json,sys; p=json.load(open(sys.argv[1])); m=p["materials"]; print(len(m), sorted({x["category"] for x in m}), m[0]["channel3ProductId"])' .verify/$RUN/evidence/api-project-chair.body`
   prints `12 ['material', 'tool'] None`.

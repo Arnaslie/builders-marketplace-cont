@@ -17,6 +17,11 @@
     "Drive screws through the top into the aprons on the back edge, then sand all end-grain and round over every working edge.",
     "Seal with two coats of outdoor deck sealer so the bench survives water and soil."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "potting-bench-plywood",
@@ -121,21 +126,6 @@
       "productUrl": "https://www.homedepot.com/s/7%201%2F4%20in%20circular%20saw",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "potting-bench-speed-square",
-      "name": "7 in speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/7%20inch%20speed%20square",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     },
     {

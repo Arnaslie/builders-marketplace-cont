@@ -16,6 +16,9 @@
     "Move the circuit from jumper wires to a soldered perfboard, drill the enclosure with the step bit and bring the sensor cable and USB lead in through cable glands.",
     "Seal the sensor's exposed top-edge electronics with silicone or heat-shrink (the board is not waterproof above the marked line), push it into the bed up to the line, and power it from an outdoor-rated outlet."
   ],
+  "kits": [
+    "shop-basics"
+  ],
   "materials": [
     {
       "id": "soil-moisture-monitor-esp32",

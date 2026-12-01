@@ -17,6 +17,11 @@
     "Screw figure-8 fasteners into shallow recesses on top of the top rails, set the three seat boards on with a 1 in overhang all round, and screw up through the fasteners into the seat. They let the boards move with the seasons.",
     "Sand from 80 to 220 grit, break the edges, and apply two coats of polyurethane. Stick felt pads under the legs."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "shoe-rack-bench-pine-2x2",
@@ -124,21 +129,6 @@
       "alternatives": []
     },
     {
-      "id": "shoe-rack-bench-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "shoe-rack-bench-polyurethane",
       "name": "Minwax Fast-Drying Polyurethane, clear satin, 1 qt",
       "qty": 1,
@@ -224,36 +214,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/6%20in%20bar%20clamp%204%20pack",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "shoe-rack-bench-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "shoe-rack-bench-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

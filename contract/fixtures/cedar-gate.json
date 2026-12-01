@@ -16,6 +16,11 @@
     "Hang the gate on heavy galvanised hinges and fit a drop rod so the latch is not the only keeper.",
     "Sand and apply two coats of exterior sealer."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "gate-cedar",

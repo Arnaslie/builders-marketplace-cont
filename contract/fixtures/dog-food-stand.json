@@ -15,6 +15,11 @@
     "Drill a pilot hole and screw a cleat under the shelf to stop the sides bowing.",
     "Sand and apply a coat of exterior sealer so spill-proof bowls do not stain it."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "df-plywood",

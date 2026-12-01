@@ -24,12 +24,12 @@ Preconditions:
 
 - `$V doctor "$RUN"` exits 0. No PayPal credentials needed while these are stubs.
 
-- **Create.** `$V api "$RUN" POST /checkout/orders api-order-create '{"projectId":"proj-chair","owned":["chair-drill","chair-tape-measure","chair-safety-glasses"]}'`.
+- **Create.** `$V api "$RUN" POST /checkout/orders api-order-create '{"projectId":"proj-chair","owned":["chair-drill","kit-tape-measure","kit-carpenter-pencils","kit-speed-square","kit-safety-glasses","kit-hearing-protection","kit-dust-masks","kit-sandpaper-assortment","kit-paint-brush","kit-lint-free-rags"]}'`.
   Status `201`; body has `"status":"CREATED"`, `"intent":"CAPTURE"` and
-  `"amount":{"currency_code":"USD","value":"250.67"}`.
+  `"amount":{"currency_code":"USD","value":"241.70"}`.
   `OID=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' .verify/$RUN/evidence/api-order-create.body)`.
 - **Capture.** `$V api "$RUN" POST /checkout/orders/$OID/capture api-order-capture`. Status `200`;
-  body has `"status":"paid"`, `"fulfilment":"simulated"`, `"total":"250.67"`, `"paypalOrderId":"<OID>"`.
+  body has `"status":"paid"`, `"fulfilment":"simulated"`, `"total":"241.70"`, `"paypalOrderId":"<OID>"`.
 - **Double capture.** Repeat as `api-order-capture-again`. Status `422`.
 - **Unknown order.** `$V api "$RUN" POST /checkout/orders/NOSUCHORDER000000/capture api-order-404`. Status `404`.
 - **Empty cart.** `$V api "$RUN" POST /checkout/orders api-order-empty '{"projectId":"proj-knife","owned":["knife-1084-steel","knife-cross-peen-hammer"]}'`. Status `422`.

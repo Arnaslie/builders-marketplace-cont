@@ -4,7 +4,7 @@
 // A swap the shopping agent made (lib/agent-swaps.ts) replaces that line's unit price and retailer
 // with the swapped-in product's. All money is integer cents (lib/money.ts).
 import type { Swap } from "./api/client";
-import { GROUP_LABEL, GROUP_ORDER, lineCents, type Category, type LineInput } from "./grid-totals";
+import { GROUP_LABEL, lineCents, type Category, type LineInput } from "./grid-totals";
 import { toCents } from "./money";
 
 export type BreakdownLine = LineInput & { retailer: string };
@@ -20,6 +20,8 @@ export type CostBreakdown = {
 };
 
 export const UNKNOWN_RETAILER = "Unknown retailer";
+
+const CATEGORIES: readonly Category[] = ["tool", "material"];
 
 // The line as it will be bought: swapped lines take the new product's price and retailer.
 export function applySwaps(lines: readonly BreakdownLine[], swaps: readonly BreakdownSwap[]): BreakdownLine[] {
@@ -45,7 +47,7 @@ export function costBreakdown(lines: readonly BreakdownLine[], swaps: readonly B
 
   return {
     totalCents: category.tool + category.material,
-    byCategory: GROUP_ORDER.map((group) => ({ label: GROUP_LABEL[group], cents: category[group] })),
+    byCategory: CATEGORIES.map((c) => ({ label: GROUP_LABEL[c], cents: category[c] })),
     byRetailer: [...retailer]
       .map(([label, cents]) => ({ label, cents }))
       .sort((a, b) => b.cents - a.cents || a.label.localeCompare(b.label)),

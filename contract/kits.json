@@ -1,0 +1,251 @@
+{
+  "shop-basics": {
+    "title": "Shop basics",
+    "items": [
+      {
+        "id": "tape-measure",
+        "name": "25 ft tape measure",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "9.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "carpenter-pencils",
+        "name": "Carpenter pencils, 12 pack",
+        "qty": 1,
+        "unit": "pack",
+        "category": "material",
+        "channel3ProductId": null,
+        "price": "5.47",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/carpenter%20pencils",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "speed-square",
+        "name": "7 in aluminum speed square",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "9.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/7%20in%20speed%20square",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "safety-glasses",
+        "name": "Clear safety glasses",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "4.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/clear%20safety%20glasses",
+        "imageUrl": null,
+        "alternatives": []
+      }
+    ]
+  },
+  "power-tool-safety": {
+    "title": "Power tool safety",
+    "items": [
+      {
+        "id": "hearing-protection",
+        "name": "Earmuff hearing protection",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "19.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/earmuff%20hearing%20protection",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "dust-masks",
+        "name": "N95 disposable dust masks, 10 pack",
+        "qty": 1,
+        "unit": "pack",
+        "category": "material",
+        "channel3ProductId": null,
+        "price": "14.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/n95%20dust%20mask%2010%20pack",
+        "imageUrl": null,
+        "alternatives": []
+      }
+    ]
+  },
+  "finishing": {
+    "title": "Finishing",
+    "items": [
+      {
+        "id": "sandpaper-assortment",
+        "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
+        "qty": 1,
+        "unit": "pack",
+        "category": "material",
+        "channel3ProductId": null,
+        "price": "8.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/assorted%20sandpaper%2080%20120%20220",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "paint-brush",
+        "name": "2 in angled paint brush",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "6.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/2%20in%20angled%20paint%20brush",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "lint-free-rags",
+        "name": "Lint-free cotton rags, 1 lb bag",
+        "qty": 1,
+        "unit": "bag",
+        "category": "material",
+        "channel3ProductId": null,
+        "price": "7.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/lint%20free%20cotton%20rags",
+        "imageUrl": null,
+        "alternatives": []
+      }
+    ]
+  },
+  "wall-mounting": {
+    "title": "Wall mounting",
+    "items": [
+      {
+        "id": "stud-finder",
+        "name": "Electronic stud finder",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "19.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/electronic%20stud%20finder",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "level",
+        "name": "24 in aluminum box level",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "14.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/24%20in%20box%20level",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "drill-bit-set",
+        "name": "Twist drill bit set, 1/16 in to 1/4 in",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "14.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/twist%20drill%20bit%20set",
+        "imageUrl": null,
+        "alternatives": []
+      }
+    ]
+  },
+  "hot-work-safety": {
+    "title": "Hot work safety",
+    "items": [
+      {
+        "id": "fire-extinguisher",
+        "name": "ABC dry chemical fire extinguisher, 5 lb",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "44.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/abc%20fire%20extinguisher%205%20lb",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "face-shield",
+        "name": "Clear full face shield",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "14.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/clear%20face%20shield",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "soapstone-marker",
+        "name": "Soapstone marker with holder",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "6.97",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/soapstone%20marker%20holder",
+        "imageUrl": null,
+        "alternatives": []
+      },
+      {
+        "id": "wire-brush",
+        "name": "Steel wire brush",
+        "qty": 1,
+        "unit": "each",
+        "category": "tool",
+        "channel3ProductId": null,
+        "price": "6.98",
+        "currency": "USD",
+        "retailer": "The Home Depot",
+        "productUrl": "https://www.homedepot.com/s/steel%20wire%20brush",
+        "imageUrl": null,
+        "alternatives": []
+      }
+    ]
+  }
+}

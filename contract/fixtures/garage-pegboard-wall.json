@@ -17,6 +17,12 @@
     "From the second panel cut three 10 x 24 in shelves and three 5 1/2 x 24 in back plates. Glue and screw each back plate under the back edge of its shelf, then screw a 24 in cleat strip to the back plate with its bevel facing down and in, so it hooks over the wall cleat.",
     "Sand the cut edges, hang the shelves, and load the pegboard with hooks. Hang each tool, trace its outline with the paint marker, and it always goes back to its own shape."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "garage-pegboard-wall-pegboard",
@@ -154,21 +160,6 @@
       "alternatives": []
     },
     {
-      "id": "garage-pegboard-wall-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "garage-pegboard-wall-drill",
       "name": "20V cordless drill/driver kit",
       "qty": 1,
@@ -199,21 +190,6 @@
       "alternatives": []
     },
     {
-      "id": "garage-pegboard-wall-stud-finder",
-      "name": "Electronic stud finder",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/stud%20finder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "garage-pegboard-wall-level",
       "name": "48 in aluminum box level",
       "qty": 1,
@@ -224,36 +200,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/48%20in%20box%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "garage-pegboard-wall-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "garage-pegboard-wall-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

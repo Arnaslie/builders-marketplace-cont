@@ -16,6 +16,10 @@
     "Bevel every outside edge, sand the edges smooth, and burnish them with gum tragacanth and a canvas cloth until they shine.",
     "Fold the wallet along its middle and work in a light coat of leather conditioner."
   ],
+  "kits": [
+    "shop-basics",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "hand-stitched-leather-wallet-leather",

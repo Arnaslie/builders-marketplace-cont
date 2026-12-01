@@ -16,6 +16,9 @@
     "Cut into the downspout at the height of the drum top, install the diverter per its instructions, and run its hose into the inlet hole in the lid.",
     "Cover the lid opening with mosquito mesh held down by a bungee cord, then run water down the downspout and check every fitting for drips."
   ],
+  "kits": [
+    "shop-basics"
+  ],
   "materials": [
     {
       "id": "rain-barrel-collection-system-drum",

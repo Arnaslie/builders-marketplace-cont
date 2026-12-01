@@ -18,6 +18,12 @@
     "With a helper holding the ledger level on the wall, drill 3/16 in pilot holes into each stud and drive the lag screws with washers until snug. Stop there: overdriving strips the wood.",
     "Degrease the pipe and wrap the grip in hockey tape. Test it with a dead hang, then a gentle bounce, and check the lag screws again after the first week. Do not kip on it: a swinging body puts several times its weight on the screws."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "doorway-pull-up-bar-rig-pipe-bar",
@@ -185,36 +191,6 @@
       "alternatives": []
     },
     {
-      "id": "doorway-pull-up-bar-rig-stud-finder",
-      "name": "Electronic stud finder",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "29.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/electronic%20stud%20finder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "doorway-pull-up-bar-rig-drill-bits",
-      "name": "Drill bit set, 1/16 in to 1/2 in",
-      "qty": 1,
-      "unit": "set",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/twist%20drill%20bit%20set%201%2F16%20to%201%2F2%20in",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "doorway-pull-up-bar-rig-forstner-bit",
       "name": "3/4 in Forstner bit",
       "qty": 1,
@@ -260,21 +236,6 @@
       "alternatives": []
     },
     {
-      "id": "doorway-pull-up-bar-rig-level",
-      "name": "24 in level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20inch%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "doorway-pull-up-bar-rig-hand-saw",
       "name": "15 in hand saw",
       "qty": 1,
@@ -300,36 +261,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/20V%20cordless%20drill%20driver%20kit",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "doorway-pull-up-bar-rig-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "doorway-pull-up-bar-rig-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

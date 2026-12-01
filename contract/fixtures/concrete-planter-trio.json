@@ -17,6 +17,11 @@
     "Cover the planters with plastic and keep them damp for three days before demoulding, then sand the rims with a diamond pad.",
     "Let them cure another week, then brush on two coats of concrete sealer before planting."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "concrete-planter-trio-topping-mix",
@@ -164,21 +169,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/nitrile%20coated%20work%20gloves",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "concrete-planter-trio-dust-mask",
-      "name": "N95 disposable respirators, 10 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/n95%20respirator%2010%20pack",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

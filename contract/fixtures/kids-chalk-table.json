@@ -15,6 +15,11 @@
     "Round over every edge a knee or elbow will meet, then sand smooth.",
     "Brush on three coats of chalkboard paint on the table top and one coat of sealer on the rest."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "ct-pine",

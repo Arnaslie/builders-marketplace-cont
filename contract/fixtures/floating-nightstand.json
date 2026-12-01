@@ -17,6 +17,12 @@
     "Mount the 10 in slides in the case and on the drawer, slide it in, and screw the false front on from inside with a 1/16 in gap all round. Fit the pull.",
     "Sand to 220 and wipe on three coats of poly. Screw the wall cleat level, bevel up and toward the wall, into a stud with 3 in screws and into toggle anchors where there is no stud, then lift the case onto it. Route your own charger cable from the outlet through the grommet with a slack loop so the drawer can open."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "floating-nightstand-plywood-3-4",
@@ -199,21 +205,6 @@
       "alternatives": []
     },
     {
-      "id": "floating-nightstand-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "floating-nightstand-wipe-on-poly",
       "name": "Minwax Wipe-On Poly, clear satin, 1 pt",
       "qty": 1,
@@ -329,51 +320,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/6%20in%20bar%20clamp%204%20pack",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "floating-nightstand-stud-finder",
-      "name": "Electronic stud finder",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/stud%20finder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "floating-nightstand-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "floating-nightstand-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

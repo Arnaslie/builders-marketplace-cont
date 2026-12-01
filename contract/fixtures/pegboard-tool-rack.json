@@ -14,6 +14,11 @@
     "Mount the pegboard hooks where the tools will hang, spacing the heavy ones an extra 4 in.",
     "Fit the screwdriver/snips holders at arm height and the shelf bracket for the tool box."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "pr-pegboard",
@@ -88,21 +93,6 @@
       "productUrl": "https://www.homedepot.com/s/20v%20cordless%20drill%20driver%20kit",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "pr-level",
-      "name": "24 in level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

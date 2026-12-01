@@ -16,6 +16,11 @@
     "Fit the lower shelf on cleats screwed to the legs, 18 in off the floor.",
     "Glue and screw corner gussets under the top for stiffness, then sand and wipe on two coats of oil."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "cw-plywood",

@@ -16,6 +16,11 @@
     "Screw the seat slats on from below, then fit the back rest between the rear legs about 14 in above the seat, which puts the top of the back about 32 in off the floor.",
     "Sand from 80 to 220 grit, wipe off the dust, and apply two coats of polyurethane."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "chair-pine-2x2",
@@ -73,21 +78,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/pocket%20hole%20screws%201-1%2F4",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "chair-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
@@ -215,36 +205,6 @@
           "imageUrl": null
         }
       ]
-    },
-    {
-      "id": "chair-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "chair-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
     }
   ]
 }

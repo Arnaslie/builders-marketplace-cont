@@ -18,6 +18,11 @@
     "Test with the multimeter: battery voltage at the controller, panel voltage in sun near the open-circuit figure on the panel's label, and the controller showing it is charging. Then switch the lights on.",
     "Clip every cable to the wall about every 12 in so nothing hangs where it can snag."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "solar-shed-lighting-kit-solar-panel",
@@ -270,21 +275,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/20V%20cordless%20drill%20driver%20kit",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "solar-shed-lighting-kit-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

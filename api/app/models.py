@@ -65,8 +65,8 @@ class ProductOption(ContractModel):
     image_url: str | None
 
 
-class MaterialLine(ContractModel):
-    """One row of a project's materials-and-tools grid."""
+class KitItem(ContractModel):
+    """One item of a shared tool kit (contract/kits.json). The store expands it into a MaterialLine."""
 
     id: str = Field(description="Stable within its project; used by owned[] and swaps.")
     name: str
@@ -79,8 +79,21 @@ class MaterialLine(ContractModel):
     retailer: str
     product_url: str
     image_url: str | None
-    owned_default: bool = Field(description="UI default for the 'I own this' checkbox. The server only trusts owned[].")
     alternatives: list[ProductOption] = Field(description="Cheaper products the agent may swap in to meet a budget.")
+
+
+class Kit(ContractModel):
+    """A named set of everyday tools shared by many projects (an entry in contract/kits.json)."""
+
+    title: str
+    items: list[KitItem]
+
+
+class MaterialLine(KitItem):
+    """One row of a project's materials-and-tools grid."""
+
+    owned_default: bool = Field(description="UI default for the 'I own this' checkbox. The server only trusts owned[].")
+    kit: str | None = Field(default=None, description="Id of the shared kit this line came from; null for the project's own lines.")
 
 
 class Project(ContractModel):
@@ -94,6 +107,7 @@ class Project(ContractModel):
     image_url: str | None
     currency: Currency
     steps: list[str]
+    kits: list[str] = Field(default=[], description="Ids of the shared kits (contract/kits.json) whose items are added to materials.")
     materials: list[MaterialLine]
 
 
@@ -107,8 +121,8 @@ class ProjectSummary(ContractModel):
     difficulty: Difficulty
     estimated_hours: int
     image_url: str | None
-    line_count: int
-    estimated_total: Price = Field(description="Sum of qty x price over every line, owned or not.")
+    line_count: int = Field(description="Number of the project's own lines; shared kit lines are not counted.")
+    estimated_total: Price = Field(description="Sum of qty x price over the project's own lines, owned or not; shared kit lines are left out.")
     currency: Currency
 
 

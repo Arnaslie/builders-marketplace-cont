@@ -16,6 +16,12 @@
     "Weld the hooks to the post, two per face on three faces and staggered between 60 in and 64 in so coats do not pile on each other. Grind the welds smooth with the flap disc.",
     "Tap the plastic end cap into the top of the post. Wipe with acetone again, spray one coat of primer and two coats of hammered black, and stick the rubber pads under the plate corners. The 3/8 in plate is about 15 lb, which keeps a loaded rack from tipping."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "steel-coat-rack-square-tube",
@@ -328,51 +334,6 @@
       "currency": "USD",
       "retailer": "Amazon",
       "productUrl": "https://www.amazon.com/s?k=magnetic+welding+square+holder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "steel-coat-rack-fire-extinguisher",
-      "name": "ABC dry chemical fire extinguisher, 2.5 lb",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "24.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/abc%20fire%20extinguisher%202.5%20lb",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "steel-coat-rack-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "steel-coat-rack-safety-glasses",
-      "name": "ANSI Z87.1 clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses%20z87",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

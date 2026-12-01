@@ -19,6 +19,11 @@
     "Bore 3/4 in dog holes 4 in in from the front edge every 6 in along the length, keeping the bit plumb with a square.",
     "Wipe on three coats of boiled linseed oil, wiping off the excess. Lay the oily rags flat outdoors to dry or soak them in water before disposal, because they can self-ignite."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "workbench-with-front-vise-2x4",

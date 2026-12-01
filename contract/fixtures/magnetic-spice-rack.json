@@ -15,6 +15,10 @@
     "Clean the fridge side with alcohol and stick the magnetic strips on, 6 in apart.",
     "Screw the jars on to the lids and load the spices, heaviest on the bottom row."
   ],
+  "kits": [
+    "shop-basics",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "sr-steel",

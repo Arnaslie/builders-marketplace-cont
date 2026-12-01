@@ -17,6 +17,11 @@
     "Knock down the frame and sand every part to 120 grit, softening the edges. Apply two coats of water-based polyurethane, sanding lightly between coats.",
     "Reassemble the frame in the bedroom, stick felt pads under the legs, and check that it does not rack before putting the mattress on."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing"
+  ],
   "materials": [
     {
       "id": "platform-bed-frame-2x8",
@@ -269,21 +274,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/5%20in%20random%20orbit%20sander",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "platform-bed-frame-square",
-      "name": "Speed square",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/Speed%20square",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

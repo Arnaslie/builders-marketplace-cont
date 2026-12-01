@@ -15,6 +15,12 @@
     "Glue the laps, then trim the slat ends at 45 degrees to fit inside the box. Glue the front lattice flush with the front edge and the back lattice 1 in in from the back edge, so each bottle rests on both.",
     "Sand to 180 grit and wipe on two coats of Danish oil. Screw the French cleat into two wall studs with 3 in screws and the matching half to the top of the box; a full rack weighs about 90 lb."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "wine-rack-wall-unit-pine-1x10",
@@ -107,21 +113,6 @@
       "alternatives": []
     },
     {
-      "id": "wine-rack-wall-unit-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/180), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "wine-rack-wall-unit-danish-oil",
       "name": "Watco Danish Oil, natural, 1 pt",
       "qty": 1,
@@ -182,36 +173,6 @@
       "alternatives": []
     },
     {
-      "id": "wine-rack-wall-unit-stud-finder",
-      "name": "Electronic stud finder",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/stud%20finder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "wine-rack-wall-unit-level",
-      "name": "24 in level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
       "id": "wine-rack-wall-unit-drill",
       "name": "20V cordless drill/driver kit",
       "qty": 1,
@@ -222,51 +183,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/20v%20drill%20driver%20kit",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "wine-rack-wall-unit-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "wine-rack-wall-unit-hearing-protection",
-      "name": "Earmuff hearing protection",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/earmuff%20hearing%20protection",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "wine-rack-wall-unit-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/safety%20glasses",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []

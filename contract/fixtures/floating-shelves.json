@@ -14,6 +14,12 @@
     "Mount the matching wall cleats to the studs with a level.",
     "Slide each shelf onto its wall cleat and screw the hidden stop screws underneath."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "fl-pine",
@@ -103,21 +109,6 @@
       "productUrl": "https://www.homedepot.com/s/7%201%204%20in%20circular%20saw",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "fl-level",
-      "name": "24 in level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "12.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

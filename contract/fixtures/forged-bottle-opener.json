@@ -18,6 +18,11 @@
     "Heat the middle 3 in evenly, clamp the bar in the vise at the edge of the hot zone, and twist it one or two full turns with the wrench. Straighten it on the anvil with light blows.",
     "Try it on a bottle cap: the edge of the cap should catch under the near lip of the hole. Wire-brush off the scale, warm the opener until beeswax melts and smokes on it, rub the wax in, and wipe off the excess."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "hot-work-safety"
+  ],
   "materials": [
     {
       "id": "forged-bottle-opener-steel-bar",
@@ -185,21 +190,6 @@
       "alternatives": []
     },
     {
-      "id": "forged-bottle-opener-wire-brush",
-      "name": "Steel wire scratch brush",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "5.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/steel%20wire%20scratch%20brush",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "forged-bottle-opener-work-gloves",
       "name": "Leather work gloves",
       "qty": 1,
@@ -212,36 +202,6 @@
       "productUrl": "https://www.homedepot.com/s/leather%20work%20gloves",
       "imageUrl": null,
       "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "forged-bottle-opener-ear-muffs",
-      "name": "Earmuff hearing protection",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/earmuff%20hearing%20protection",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "forged-bottle-opener-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
-      "imageUrl": null,
-      "ownedDefault": true,
       "alternatives": []
     }
   ]

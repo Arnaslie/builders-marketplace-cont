@@ -20,10 +20,9 @@ from app.paypal import (
     first_capture,
 )
 from app.store import FixtureStore, fixtures_dir
+from tests.chair import CHAIR_ID, CHAIR_OWNED_DEFAULT
 from tests.fake_paypal import CLIENT_ID, CLIENT_SECRET, FakePayPal
 
-CHAIR_ID = "proj-chair"
-CHAIR_OWNED_DEFAULT = ["chair-drill", "chair-tape-measure", "chair-safety-glasses"]
 CHAIR_BODY = {"projectId": CHAIR_ID, "owned": CHAIR_OWNED_DEFAULT}
 
 
@@ -196,7 +195,7 @@ def test_create_stores_order_keyed_by_paypal_id(client: TestClient, fake_paypal:
     assert record["paypalCaptureId"] is None
     sent = json.loads(fake_paypal.calls("create")[0].content)
     assert sent["purchase_units"][0]["custom_id"] == record["id"]
-    assert sent["purchase_units"][0]["amount"]["value"] == record["total"] == "250.67"
+    assert sent["purchase_units"][0]["amount"]["value"] == record["total"] == "241.70"
 
 
 def test_capture_records_paypal_capture_id(client: TestClient, fake_paypal: FakePayPal) -> None:
@@ -303,8 +302,8 @@ def test_checkout_routes_503_when_paypal_not_configured() -> None:
 
 
 # --- Swap picks: the cart page and checkout charge exactly the agent's choices -------------
-# Chair with the default owned tools is 250.67. The miter saw (129.00) has two listed
-# alternatives: [0] 24.98 (cheapest) and [1] 59.00. Picking [1] gives 250.67 - 129.00 + 59.00.
+# Chair with the default owned lines is 241.70. The miter saw (129.00) has two listed
+# alternatives: [0] 24.98 (cheapest) and [1] 59.00. Picking [1] gives 241.70 - 129.00 + 59.00.
 
 MITER_PICK = {"lineId": "chair-miter-saw", "altIndex": 1}
 
@@ -313,7 +312,7 @@ def test_checkout_charges_exactly_the_picked_swaps(client: TestClient, fake_payp
     r = client.post("/checkout/orders", json={**CHAIR_BODY, "budget": "200.00", "swaps": [MITER_PICK]})
     assert r.status_code == 201
     sent = json.loads(fake_paypal.calls("create")[0].content)
-    assert sent["purchase_units"][0]["amount"]["value"] == "180.67"
+    assert sent["purchase_units"][0]["amount"]["value"] == "171.70"
     record = client.get(f"/checkout/orders/{r.json()['id']}").json()
     miter = next(line for line in record["lines"] if line["lineId"] == "chair-miter-saw")
     assert miter["swapped"] is True and miter["unitPrice"] == "59.00"
@@ -323,7 +322,7 @@ def test_cart_route_prices_the_same_cart_checkout_charges(client: TestClient, fa
     body = {**CHAIR_BODY, "budget": "200.00", "swaps": [MITER_PICK]}
     cart = client.post("/cart", json=body).json()
     paypal_id = client.post("/checkout/orders", json=body).json()["id"]
-    assert cart["subtotal"] == client.get(f"/checkout/orders/{paypal_id}").json()["total"] == "180.67"
+    assert cart["subtotal"] == client.get(f"/checkout/orders/{paypal_id}").json()["total"] == "171.70"
     assert cart["swaps"] == [
         {**cart["swaps"][0], "lineId": "chair-miter-saw", "altIndex": 1}
     ]  # the pick round-trips, so the cart page can link to checkout with it
@@ -331,7 +330,7 @@ def test_cart_route_prices_the_same_cart_checkout_charges(client: TestClient, fa
 
 def test_empty_swap_list_means_no_swaps_even_over_budget(client: TestClient) -> None:
     cart = client.post("/cart", json={**CHAIR_BODY, "budget": "100.00", "swaps": []}).json()
-    assert cart["subtotal"] == "250.67" and cart["swaps"] == [] and cart["withinBudget"] is False
+    assert cart["subtotal"] == "241.70" and cart["swaps"] == [] and cart["withinBudget"] is False
 
 
 def test_omitted_swaps_uses_deterministic_rules_with_alt_index(client: TestClient) -> None:

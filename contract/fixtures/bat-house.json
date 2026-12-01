@@ -18,6 +18,12 @@
     "Prime the outside and give it two coats of exterior paint. Use a darker colour in cooler climates and a lighter one where summers are hot.",
     "Mount it 12 ft or higher, ideally 15 to 20 ft, on a building wall that gets morning or all-day sun, clear of branches and lights. Drive two 3 in screws near the top and two through the landing area into the wall framing. Put it up before spring."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "bat-house-plywood",
@@ -212,21 +218,6 @@
       "productUrl": "https://www.homedepot.com/s/Caulk%20gun",
       "imageUrl": null,
       "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "bat-house-brush",
-      "name": "2 in angled paint brush",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "6.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/2%20in%20angled%20paint%20brush",
-      "imageUrl": null,
-      "ownedDefault": false,
       "alternatives": []
     }
   ]

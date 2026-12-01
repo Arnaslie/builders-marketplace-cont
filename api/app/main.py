@@ -29,6 +29,7 @@ from .cart import (
     project_total,
 )
 from .drafts import DraftError, LiveChannel3Pricer, candidates, draft_lines, price_lines_with_live
+from .kits import DEFAULT_KITS_FILE, own_lines
 from .models import (
     BuildCartRequest,
     Cart,
@@ -140,7 +141,7 @@ def list_projects(store: Store) -> list[ProjectSummary]:
             difficulty=p.difficulty,
             estimated_hours=p.estimated_hours,
             image_url=p.image_url,
-            line_count=len(p.materials),
+            line_count=len(own_lines(p)),
             estimated_total=money(project_total(p)),
             currency=p.currency,
         )
@@ -499,7 +500,7 @@ def paypal_webhook(event: Annotated[dict[str, Any], Body()]) -> WebhookAck:
 # --- App factory ----------------------------------------------------------------------------
 
 
-def create_app(cors_origins: list[str] | None = None, fixtures: Path | None = None) -> FastAPI:
+def create_app(cors_origins: list[str] | None = None, fixtures: Path | None = None, kits: Path = DEFAULT_KITS_FILE) -> FastAPI:
     app = FastAPI(
         title="Builders Marketplace API",
         version="0.1.0",
@@ -507,7 +508,7 @@ def create_app(cors_origins: list[str] | None = None, fixtures: Path | None = No
         # One schema per model (not Model-Input / Model-Output pairs) keeps generated TS names clean.
         separate_input_output_schemas=False,
     )
-    app.state.store = FixtureStore.from_dir(fixtures or fixtures_dir())
+    app.state.store = FixtureStore.from_dir(fixtures or fixtures_dir(), kits)
     app.state.orders = {}
     app.state.request_orders = {}  # Idempotency-Key -> order; memory only, like orders
     app.state.drafts = {}  # recommendation id -> draft; memory only, never mixed into the store

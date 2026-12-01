@@ -16,6 +16,12 @@
     "Sand the box from 120 to 220 grit, ease the edges, and wipe on three coats of polyurethane, letting each dry before the next.",
     "Lift the shelf onto the wall cleat so the two bevels lock together, and check it is level before loading it."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "floating-wall-shelf-red-oak-1x8",
@@ -78,21 +84,6 @@
       "alternatives": []
     },
     {
-      "id": "floating-wall-shelf-sandpaper",
-      "name": "Assorted grit sandpaper sheets (80/120/220), 12 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "8.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=assorted%20sandpaper%20sheets",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "floating-wall-shelf-wipe-on-poly",
       "name": "Minwax Wipe-On Poly, clear satin, 1 pt",
       "qty": 1,
@@ -118,36 +109,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/7-1%2F4%20in%20circular%20saw",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "floating-wall-shelf-stud-finder",
-      "name": "Electronic stud finder",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=stud%20finder",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "floating-wall-shelf-level",
-      "name": "24 in aluminum box level",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "14.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/24%20in%20level",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []

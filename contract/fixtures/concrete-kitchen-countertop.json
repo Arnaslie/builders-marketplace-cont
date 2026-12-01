@@ -20,6 +20,12 @@
     "Strip the forms and knockout, ease the edges, then wet-polish the face with the diamond pads, starting at the coarsest grit that removes trowel marks and working up through the set. Fill any pinholes with a slurry of the same mix and polish again.",
     "Let it dry fully, apply the sealer exactly as its label says, and treat it gently until it reaches full strength at about 28 days."
   ],
+  "kits": [
+    "shop-basics",
+    "power-tool-safety",
+    "finishing",
+    "wall-mounting"
+  ],
   "materials": [
     {
       "id": "concrete-kitchen-countertop-countertop-mix",
@@ -217,21 +223,6 @@
       "alternatives": []
     },
     {
-      "id": "concrete-kitchen-countertop-n95",
-      "name": "N95 respirator, 10 pack",
-      "qty": 1,
-      "unit": "pack",
-      "category": "material",
-      "channel3ProductId": null,
-      "price": "19.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/N95%20respirator%20mask%2010%20pack",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
       "id": "concrete-kitchen-countertop-nitrile-gloves",
       "name": "Nitrile gloves, 100 pack",
       "qty": 1,
@@ -407,36 +398,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/20V%20cordless%20drill%20driver%20kit",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "concrete-kitchen-countertop-tape-measure",
-      "name": "25 ft tape measure",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "9.97",
-      "currency": "USD",
-      "retailer": "Lowe's",
-      "productUrl": "https://www.lowes.com/search?searchTerm=25%20ft%20tape%20measure",
-      "imageUrl": null,
-      "ownedDefault": true,
-      "alternatives": []
-    },
-    {
-      "id": "concrete-kitchen-countertop-safety-glasses",
-      "name": "Clear safety glasses",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "4.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/ANSI%20Z87%20clear%20safety%20glasses%20eyewear",
       "imageUrl": null,
       "ownedDefault": true,
       "alternatives": []
