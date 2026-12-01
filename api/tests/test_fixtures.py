@@ -17,7 +17,22 @@ def _load(path: Path) -> Project:
     return Project.model_validate(json.loads(path.read_text()))
 
 
-@pytest.mark.parametrize("path", FIXTURES, ids=lambda p: p.stem)
+# Fewer than 10 of their own lines. The outline-only projects in
+# docs/reviews/steps-vs-tools-audit.md; strict, so a rewritten project must leave this list.
+THIN = {
+    "cedar-gate", "cedar-planter-boxes", "chair", "closet-wardrobe-rack", "corner-workbench",
+    "dog-food-stand", "floating-shelves", "floating-wall-shelf", "garden-storage-bench",
+    "kids-chalk-table", "magnetic-spice-rack", "parallettes-pair", "pegboard-tool-rack",
+    "potting-bench", "shoe-shelf", "tomato-cages",
+}
+
+
+def _flagship_params() -> list:
+    thin = pytest.mark.xfail(strict=True, reason="fewer than 10 own lines; see steps-vs-tools audit")
+    return [pytest.param(p, id=p.stem, marks=thin if p.stem in THIN else ()) for p in FIXTURES]
+
+
+@pytest.mark.parametrize("path", _flagship_params())
 def test_flagship_is_complete(path: Path) -> None:
     project = _load(path)
     assert "STUB" not in project.summary

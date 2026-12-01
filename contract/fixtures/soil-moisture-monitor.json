@@ -17,8 +17,7 @@
     "Seal the sensor's exposed top-edge electronics with silicone or heat-shrink (the board is not waterproof above the marked line), push it into the bed up to the line, and power it from an outdoor-rated outlet."
   ],
   "kits": [
-    "shop-basics",
-    "finishing"
+    "shop-basics"
   ],
   "materials": [
     {

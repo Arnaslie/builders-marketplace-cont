@@ -1,11 +1,11 @@
 """Assign shared tool kits (contract/kits.json) to every project fixture and drop the lines they replace.
 
-Run from anywhere, as often as you like (the result only depends on the steps and the kits):
+Run from anywhere, as often as you like (the result only depends on the table and the kits):
 
     python3 -I scripts/apply-kits.py
 
 For each contract/fixtures/*.json it
-- writes "kits": [...] (just before "materials"), chosen from keywords in the project's steps;
+- writes "kits": [...] (just before "materials"), chosen from the EXTRA_KITS table;
 - removes the project's own lines that duplicate an item of an assigned kit, and the same line
   ids from contract/prices.json and contract/channel3-queries.json;
 - prints one row per project: slug, kits assigned, lines removed.
@@ -23,32 +23,73 @@ PRICES = CONTRACT / "prices.json"
 QUERIES = CONTRACT / "channel3-queries.json"
 
 
-def words(*forms: str) -> re.Pattern[str]:
-    return re.compile(r"\b(?:" + "|".join(forms) + r")\b", re.IGNORECASE)
-
-
-# Kit id -> the step keywords that call for it (None: every project). Order is the kits' order on a project.
-TRIGGERS: dict[str, re.Pattern[str] | None] = {
-    "shop-basics": None,
-    "power-tool-safety": words(
-        r"saws?", "sawing", "sawn", r"sand(?:s|ed|ing|er|ers)?", r"grind(?:s|ing|er|ers)?", r"rout(?:er|ers|ing|ed)",
-        r"plan(?:e|es|ed|ing)", r"drill(?:s|ed|ing)?", r"cuts?", "cutting",
-    ),
-    "finishing": words(
-        r"sand(?:s|ed|ing)?", r"stain(?:s|ed|ing)?", r"seal(?:s|ed|ing|er)?", "polyurethane", "poly",
-        r"oil(?:s|ed|ing)?", r"paint(?:s|ed|ing)?", "lacquer", "varnish", r"finish(?:es|ed|ing)?(?!\s+nails?\b)",
-    ),
-    "wall-mounting": words(r"studs?", r"joists?", r"wall cleats?", r"mount\w*\b.*\bwall", "to the wall", r"levels?"),
-    "hot-work-safety": words(
-        r"weld(?:s|ed|ing|er)?", r"forg(?:e|es|ed|ing)", r"torch(?:es)?", r"quench(?:es|ed|ing)?",
-        r"grind(?:s|ing|er|ers)?", r"temper(?:s|ed|ing)?", "fire",
-    ),
-}
-
-# Sewing, leather and electronics builds: their "cut" and "drill" steps are scissors and a hand drill.
-NO_POWER_TOOLS = {
-    "canvas-and-leather-tote", "hand-stitched-leather-wallet", "leather-tool-roll",
-    "edison-pendant-lamp", "soil-moisture-monitor", "sandbag-training-set",
+# Fixture file stem -> the kits beyond shop-basics (which every project gets). Chosen per project
+# from what its steps actually do; a keyword match on "level", "sand" or "fire" got too many wrong.
+P, F, W, H = "power-tool-safety", "finishing", "wall-mounting", "hot-work-safety"
+EXTRA_KITS: dict[str, set[str]] = {
+    "adirondack-chair": {P, F},
+    "bat-house": {P, F, W},
+    "birdhouse-kit-for-two": {P, F},
+    "brick-barbecue": {P},
+    "canvas-and-leather-tote": set(),
+    "cedar-gate": {P, F},
+    "cedar-planter-boxes": {P, F},
+    "cedar-raised-garden-bed": {P},
+    "chair": {P, F},
+    "chicken-coop-for-four": {P, F},
+    "closet-wardrobe-rack": {P, W},
+    "cob-pizza-oven": {P},
+    "compost-bin-with-lid": {P},
+    "concrete-kitchen-countertop": {P, F, W},
+    "concrete-planter-trio": {P, F},
+    "concrete-side-table": {P, F},
+    "corner-workbench": {P, F},
+    "dog-food-stand": {P, F},
+    "doorway-pull-up-bar-rig": {P, F, W},
+    "edison-pendant-lamp": {W},
+    "end-grain-cutting-board": {P, F},
+    "flagstone-garden-path": {P},
+    "floating-nightstand": {P, F, W},
+    "floating-shelves": {P, F, W},
+    "floating-wall-shelf": {P, F, W},
+    "forged-bottle-opener": {P, H},
+    "garage-pegboard-wall": {P, F, W},
+    "garden-storage-bench": {P, F},
+    "greenhouse-from-old-windows": {P, F},
+    "hand-forged-wall-hooks": {P, F, W, H},
+    "hand-stitched-leather-wallet": {F},
+    "headboard-with-reading-lights": {P, F, W},
+    "kids-chalk-table": {P, F},
+    "kids-step-stool": {P, F},
+    "knife": {P, F, H},
+    "leather-tool-roll": {F},
+    "live-edge-coffee-table": {P, F},
+    "magnetic-spice-rack": {F},
+    "pallet-wall-planter": {P, F, W},
+    "parallettes-pair": {F},
+    "pegboard-tool-rack": {P, W},
+    "pipe-desk-lamp": {F},
+    "platform-bed-frame": {P, F},
+    "plyometric-jump-box": {P, F},
+    "plywood-bookcase": {P, F, W},
+    "potting-bench": {P, F},
+    "rain-barrel-collection-system": set(),
+    "rocket-stove": {P, F, H},
+    "rolling-welding-cart": {P, F, H},
+    "sandbag-training-set": set(),
+    "shoe-rack-bench": {P, F},
+    "shoe-shelf": {P, F},
+    "soil-moisture-monitor": set(),
+    "solar-shed-lighting-kit": {P, W},
+    "squat-rack": {P},
+    "steel-coat-rack": {P, F, H},
+    "steel-pipe-bookshelf": {P, F, W},
+    "steel-plant-stand": {P, F, H},
+    "tomato-cages": set(),
+    "weight-plate-tree": {P, F, H},
+    "welded-fire-pit-ring": {P, F, H},
+    "wine-rack-wall-unit": {P, F, W},
+    "workbench-with-front-vise": {P, F},
 }
 
 # Kit item id -> the own-line names it replaces. Conservative: a specialised variant stays.
@@ -84,14 +125,9 @@ def write(path: Path, data: dict, ascii_only: bool) -> None:
     path.write_text(json.dumps(data, indent=2, ensure_ascii=ascii_only) + "\n", encoding="utf-8")
 
 
-def assign(project: dict) -> list[str]:
-    steps = "\n".join(project["steps"])
-    return [
-        kit
-        for kit, pattern in TRIGGERS.items()
-        if (pattern is None or pattern.search(steps))
-        and not (kit == "power-tool-safety" and project["slug"] in NO_POWER_TOOLS)
-    ]
+def assign(stem: str, registry: dict) -> list[str]:
+    wanted = {"shop-basics"} | EXTRA_KITS[stem]
+    return [kit for kit in registry if kit in wanted]
 
 
 def with_kits(project: dict, kits: list[str], keep: list[dict]) -> dict:
@@ -108,22 +144,23 @@ def with_kits(project: dict, kits: list[str], keep: list[dict]) -> dict:
 
 def main() -> int:
     registry, _ = read(KITS)
-    if set(TRIGGERS) != set(registry):
-        sys.exit(f"TRIGGERS {sorted(TRIGGERS)} must name exactly the kits in {KITS}: {sorted(registry)}")
+    unknown = set().union(*EXTRA_KITS.values()) - set(registry)
+    if unknown:
+        sys.exit(f"EXTRA_KITS names kits missing from {KITS}: {sorted(unknown)}")
     items = {item["id"] for kit in registry.values() for item in kit["items"]}
     if set(REPLACES) != items:
         sys.exit(f"REPLACES must name every kit item exactly once; differs by {sorted(set(REPLACES) ^ items)}")
 
     paths = sorted(FIXTURES.glob("*.json"))
-    slugs = {json.loads(p.read_text())["slug"] for p in paths}
-    if NO_POWER_TOOLS - slugs:
-        sys.exit(f"NO_POWER_TOOLS names unknown slugs: {sorted(NO_POWER_TOOLS - slugs)}")
+    stems = {p.stem for p in paths}
+    if stems != set(EXTRA_KITS):
+        sys.exit(f"EXTRA_KITS must list every fixture exactly once; differs by {sorted(stems ^ set(EXTRA_KITS))}")
 
     removed: dict[str, list[str]] = {}
     rows = []
     for path in paths:
         project, ascii_only = read(path)
-        kits = assign(project)
+        kits = assign(path.stem, registry)
         patterns = [REPLACES[item["id"]] for kit in kits for item in registry[kit]["items"]]
         drop = [line for line in project["materials"] if any(p.search(line["name"]) for p in patterns)]
         keep = [line for line in project["materials"] if line not in drop]

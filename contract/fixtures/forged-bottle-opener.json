@@ -20,6 +20,7 @@
   ],
   "kits": [
     "shop-basics",
+    "power-tool-safety",
     "hot-work-safety"
   ],
   "materials": [
@@ -199,21 +200,6 @@
       "currency": "USD",
       "retailer": "The Home Depot",
       "productUrl": "https://www.homedepot.com/s/leather%20work%20gloves",
-      "imageUrl": null,
-      "ownedDefault": false,
-      "alternatives": []
-    },
-    {
-      "id": "forged-bottle-opener-ear-muffs",
-      "name": "Earmuff hearing protection",
-      "qty": 1,
-      "unit": "each",
-      "category": "tool",
-      "channel3ProductId": null,
-      "price": "19.98",
-      "currency": "USD",
-      "retailer": "The Home Depot",
-      "productUrl": "https://www.homedepot.com/s/earmuff%20hearing%20protection",
       "imageUrl": null,
       "ownedDefault": false,
       "alternatives": []
