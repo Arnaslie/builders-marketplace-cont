@@ -5,6 +5,7 @@
 // Types come from lib/api/schema.d.ts, generated from contract/openapi.json (npm run gen:types).
 // Money fields are strings in the contract and stay strings here; format them at display time
 // (lib/money.ts).
+import { expandKits, type KitRegistry } from "../kits";
 import { toCents } from "../money";
 import type { components } from "./schema";
 
@@ -30,9 +31,10 @@ export const usingApi = API_URL !== undefined;
 
 // Fixtures are imported lazily so a client component that only needs submitRecommendation
 // does not load them. Next cannot glob JSON, so a new fixture file must be added here too
-// (order matches the API: files sorted by name).
+// (order matches the API: files sorted by name). Kits are expanded as the API's store does.
 async function loadFixtures(): Promise<Project[]> {
-  const files = await Promise.all([
+  const [kits, ...files] = await Promise.all([
+    import("../../contract/kits.json"),
     import("../../contract/fixtures/adirondack-chair.json"),
     import("../../contract/fixtures/bat-house.json"),
     import("../../contract/fixtures/birdhouse-kit-for-two.json"),
@@ -98,14 +100,20 @@ async function loadFixtures(): Promise<Project[]> {
     import("../../contract/fixtures/workbench-with-front-vise.json"),
   ]);
   // The JSON is validated against the Project model by the API's own tests; TypeScript only
-  // sees string literals here, so we assert the contract type.
-  return files.map((file) => file.default as unknown as Project);
+  // sees string literals here, so we assert the contract type. A fixture without "kits" uses none,
+  // as the API's Project model defaults it.
+  const registry = kits.default as unknown as KitRegistry;
+  return files.map((file) => {
+    const project = file.default as unknown as Omit<Project, "kits"> & { kits?: string[] };
+    return expandKits({ ...project, kits: project.kits ?? [] }, registry);
+  });
 }
 
 // Mirrors api/app/main.py list_projects: summary plus lineCount and estimatedTotal
-// (sum of qty x price over every line, owned or not).
+// (sum of qty x price over the project's own lines, owned or not; kit lines are left out).
 function summarise(project: Project): ProjectSummary {
-  const cents = project.materials.reduce((sum, line) => sum + line.qty * toCents(line.price), 0);
+  const own = project.materials.filter((line) => !line.kit);
+  const cents = own.reduce((sum, line) => sum + line.qty * toCents(line.price), 0);
   const whole = Math.floor(cents / 100);
   const frac = String(cents % 100).padStart(2, "0");
   return {
@@ -116,7 +124,7 @@ function summarise(project: Project): ProjectSummary {
     difficulty: project.difficulty,
     estimatedHours: project.estimatedHours,
     imageUrl: project.imageUrl,
-    lineCount: project.materials.length,
+    lineCount: own.length,
     estimatedTotal: `${whole}.${frac}`,
     currency: project.currency,
   };

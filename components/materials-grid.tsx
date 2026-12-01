@@ -20,8 +20,8 @@
 //     components/materials-grid-enterprise.tsx, which uses real Enterprise row grouping.
 //   - Without one it renders CommunityMaterialsGrid below. Real row grouping is Enterprise, so
 //     this is the fallback: a flat list holding the lines plus a header row and a subtotal row
-//     per group (lib/grid-totals.ts builds them); postSortRows puts them back in
-//     tools-then-materials order after every sort, so columns sort within each group.
+//     per group (lib/grid-totals.ts builds them); postSortRows puts them back in group order
+//     (your kit, tools, materials) after every sort, so columns sort within each group.
 // This file never imports ag-grid-enterprise, so a keyless deploy never downloads it.
 import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
@@ -43,10 +43,12 @@ import {
 import type { MaterialLine } from "../lib/api/client";
 import {
   arrangeGroups,
+  groupOf,
   groupSummaryRows,
   lineCents,
   totalCents as sumCents,
   totalRow,
+  type Group,
   type SummaryRow,
 } from "../lib/grid-totals";
 import { formatCents, formatMoney } from "../lib/money";
@@ -76,7 +78,7 @@ export const theme = themeQuartz.withParams({
 export type Row = {
   id: string;
   kind: "line" | "header" | "subtotal" | "total";
-  group?: MaterialLine["category"]; // which group the row sits in (not set on the total)
+  group?: Group; // which group the row sits in (not set on the total)
   name: string;
   category: MaterialLine["category"]; // only shown for lines
   qty: number;
@@ -96,7 +98,7 @@ export const SWAP_HIGHLIGHT = "#ffff99";
 export const toRow = (line: MaterialLine): Row => ({
   id: line.id,
   kind: "line",
-  group: line.category,
+  group: groupOf(line),
   name: line.name,
   category: line.category,
   qty: line.qty,
@@ -113,7 +115,7 @@ const toSummaryRow = (s: SummaryRow): Row => ({
   kind: s.kind,
   group: s.group,
   name: s.name,
-  category: s.group ?? "material", // never displayed: the Category cell is blank off lines
+  category: "material", // never displayed: the Category cell is blank off lines
   qty: 0,
   unit: "",
   price: "",
@@ -128,7 +130,7 @@ const rowKind = (row: Row | undefined): "line" | "header" | "subtotal" =>
   row?.kind === "header" || row?.kind === "subtotal" ? row.kind : "line";
 
 // Runs after the grid's own sort (module-level so its identity is stable): sorting orders the
-// lines by the clicked column, then this regroups them as tools then materials.
+// lines by the clicked column, then this regroups them in group order.
 function postSortRows({ nodes }: PostSortRowsParams<Row>) {
   nodes.splice(0, nodes.length, ...arrangeGroups(nodes, (n) => n.data?.group, (n) => rowKind(n.data)));
 }
@@ -286,7 +288,7 @@ export function CommunityMaterialsGrid({ lines, currency, onOwnedChange, highlig
   const totalCents = sumCents(rows);
   const ownedCount = rows.filter((row) => row.owned).length;
 
-  // Lines plus per-group header/subtotal rows, already in tools-then-materials order (the grid
+  // Lines plus per-group header/subtotal rows, already in group order (the grid
   // keeps that order through sorts via postSortRows). Rebuilt on every qty edit or owned toggle.
   const gridRows = useMemo(
     () =>

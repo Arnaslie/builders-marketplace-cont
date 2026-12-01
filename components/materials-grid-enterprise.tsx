@@ -49,7 +49,7 @@ function applyLicense(key: string) {
   appliedKey = key;
 }
 
-// Tools group before materials, however the user sorts the columns.
+// Groups stay in GROUP_ORDER (your kit, tools, materials), however the user sorts the columns.
 const initialGroupOrderComparator = ({ nodeA, nodeB }: InitialGroupOrderComparatorParams<Row>) =>
   compareGroupKeys(nodeA.key, nodeB.key);
 
@@ -83,7 +83,7 @@ export function EnterpriseMaterialsGrid({
       // push the row past the page width and clip Line total.
       { field: "name", headerName: "Item", flex: 2, minWidth: 170, wrapText: true, autoHeight: true },
       // The grouping column. Hidden, because the group column on the left already shows it.
-      { field: "category", headerName: "Category", rowGroup: true, hide: true, valueFormatter: (p) => groupLabel(p.value) },
+      { field: "group", headerName: "Group", rowGroup: true, hide: true, valueFormatter: (p) => groupLabel(p.value) },
       {
         field: "qty",
         headerName: "Qty",
