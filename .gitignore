@@ -15,11 +15,15 @@ tsconfig.tsbuildinfo
 *.tsbuildinfo
 # .claude/ holds local agent settings, which stay untracked. The verification skill under it is
 # part of the review evidence for every PR that touches a page or route, so it IS tracked: a
-# feature file that only exists on one machine cannot be shown to have been followed.
+# feature file that only exists on one machine cannot be shown to have been followed. The same
+# goes for the project-reviewer agent, which reviews every project before it is published.
 .claude/*
 !.claude/skills/
 .claude/skills/*
 !.claude/skills/verify-diy-wikipedia/
+!.claude/agents/
+.claude/agents/*
+!.claude/agents/project-reviewer.md
 # video submission: recorded takes and rendered frame sequences are large and local-only.
 # Keep the scripts, reel definitions and final cut; drop the raw media by default.
 video-submission/takes/
