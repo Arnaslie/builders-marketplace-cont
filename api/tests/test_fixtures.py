@@ -20,8 +20,7 @@ def _load(path: Path) -> Project:
 # Fewer than 10 of their own lines. The outline-only projects in
 # docs/reviews/steps-vs-tools-audit.md; strict, so a rewritten project must leave this list.
 THIN = {
-    "cedar-gate", "cedar-planter-boxes", "chair", "magnetic-spice-rack", "parallettes-pair",
-    "pegboard-tool-rack", "tomato-cages",
+    "chair", "magnetic-spice-rack", "parallettes-pair", "pegboard-tool-rack", "tomato-cages",
 }
 
 
