@@ -21,8 +21,7 @@ def _load(path: Path) -> Project:
 # docs/reviews/steps-vs-tools-audit.md; strict, so a rewritten project must leave this list.
 THIN = {
     "cedar-gate", "cedar-planter-boxes", "chair", "closet-wardrobe-rack", "corner-workbench",
-    "dog-food-stand", "floating-shelves", "floating-wall-shelf", "garden-storage-bench",
-    "kids-chalk-table", "magnetic-spice-rack", "parallettes-pair", "pegboard-tool-rack",
+    "dog-food-stand", "garden-storage-bench", "kids-chalk-table", "magnetic-spice-rack", "parallettes-pair", "pegboard-tool-rack",
     "potting-bench", "shoe-shelf", "tomato-cages",
 }
 
